@@ -56,10 +56,12 @@ if (provider === "apps-script" && !APPS_SCRIPT_URL) die("APPS_SCRIPT_URL is not 
 const resources = await readResources();
 const viShape = resources[SOURCE_LNG].translation;
 const vi = flatten(viShape);
+// Per locale: the vi text each key had when it was last translated into that locale.
+// Per-locale so that `--lang=lo` does not mark changed keys as done for en/km/uk too.
 const snapshot = await readJson(SNAPSHOT_FILE, {});
 const overrides = await readJson(OVERRIDES_FILE, {});
 
-const changedInSource = Object.keys(vi).filter((k) => snapshot[k] !== vi[k]);
+const changedInSource = Object.keys(vi).filter((k) => targets.some((l) => snapshot[l]?.[k] !== vi[k]));
 console.log(`Source "${SOURCE_LNG}": ${Object.keys(vi).length} keys, ${changedInSource.length} new/changed since last run.`);
 console.log(`Provider: ${provider}${args["dry-run"] ? " (dry run)" : ""}\n`);
 
@@ -68,10 +70,11 @@ for (const lng of targets) {
   const existing = flatten(resources[lng]?.translation);
   const result = {};
   const todo = [];
+  const failed = new Set();
 
   for (const key of Object.keys(vi)) {
     if (KEEP_AS_IS.some((re) => re.test(key))) { result[key] = vi[key]; continue; }
-    const needs = args.all || !(key in existing) || snapshot[key] !== vi[key];
+    const needs = args.all || !(key in existing) || snapshot[lng]?.[key] !== vi[key];
     if (needs) todo.push(key);
     else result[key] = existing[key];
   }
@@ -88,6 +91,7 @@ for (const lng of targets) {
       if (placeholders(out).join(" ") !== want) {
         console.warn(`  ⚠ ${key}: placeholders changed by MT ("${out}"); keeping source text, please fix via overrides.json`);
         out = vi[key];
+        failed.add(key); // retried on the next run
       }
       result[key] = out;
     });
@@ -97,10 +101,16 @@ for (const lng of targets) {
 
   // Reviewer corrections always win and are never overwritten (TR-7).
   for (const [key, value] of Object.entries(overrides[lng] ?? {})) {
-    if (key in vi) result[key] = value;
+    if (!(key in vi)) continue;
+    result[key] = value;
+    // The source changed since this locale was last translated: the reviewer's fix may no longer match it.
+    if (todo.includes(key) && snapshot[lng]) console.warn(`  ⚠ ${key}: vi text changed; check the ${lng} override in overrides.json`);
   }
 
   resources[lng] = { translation: unflattenLike(viShape, result) };
+  if (!args["dry-run"]) {
+    snapshot[lng] = Object.fromEntries(Object.keys(vi).filter((k) => !failed.has(k)).map((k) => [k, vi[k]]));
+  }
 }
 
 if (args["dry-run"]) {
@@ -109,7 +119,7 @@ if (args["dry-run"]) {
 }
 
 await writeResources(resources);
-await writeFile(SNAPSHOT_FILE, JSON.stringify(vi, null, 2) + "\n", "utf8");
+await writeFile(SNAPSHOT_FILE, JSON.stringify(snapshot, null, 2) + "\n", "utf8");
 console.log(`\n✔ Wrote js/i18n.js (${targets.join(", ")}). Run \`npm run check\` and review the diff before committing.`);
 
 // ===========================================================================
