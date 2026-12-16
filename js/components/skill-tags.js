@@ -9,6 +9,7 @@ const LABELS = {
   typescript: "TypeScript", python: "Python", git: "Git", html5: "HTML", css: "CSS",
   mysql: "MySQL", mongodb: "MongoDB", figma: "Figma", linux: "Linux", go: "Go", rust: "Rust",
   kotlin: "Kotlin", flutter: "Flutter", vuedotjs: "Vue.js", nextdotjs: "Next.js",
+  redis: "Redis", openjdk: "Java",
 };
 const ICON_DIR = new URL("assets/icons/", SITE_ROOT);
 
