@@ -98,16 +98,54 @@ export const resources = {
             "title": "LaoTypo",
             "desc": "Công cụ kiểm tra chính tả tiếng Lào, xây dựng tại Analox Design Studio."
           },
-          "kadaan": {
-            "title": "KADAAN",
-            "desc": "Bảng chia sẻ tài liệu dành cho giáo viên Lào."
+          "threadpool": {
+            "title": "Thread Pooling",
+            "desc": "Thread pool có độ ưu tiên viết bằng C11, hỗ trợ task aging, tạm dừng/tiếp tục và giám sát bằng ncurses; giảm độ trễ p99 22–28%."
+          },
+          "ecommerce": {
+            "title": "Web E-Commerce",
+            "desc": "Ứng dụng thương mại điện tử full-stack với React 19, Vite, Tailwind CSS v4, Express và Docker."
+          },
+          "hospital": {
+            "title": "Hospital App",
+            "desc": "Ứng dụng bệnh viện đa nền tảng xây dựng bằng Flutter, Riverpod và GoRouter."
+          },
+          "jtodo": {
+            "title": "Jtodo",
+            "desc": "Ứng dụng quản lý công việc trên máy tính bằng C#, WPF và .NET theo mô hình MVVM."
+          },
+          "restaurant": {
+            "title": "Website Order in Restaurant",
+            "desc": "Ứng dụng web gọi món cho nhà hàng với React, Node.js, Express và MongoDB."
+          },
+          "vnocr": {
+            "title": "Recognized Vietnam Sentence",
+            "desc": "Hệ thống OCR nhận dạng văn bản tiếng Việt với CRAFT và CRNN trên PyTorch, phục vụ qua Flask."
+          },
+          "tfidf": {
+            "title": "NLP TF-IDF Naive Bayes",
+            "desc": "Bộ phân loại văn bản TF-IDF + Naive Bayes viết từ đầu bằng C11, không dùng thư viện ngoài."
+          },
+          "betterworld": {
+            "title": "A Better World",
+            "desc": "Trò chơi nhập vai 2D viết bằng Java AWT/Swing, không dùng game engine."
+          }
+        },
+        "experience": {
+          "title": "Kinh nghiệm",
+          "items": {
+            "0": {
+              "years": "20/07 - Hiện tại",
+              "org": "Analox Design Studio",
+              "role": "Thực tập sinh nghiên cứu"
+            }
           }
         },
         "education": {
           "title": "Học vấn",
           "items": {
             "0": {
-              "years": "2023 – 2027",
+              "years": "2023 – Bây giờ",
               "org": "Đại học Bách khoa Hà Nội",
               "role": "Cử nhân Khoa học Máy tính, SoICT"
             },
@@ -322,16 +360,54 @@ export const resources = {
             "title": "LaoTypo",
             "desc": "Lao spell checker tool, developed at Analox Design Studio."
           },
-          "kadaan": {
-            "title": "KADAAN",
-            "desc": "A document sharing board for Lao teachers."
+          "threadpool": {
+            "title": "Thread Pooling",
+            "desc": "Thread pool with C11 priority writing, support for task aging, pause/resume, and monitoring via ncurses; reduced latency by 22–28% (p99)."
+          },
+          "ecommerce": {
+            "title": "Web E-Commerce",
+            "desc": "A full-stack e-commerce application with React 19, Vite, Tailwind CSS v4, Express, and Docker."
+          },
+          "hospital": {
+            "title": "Hospital App",
+            "desc": "A cross-platform hospital application built using Flutter, Riverpod, and GoRouter."
+          },
+          "jtodo": {
+            "title": "Jtodo",
+            "desc": "A task management application on a computer using C#, WPF, and .NET based on the MVVM model."
+          },
+          "restaurant": {
+            "title": "Website Order in Restaurant",
+            "desc": "A web-based food ordering application for restaurants using React, Node.js, Express, and MongoDB."
+          },
+          "vnocr": {
+            "title": "Recognized Vietnam Sentence",
+            "desc": "The OCR system recognizes Vietnamese text using CRAFT and CRNN on PyTorch, and serves via Flask."
+          },
+          "tfidf": {
+            "title": "NLP TF-IDF Naive Bayes",
+            "desc": "The TF-IDF + Naive Bayes text classifier was written from scratch in C11, without using any external libraries."
+          },
+          "betterworld": {
+            "title": "A Better World",
+            "desc": "This is a 2D role-playing game written in Java AWT/Swing, without using a game engine."
+          }
+        },
+        "experience": {
+          "title": "Experience",
+          "items": {
+            "0": {
+              "years": "July 20th - Present",
+              "org": "Analox Design Studio",
+              "role": "Research Intern"
+            }
           }
         },
         "education": {
           "title": "Education",
           "items": {
             "0": {
-              "years": "2023 – 2027",
+              "years": "2023 – Now",
               "org": "Hanoi University of Science and Technology",
               "role": "Bachelor of Science in Computer Science, SoICT"
             },
@@ -546,16 +622,54 @@ export const resources = {
             "title": "LaoTypo",
             "desc": "ឧបករណ៍ពិនិត្យអក្ខរាវិរុទ្ធភាសាឡាវ ដែលត្រូវបានបង្កើតឡើងនៅ Analox Design Studio។"
           },
-          "kadaan": {
-            "title": "KADAAN",
-            "desc": "ក្ដារចែករំលែកឯកសារសម្រាប់គ្រូបង្រៀនឡាវ។"
+          "threadpool": {
+            "title": "Thread Pooling",
+            "desc": "បណ្តុំខ្សែស្រឡាយជាមួយនឹងការសរសេរអាទិភាព C11 ការគាំទ្រសម្រាប់ភាពចាស់នៃភារកិច្ច ការផ្អាក/បន្ត និងការត្រួតពិនិត្យតាមរយៈ ncurses; កាត់បន្ថយភាពយឺតយ៉ាវពី 22–28% (ទំព័រ 99)។"
+          },
+          "ecommerce": {
+            "title": "Web E-Commerce",
+            "desc": "កម្មវិធីពាណិជ្ជកម្មអេឡិចត្រូនិកពេញលេញជាមួយ React 19, Vite, Tailwind CSS v4, Express និង Docker។"
+          },
+          "hospital": {
+            "title": "Hospital App",
+            "desc": "កម្មវិធីមន្ទីរពេទ្យឆ្លងវេទិកាមួយ ដែលបង្កើតឡើងដោយប្រើ Flutter, Riverpod និង GoRouter។"
+          },
+          "jtodo": {
+            "title": "Jtodo",
+            "desc": "កម្មវិធីគ្រប់គ្រងភារកិច្ចនៅលើកុំព្យូទ័រដោយប្រើ C#, WPF និង .NET ដោយផ្អែកលើគំរូ MVVM។"
+          },
+          "restaurant": {
+            "title": "Website Order in Restaurant",
+            "desc": "កម្មវិធីកុម្ម៉ង់អាហារតាមគេហទំព័រសម្រាប់ភោជនីយដ្ឋានដែលប្រើប្រាស់ React, Node.js, Express និង MongoDB។"
+          },
+          "vnocr": {
+            "title": "Recognized Vietnam Sentence",
+            "desc": "ប្រព័ន្ធ OCR ទទួលស្គាល់អក្សរវៀតណាមដោយប្រើ CRAFT និង CRNN នៅលើ PyTorch ហើយបម្រើតាមរយៈ Flask។"
+          },
+          "tfidf": {
+            "title": "NLP TF-IDF Naive Bayes",
+            "desc": "កម្មវិធីចាត់ថ្នាក់អត្ថបទ TF-IDF + Naive Bayes ត្រូវបានសរសេរឡើងតាំងពីដំបូងនៅក្នុង C11 ដោយមិនបានប្រើបណ្ណាល័យខាងក្រៅណាមួយឡើយ។"
+          },
+          "betterworld": {
+            "title": "A Better World",
+            "desc": "នេះ​ជា​ហ្គេម​ដើរតួ​ 2D ដែល​សរសេរ​ជា Java AWT/Swing ដោយ​មិន​ប្រើ​ម៉ាស៊ីន​ហ្គេម​ទេ។"
+          }
+        },
+        "experience": {
+          "title": "បទពិសោធន៍",
+          "items": {
+            "0": {
+              "years": "ថ្ងៃទី 20 ខែកក្កដា - បច្ចុប្បន្ន",
+              "org": "ស្ទូឌីយោរចនាអាណាឡុក",
+              "role": "អ្នកហាត់ការផ្នែកស្រាវជ្រាវ"
+            }
           }
         },
         "education": {
           "title": "ការអប់រំ",
           "items": {
             "0": {
-              "years": "២០២៣ – ២០២៧",
+              "years": "២០២៣ – បច្ចុប្បន្ន",
               "org": "សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
               "role": "បរិញ្ញាបត្រវិទ្យាសាស្ត្រផ្នែកវិទ្យាសាស្ត្រកុំព្យូទ័រ, SoICT"
             },
@@ -761,7 +875,7 @@ export const resources = {
         },
         "hero": {
           "name": "Seng Athit Bannavong",
-          "role": "ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ, HUST SoICT · ໂປຣແກຣມກວດສອບການແປພາສາລາວ",
+          "role": "ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ, HUST SoICT · ຜູ້ກວດສອບການແປພາສາລາວ",
           "photoAlt": "ຮູບແຕ້ມຂອງ ແສງອາທິດ ບັນນະວົງ"
         },
         "projects": {
@@ -770,18 +884,56 @@ export const resources = {
             "title": "LaoTypo",
             "desc": "ເຄື່ອງມືກວດສອບການສະກົດຄຳພາສາລາວ, ພັດທະນາຢູ່ Analox Design Studio."
           },
-          "kadaan": {
-            "title": "KADAAN",
-            "desc": "ກະດານແບ່ງປັນເອກະສານສຳລັບຄູສອນພາສາລາວ."
+          "threadpool": {
+            "title": "Thread Pooling",
+            "desc": "ກຸ່ມຫົວຂໍ້ທີ່ມີການຂຽນຄວາມສຳຄັນ C11, ຮອງຮັບການເກົ່າຂອງໜ້າວຽກ, ການຢຸດຊົ່ວຄາວ/ສືບຕໍ່, ແລະ ການຕິດຕາມກວດກາຜ່ານ ncurses; ຫຼຸດຄວາມໜ່ວງຊ້າລົງ 22–28% (ໜ້າ 99)."
+          },
+          "ecommerce": {
+            "title": "Web E-Commerce",
+            "desc": "ແອັບພລິເຄຊັນອີຄອມເມີຊແບບຄົບຊຸດທີ່ມາພ້ອມກັບ React 19, Vite, Tailwind CSS v4, Express, ແລະ Docker."
+          },
+          "hospital": {
+            "title": "Hospital App",
+            "desc": "ແອັບພລິເຄຊັນໂຮງໝໍຂ້າມແພລດຟອມທີ່ສ້າງຂຶ້ນໂດຍໃຊ້ Flutter, Riverpod, ແລະ GoRouter."
+          },
+          "jtodo": {
+            "title": "Jtodo",
+            "desc": "ແອັບພລິເຄຊັນການຈັດການໜ້າວຽກໃນຄອມພິວເຕີໂດຍໃຊ້ C#, WPF, ແລະ .NET ໂດຍອີງໃສ່ຮູບແບບ MVVM."
+          },
+          "restaurant": {
+            "title": "Website Order in Restaurant",
+            "desc": "ແອັບພລິເຄຊັນສັ່ງອາຫານຜ່ານເວັບສຳລັບຮ້ານອາຫານທີ່ໃຊ້ React, Node.js, Express, ແລະ MongoDB."
+          },
+          "vnocr": {
+            "title": "Recognized Vietnam Sentence",
+            "desc": "ລະບົບ OCR ຮັບຮູ້ຂໍ້ຄວາມພາສາຫວຽດນາມໂດຍໃຊ້ CRAFT ແລະ CRNN ໃນ PyTorch, ແລະໃຫ້ບໍລິການຜ່ານ Flask."
+          },
+          "tfidf": {
+            "title": "NLP TF-IDF Naive Bayes",
+            "desc": "ຕົວຈັດປະເພດຂໍ້ຄວາມ TF-IDF + Naive Bayes ຖືກຂຽນຂຶ້ນໃໝ່ທັງໝົດໃນ C11, ໂດຍບໍ່ໄດ້ໃຊ້ຫ້ອງສະໝຸດພາຍນອກໃດໆ."
+          },
+          "betterworld": {
+            "title": "A Better World",
+            "desc": "ນີ້ແມ່ນເກມສະແດງບົດບາດ 2D ທີ່ຂຽນດ້ວຍ Java AWT/Swing, ໂດຍບໍ່ຕ້ອງໃຊ້ເຄື່ອງຈັກເກມ."
+          }
+        },
+        "experience": {
+          "title": "ປະສົບການ",
+          "items": {
+            "0": {
+              "years": "ວັນທີ 20 ກໍລະກົດ - ປະຈຸບັນ",
+              "org": "ສະຕູດິໂອອອກແບບ Analox",
+              "role": "ພະນັກງານຝຶກງານຄົ້ນຄວ້າ"
+            }
           }
         },
         "education": {
           "title": "ການສຶກສາ",
           "items": {
             "0": {
-              "years": "2023 – 2027",
+              "years": "2023 – ປະຈຸບັນ",
               "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີ ຮ່າໂນ້ຍ",
-              "role": "ປະລິນຍາຕີວິທະຍາສາດສາຂາວິທະຍາສາດຄອມພິວເຕີ, SoICT"
+              "role": "ປະລິນຍາຕີ ສາຂາວິທະຍາສາດຄອມພິວເຕີ, SoICT"
             },
             "1": {
               "years": "2019 – 2022",
@@ -994,16 +1146,54 @@ export const resources = {
             "title": "LaoTypo",
             "desc": "Інструмент перевірки орфографії лаоською мовою, розроблений у Analox Design Studio."
           },
-          "kadaan": {
-            "title": "KADAAN",
-            "desc": "Дошка обміну документами для вчителів лаоської мови."
+          "threadpool": {
+            "title": "Thread Pooling",
+            "desc": "Пул потоків із пріоритетом запису C11, підтримка старіння завдань, пауза/відновлення та моніторинг через ncurses; зменшена затримка на 22–28% (с. 99)."
+          },
+          "ecommerce": {
+            "title": "Web E-Commerce",
+            "desc": "Повноцінний застосунок для електронної комерції з React 19, Vite, Tailwind CSS v4, Express та Docker."
+          },
+          "hospital": {
+            "title": "Hospital App",
+            "desc": "Кросплатформний лікарняний застосунок, створений за допомогою Flutter, Riverpod та GoRouter."
+          },
+          "jtodo": {
+            "title": "Jtodo",
+            "desc": "Програма для керування завданнями на комп'ютері з використанням C#, WPF та .NET на основі моделі MVVM."
+          },
+          "restaurant": {
+            "title": "Website Order in Restaurant",
+            "desc": "Веб-додаток для замовлення їжі для ресторанів, що використовує React, Node.js, Express та MongoDB."
+          },
+          "vnocr": {
+            "title": "Recognized Vietnam Sentence",
+            "desc": "Система OCR розпізнає в'єтнамський текст за допомогою CRAFT та CRNN на PyTorch та обслуговує через Flask."
+          },
+          "tfidf": {
+            "title": "NLP TF-IDF Naive Bayes",
+            "desc": "Текстовий класифікатор TF-IDF + наївний баєсівський був написаний з нуля на C11, без використання будь-яких зовнішніх бібліотек."
+          },
+          "betterworld": {
+            "title": "A Better World",
+            "desc": "Це двовимірна рольова гра, написана на Java AWT/Swing, без використання ігрового движка."
+          }
+        },
+        "experience": {
+          "title": "Досвід",
+          "items": {
+            "0": {
+              "years": "20 липня – дотепер",
+              "org": "Дизайн-студія Analox",
+              "role": "Стажер-дослідник"
+            }
           }
         },
         "education": {
           "title": "Освіта",
           "items": {
             "0": {
-              "years": "2023 – 2027",
+              "years": "2023 – Зараз",
               "org": "Ханойський університет науки і технологій",
               "role": "Бакалавр наук з комп'ютерних наук, SoICT"
             },

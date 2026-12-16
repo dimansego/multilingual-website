@@ -1,6 +1,9 @@
 {
   "$comment": "Native-reviewer corrections. Format: { \"<locale>\": { \"<key>\": \"<corrected text>\" } }. Applied after every translate run and never overwritten (TR-7).",
-  "lo": {},
+  "lo": {
+      "bannavong.hero.role": "ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ, HUST SoICT · ຜູ້ກວດສອບການແປພາສາລາວ",
+      "bannavong.education.items.0.role": "ປະລິນຍາຕີ ສາຂາວິທະຍາສາດຄອມພິວເຕີ, SoICT"
+  },
   "km": {},
   "uk": {},
   "en": {}
