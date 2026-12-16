@@ -1,0 +1,15 @@
+/* Layout B — sidebar (Kimheng). Member-specific styles only (UI-4). */
+body { background: var(--surface); }
+.layout-b {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+  gap: var(--space-3);
+  align-items: start;
+}
+.layout-b aside { display: grid; gap: var(--space-3); }
+.layout-b aside profile-hero { padding-bottom: var(--space-1); }
+.layout-b aside .contact-links a { width: 100%; }
+.layout-b .layout-b__main { display: grid; gap: var(--space-3); }
+@media (max-width: 640px) {
+  .layout-b { grid-template-columns: 1fr; }
+}

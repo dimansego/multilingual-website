@@ -1,0 +1,15 @@
+/* Layout C — hero band (Đạt). Member-specific styles only (UI-4). */
+.hero-band { background: var(--accent); color: var(--on-accent); }
+.hero-band__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: var(--space-3); flex-wrap: wrap;
+}
+.hero-band contact-links a {
+  background: transparent; color: var(--on-accent);
+  border-color: rgb(255 255 255 / 0.7);
+}
+.hero-band contact-links a:hover { border-color: var(--on-accent); background: rgb(255 255 255 / 0.1); }
+.layout-c .grid-3 > cv-section { height: 100%; }
+@media (max-width: 640px) {
+  .hero-band__inner { flex-direction: column; padding-bottom: var(--space-4); }
+}

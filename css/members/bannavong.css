@@ -1,0 +1,3 @@
+/* Layout A — single column (Bannavong). Member-specific styles only (UI-4). */
+.layout-a { max-width: 860px; }
+.layout-a profile-hero { padding-bottom: var(--space-2); }

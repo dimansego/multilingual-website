@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi" class="i18n-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="bannavong.meta.title"></title>
+  <meta name="description" data-i18n-attr="content:bannavong.meta.description">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Sans+Lao+Looped:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/members/bannavong.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/i18next@27.2.13/dist/umd/i18next.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/i18next-browser-languagedetector@8.3.1/dist/umd/i18nextBrowserLanguageDetector.min.js"></script>
+  <script type="module" src="../js/main.js"></script>
+</head>
+<body>
+  <!-- Layout A — single column. Tags + attributes only; all text comes from js/i18n.js. -->
+  <site-header></site-header>
+
+  <main class="container layout-a stack">
+    <profile-hero member="bannavong" photo="../assets/img/members/bannavong.webp"></profile-hero>
+
+    <cv-section member="bannavong" key="projects">
+      <div class="grid grid-2">
+        <project-card member="bannavong" key="projects.laotypo" href="https://github.com/SengathitBannavong/laotypo"></project-card>
+        <project-card member="bannavong" key="projects.kadaan" href="https://github.com/SengathitBannavong"></project-card>
+      </div>
+    </cv-section>
+
+    <cv-section member="bannavong" key="education">
+      <cv-timeline member="bannavong" key="education" count="2"></cv-timeline>
+    </cv-section>
+
+    <cv-section member="bannavong" key="skills">
+      <skill-tags items="cplusplus,react,nodedotjs,postgresql,docker,tailwindcss" icons="true"></skill-tags>
+    </cv-section>
+
+    <contact-links github="https://github.com/SengathitBannavong" linkedin="https://www.linkedin.com/"></contact-links>
+  </main>
+
+  <site-footer></site-footer>
+</body>
+</html>

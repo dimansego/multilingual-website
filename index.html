@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi" class="i18n-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="index.meta.title"></title>
+  <meta name="description" data-i18n-attr="content:index.meta.description">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Sans+Lao+Looped:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/i18next@27.2.13/dist/umd/i18next.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/i18next-browser-languagedetector@8.3.1/dist/umd/i18nextBrowserLanguageDetector.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <site-header></site-header>
+
+  <main class="container">
+    <section class="landing-hero">
+      <p class="eyebrow" data-i18n="index.hero.eyebrow"></p>
+      <h1 data-i18n="index.hero.title"></h1>
+      <p class="landing-hero__lead" data-i18n="index.hero.lead"></p>
+    </section>
+
+    <div class="stack">
+      <section aria-labelledby="team-title">
+        <h2 class="cv-section__title" id="team-title" data-i18n="index.team.title"></h2>
+        <div class="grid grid-3">
+          <article class="card member-card">
+            <div class="avatar" data-initials="SB" aria-hidden="true"></div>
+            <h3 class="member-card__name" data-i18n="index.team.bannavong.name"></h3>
+            <p class="member-card__meta" data-i18n="index.team.bannavong.meta"></p>
+            <span class="tag" data-i18n="index.team.bannavong.reviews"></span>
+            <a class="member-card__link" href="members/bannavong.html" data-i18n="index.team.viewResume"></a>
+          </article>
+          <article class="card member-card">
+            <div class="avatar" data-initials="K" aria-hidden="true"></div>
+            <h3 class="member-card__name" data-i18n="index.team.kimheng.name"></h3>
+            <p class="member-card__meta" data-i18n="index.team.kimheng.meta"></p>
+            <span class="tag" data-i18n="index.team.kimheng.reviews"></span>
+            <a class="member-card__link" href="members/kimheng.html" data-i18n="index.team.viewResume"></a>
+          </article>
+          <article class="card member-card">
+            <div class="avatar" data-initials="Đ" aria-hidden="true"></div>
+            <h3 class="member-card__name" data-i18n="index.team.dat.name"></h3>
+            <p class="member-card__meta" data-i18n="index.team.dat.meta"></p>
+            <span class="tag" data-i18n="index.team.dat.reviews"></span>
+            <a class="member-card__link" href="members/dat.html" data-i18n="index.team.viewResume"></a>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="build-title">
+        <h2 class="cv-section__title" id="build-title" data-i18n="index.build.title"></h2>
+        <ol class="grid grid-4 steps">
+          <li class="card step">
+            <span class="step__num" aria-hidden="true"></span>
+            <h3 class="step__title" data-i18n="index.build.steps.0.title"></h3>
+            <p class="step__desc" data-i18n="index.build.steps.0.desc"></p>
+          </li>
+          <li class="card step">
+            <span class="step__num" aria-hidden="true"></span>
+            <h3 class="step__title" data-i18n="index.build.steps.1.title"></h3>
+            <p class="step__desc" data-i18n="index.build.steps.1.desc"></p>
+          </li>
+          <li class="card step">
+            <span class="step__num" aria-hidden="true"></span>
+            <h3 class="step__title" data-i18n="index.build.steps.2.title"></h3>
+            <p class="step__desc" data-i18n="index.build.steps.2.desc"></p>
+          </li>
+          <li class="card step">
+            <span class="step__num" aria-hidden="true"></span>
+            <h3 class="step__title" data-i18n="index.build.steps.3.title"></h3>
+            <p class="step__desc" data-i18n="index.build.steps.3.desc"></p>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <site-footer></site-footer>
+</body>
+</html>

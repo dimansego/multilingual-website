@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi" class="i18n-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="kimheng.meta.title"></title>
+  <meta name="description" data-i18n-attr="content:kimheng.meta.description">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Sans+Lao+Looped:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/members/kimheng.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/i18next@27.2.13/dist/umd/i18next.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/i18next-browser-languagedetector@8.3.1/dist/umd/i18nextBrowserLanguageDetector.min.js"></script>
+  <script type="module" src="../js/main.js"></script>
+</head>
+<body>
+  <!-- Layout B — sidebar. Replace the [placeholders] in js/i18n.js (vi) and the attributes below. -->
+  <site-header></site-header>
+
+  <main class="container">
+    <div class="layout-b">
+      <aside class="card">
+        <profile-hero member="kimheng" variant="card" photo="../assets/img/members/kimheng.webp"></profile-hero>
+        <cv-section member="kimheng" key="skills">
+          <skill-tags items="[Skill],[Skill],[Skill]"></skill-tags>
+        </cv-section>
+        <cv-section member="kimheng" key="contact">
+          <contact-links github="https://github.com/"></contact-links>
+        </cv-section>
+      </aside>
+
+      <div class="layout-b__main">
+        <cv-section class="card" member="kimheng" key="experience">
+          <cv-timeline member="kimheng" key="experience" count="2"></cv-timeline>
+        </cv-section>
+
+        <cv-section class="card" member="kimheng" key="projects">
+          <div class="grid grid-2">
+            <project-card member="kimheng" key="projects.project1" href="https://github.com/"></project-card>
+            <project-card member="kimheng" key="projects.project2" href="https://github.com/"></project-card>
+          </div>
+        </cv-section>
+      </div>
+    </div>
+  </main>
+
+  <site-footer></site-footer>
+</body>
+</html>

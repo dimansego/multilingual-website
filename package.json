@@ -1,0 +1,13 @@
+{
+  "name": "multilingual-static-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static multilingual team site (vi, en, km, lo, uk) with i18next and machine-translated resources.",
+  "type": "module",
+  "scripts": {
+    "translate": "node scripts/translate.js",
+    "check": "node scripts/check-keys.js",
+    "serve": "npx --yes http-server -c-1 -p 8080 ."
+  },
+  "engines": { "node": ">=18" }
+}
