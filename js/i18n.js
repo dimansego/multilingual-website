@@ -238,7 +238,7 @@ export const resources = {
       "common": {
         "nav": {
           "brand": "Team i18n",
-          "team": "Team",
+          "team": "Group",
           "bannavong": "Bannavong",
           "kimheng": "Kimheng",
           "dat": "Đạt",
@@ -252,79 +252,79 @@ export const resources = {
         "viewOnGithub": "View on GitHub →",
         "footer": {
           "copyright": "© {{year}} {{brand}} · Hanoi University of Science and Technology",
-          "mt": "Translated by machine (Google Translate)"
+          "mt": "Machine translation (Google Translate)"
         }
       },
       "index": {
         "meta": {
           "title": "Team i18n — Multilingual website",
-          "description": "A static team website shown in five languages with the i18next library."
+          "description": "The static website introduces the team and is displayed in five languages ​​thanks to the i18next library."
         },
         "hero": {
           "eyebrow": "HUST · IT4991 · 2026.1",
           "title": "Three members, five languages, one website.",
-          "lead": "A static resume site written once in Vietnamese and translated automatically into English, Lao, Khmer and Ukrainian, then checked by native speakers on the team."
+          "lead": "The static profile page is written once in Vietnamese, automatically translated into English, Lao, Khmer, and Ukrainian, and then reviewed by native-speaking members of the team."
         },
         "team": {
-          "title": "Team",
-          "viewResume": "View resume →",
+          "title": "Group",
+          "viewResume": "View profile →",
           "bannavong": {
             "name": "Seng Athit Bannavong",
-            "meta": "Lao student, K68 at HUST",
-            "reviews": "Reviews Lao"
+            "meta": "Lao students, K68 at HUST",
+            "reviews": "Lao language test"
           },
           "kimheng": {
             "name": "Kimheng",
-            "meta": "Cambodian student, K68 at HUST",
-            "reviews": "Reviews Khmer"
+            "meta": "Cambodian students, K68 at HUST.",
+            "reviews": "Khmer language test"
           },
           "dat": {
             "name": "Đạt",
-            "meta": "Ukrainian student, K68 at HUST",
-            "reviews": "Reviews Ukrainian"
+            "meta": "Ukrainian students, class of 68 at HUST.",
+            "reviews": "Ukrainian language test"
           }
         },
         "build": {
-          "title": "How this site is built",
+          "title": "How was this website made?",
           "steps": {
             "0": {
               "title": "Write once",
-              "desc": "All text lives in js/i18n.js, in Vietnamese."
+              "desc": "The entire document is located in js/i18n.js, in Vietnamese."
             },
             "1": {
-              "title": "Translate",
-              "desc": "A Node script sends it to Google Translate through Apps Script."
+              "title": "Pandemic",
+              "desc": "A Node script sends text to Google Translate via Apps Script."
             },
             "2": {
-              "title": "Review",
-              "desc": "Each member checks the language they speak natively."
+              "title": "Check",
+              "desc": "Each member checks their native language."
             },
             "3": {
-              "title": "Deploy",
-              "desc": "GitHub Actions checks the keys and publishes to GitHub Pages."
+              "title": "Deployment",
+              "desc": "GitHub Actions checks the keys and publishes them to GitHub Pages."
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "Seng Athit Bannavong — Resume",
-          "description": "Resume of Seng Athit Bannavong, Computer Science student at Hanoi University of Science and Technology."
+          "title": "Seng Athit Bannavong — Profile",
+          "description": "Profile of Seng Athit Bannavong, Computer Science student at Hanoi University of Science and Technology."
         },
         "hero": {
           "name": "Seng Athit Bannavong",
-          "role": "Computer Science student, HUST SoICT · Lao translation reviewer",
+          "role": "Computer Science student, HUST SoICT · Lao translation proofreader",
           "photoAlt": "Portrait of Seng Athit Bannavong"
         },
         "projects": {
-          "title": "Projects",
+          "title": "Project",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "Spell checker for Lao text, built at Analox Design Studio."
+            "desc": "Lao spell checker tool, developed at Analox Design Studio."
           },
           "kadaan": {
             "title": "KADAAN",
-            "desc": "Resource-sharing board for Lao teachers."
+            "desc": "A document sharing board for Lao teachers."
           }
         },
         "education": {
@@ -333,31 +333,31 @@ export const resources = {
             "0": {
               "years": "2023 – 2027",
               "org": "Hanoi University of Science and Technology",
-              "role": "B.Sc. Computer Science, SoICT"
+              "role": "Bachelor of Science in Computer Science, SoICT"
             },
             "1": {
               "years": "2019 – 2022",
               "org": "Phiawat High School",
-              "role": "Graduated with distinction"
+              "role": "Graduated with honors."
             }
           }
         },
         "skills": {
-          "title": "Skills"
+          "title": "Skill"
         }
       },
       "kimheng": {
         "meta": {
-          "title": "Kimheng — Resume",
-          "description": "Resume of Kimheng, student at Hanoi University of Science and Technology."
+          "title": "Kimheng — Profile",
+          "description": "This is the profile of Kimheng, a student at Hanoi University of Science and Technology."
         },
         "hero": {
           "name": "Kimheng",
-          "role": "[Role] · Khmer translation reviewer",
-          "photoAlt": "Portrait of Kimheng"
+          "role": "[Role] · Khmer Translation Checker",
+          "photoAlt": "Kimheng's portrait"
         },
         "skills": {
-          "title": "Skills"
+          "title": "Skill"
         },
         "contact": {
           "title": "Contact"
@@ -366,41 +366,41 @@ export const resources = {
           "title": "Experience",
           "items": {
             "0": {
-              "years": "[Years]",
+              "years": "[Year]",
               "org": "[Organization]",
-              "role": "[What you did, one line]"
+              "role": "[Work done, one line]"
             },
             "1": {
               "years": "2023 – 2027",
               "org": "Hanoi University of Science and Technology",
-              "role": "[Program]"
+              "role": "[Course Program]"
             }
           }
         },
         "projects": {
-          "title": "Projects",
+          "title": "Project",
           "project1": {
-            "title": "[Project name]",
-            "desc": "[One-line description]"
+            "title": "[Project Name]",
+            "desc": "[Describe a line]"
           },
           "project2": {
-            "title": "[Project name]",
-            "desc": "[One-line description]"
+            "title": "[Project Name]",
+            "desc": "[Describe a line]"
           }
         }
       },
       "dat": {
         "meta": {
-          "title": "Đạt — Resume",
-          "description": "Resume of Đạt, student at Hanoi University of Science and Technology."
+          "title": "Achieved — Profile",
+          "description": "This is the profile of Dat, a student at Hanoi University of Science and Technology."
         },
         "hero": {
           "name": "Đạt",
-          "role": "[Role] · Ukrainian translation reviewer",
-          "photoAlt": "Portrait of Đạt"
+          "role": "[Role] · Ukrainian Translation Checker",
+          "photoAlt": "Portrait photo of Dat"
         },
         "skills": {
-          "title": "Skills"
+          "title": "Skill"
         },
         "education": {
           "title": "Education",
@@ -408,12 +408,12 @@ export const resources = {
             "0": {
               "years": "2023 – 2027",
               "org": "Hanoi University of Science and Technology",
-              "role": "[Program]"
+              "role": "[Course Program]"
             }
           }
         },
         "languages": {
-          "title": "Languages",
+          "title": "Language",
           "items": {
             "0": {
               "lang": "Ukrainian",
@@ -430,27 +430,27 @@ export const resources = {
           }
         },
         "projects": {
-          "title": "Projects",
+          "title": "Project",
           "project1": {
-            "title": "[Project name]",
-            "desc": "[One-line description]"
+            "title": "[Project Name]",
+            "desc": "[Describe a line]"
           },
           "project2": {
-            "title": "[Project name]",
-            "desc": "[One-line description]"
+            "title": "[Project Name]",
+            "desc": "[Describe a line]"
           },
           "project3": {
-            "title": "[Project name]",
-            "desc": "[One-line description]"
+            "title": "[Project Name]",
+            "desc": "[Describe a line]"
           }
         },
         "experience": {
           "title": "Experience",
           "items": {
             "0": {
-              "years": "[Years]",
+              "years": "[Year]",
               "org": "[Organization]",
-              "role": "[What you did, one line]"
+              "role": "[Work done, one line]"
             }
           }
         }
@@ -467,7 +467,7 @@ export const resources = {
           "kimheng": "Kimheng",
           "dat": "Đạt",
           "language": "ភាសា",
-          "main": "ម៉ឺនុយមេ"
+          "main": "ការរុករកសំខាន់"
         },
         "contact": {
           "github": "GitHub",
@@ -476,18 +476,18 @@ export const resources = {
         "viewOnGithub": "មើលនៅលើ GitHub →",
         "footer": {
           "copyright": "© {{year}} {{brand}} · សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
-          "mt": "បកប្រែដោយម៉ាស៊ីន (Google Translate)"
+          "mt": "ការបកប្រែដោយម៉ាស៊ីន (Google Translate)"
         }
       },
       "index": {
         "meta": {
-          "title": "Team i18n — គេហទំព័រពហុភាសា",
-          "description": "គេហទំព័រណែនាំក្រុមបែបស្តាទិក ដែលបង្ហាញជាប្រាំភាសាដោយប្រើបណ្ណាល័យ i18next។"
+          "title": "ក្រុម i18n — គេហទំព័រពហុភាសា",
+          "description": "គេហទំព័រឋិតិវន្តណែនាំក្រុម ហើយត្រូវបានបង្ហាញជាប្រាំភាសា អរគុណចំពោះបណ្ណាល័យ i18next។"
         },
         "hero": {
           "eyebrow": "HUST · IT4991 · 2026.1",
-          "title": "សមាជិកបីនាក់ ប្រាំភាសា គេហទំព័រតែមួយ។",
-          "lead": "គេហទំព័រប្រវត្តិរូបបែបស្តាទិក ដែលសរសេរតែម្តងជាភាសាវៀតណាម ហើយបកប្រែដោយស្វ័យប្រវត្តិទៅជាភាសាអង់គ្លេស ឡាវ ខ្មែរ និងអ៊ុយក្រែន បន្ទាប់មកត្រូវបានពិនិត្យដោយសមាជិកក្រុមដែលជាម្ចាស់ភាសា។"
+          "title": "សមាជិកបីនាក់ ភាសាប្រាំ និងគេហទំព័រមួយ។",
+          "lead": "ទំព័រប្រវត្តិរូបឋិតិវន្តត្រូវបានសរសេរជាភាសាវៀតណាមម្តង បកប្រែដោយស្វ័យប្រវត្តិទៅជាភាសាអង់គ្លេស ឡាវ ខ្មែរ និងអ៊ុយក្រែន ហើយបន្ទាប់មកត្រូវបានពិនិត្យដោយសមាជិកក្រុមដែលនិយាយភាសាកំណើត។"
         },
         "team": {
           "title": "ក្រុម",
@@ -495,74 +495,74 @@ export const resources = {
           "bannavong": {
             "name": "Seng Athit Bannavong",
             "meta": "និស្សិតឡាវ K68 នៅ HUST",
-            "reviews": "ពិនិត្យភាសាឡាវ"
+            "reviews": "តេស្តភាសាឡាវ"
           },
           "kimheng": {
             "name": "Kimheng",
-            "meta": "និស្សិតកម្ពុជា K68 នៅ HUST",
-            "reviews": "ពិនិត្យភាសាខ្មែរ"
+            "meta": "និស្សិតកម្ពុជា K68 នៅ HUST ។",
+            "reviews": "តេស្តភាសាខ្មែរ"
           },
           "dat": {
             "name": "Đạt",
-            "meta": "និស្សិតអ៊ុយក្រែន K68 នៅ HUST",
-            "reviews": "ពិនិត្យភាសាអ៊ុយក្រែន"
+            "meta": "និស្សិតអ៊ុយក្រែន ថ្នាក់ទី 68 នៅ HUST។",
+            "reviews": "ការធ្វើតេស្តភាសាអ៊ុយក្រែន"
           }
         },
         "build": {
-          "title": "របៀបដែលគេហទំព័រនេះត្រូវបានបង្កើត",
+          "title": "តើគេហទំព័រនេះបង្កើតឡើងយ៉ាងដូចម្តេច?",
           "steps": {
             "0": {
-              "title": "សរសេរតែម្តង",
-              "desc": "អត្ថបទទាំងអស់ស្ថិតនៅក្នុង js/i18n.js ជាភាសាវៀតណាម។"
+              "title": "សរសេរម្តង",
+              "desc": "ឯកសារទាំងមូលមានទីតាំងនៅក្នុង js/i18n.js ជាភាសាវៀតណាម។"
             },
             "1": {
-              "title": "បកប្រែ",
+              "title": "ការរាតត្បាតសកល",
               "desc": "ស្គ្រីប Node ផ្ញើអត្ថបទទៅ Google Translate តាមរយៈ Apps Script។"
             },
             "2": {
               "title": "ពិនិត្យ",
-              "desc": "សមាជិកម្នាក់ៗពិនិត្យភាសាកំណើតរបស់ខ្លួន។"
+              "desc": "សមាជិកម្នាក់ៗពិនិត្យមើលភាសាកំណើតរបស់ពួកគេ។"
             },
             "3": {
-              "title": "ដាក់ឱ្យដំណើរការ",
-              "desc": "GitHub Actions ពិនិត្យសោ ហើយបោះផ្សាយទៅ GitHub Pages។"
+              "title": "ការដាក់ពង្រាយ",
+              "desc": "GitHub Actions ពិនិត្យមើលសោរ ហើយផ្សព្វផ្សាយវាទៅកាន់ទំព័រ GitHub។"
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "Seng Athit Bannavong — ប្រវត្តិរូប",
-          "description": "ប្រវត្តិរូបរបស់ Seng Athit Bannavong និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រ នៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ។"
+          "title": "សេង អាធិត បាណាវង្ស — ប្រវត្តិរូប",
+          "description": "ប្រវត្តិរូបសង្ខេបរបស់លោក សេង អាទិត្យ បានណាវង្ស និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រនៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ។"
         },
         "hero": {
           "name": "Seng Athit Bannavong",
-          "role": "និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រ HUST SoICT · អ្នកពិនិត្យការបកប្រែភាសាឡាវ",
-          "photoAlt": "រូបថតរបស់ Seng Athit Bannavong"
+          "role": "និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រ HUST SoICT · អ្នកកែអត្ថបទបកប្រែភាសាឡាវ",
+          "photoAlt": "រូបគំនូររបស់លោក សេង អាទិត្យ បាណាវង្ស"
         },
         "projects": {
           "title": "គម្រោង",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "ឧបករណ៍ពិនិត្យអក្ខរាវិរុទ្ធភាសាឡាវ បង្កើតនៅ Analox Design Studio។"
+            "desc": "ឧបករណ៍ពិនិត្យអក្ខរាវិរុទ្ធភាសាឡាវ ដែលត្រូវបានបង្កើតឡើងនៅ Analox Design Studio។"
           },
           "kadaan": {
             "title": "KADAAN",
-            "desc": "ក្តារចែករំលែកឯកសារសម្រាប់គ្រូបង្រៀនឡាវ។"
+            "desc": "ក្ដារចែករំលែកឯកសារសម្រាប់គ្រូបង្រៀនឡាវ។"
           }
         },
         "education": {
-          "title": "ការសិក្សា",
+          "title": "ការអប់រំ",
           "items": {
             "0": {
-              "years": "2023 – 2027",
+              "years": "២០២៣ – ២០២៧",
               "org": "សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
-              "role": "បរិញ្ញាបត្រវិទ្យាសាស្ត្រកុំព្យូទ័រ SoICT"
+              "role": "បរិញ្ញាបត្រវិទ្យាសាស្ត្រផ្នែកវិទ្យាសាស្ត្រកុំព្យូទ័រ, SoICT"
             },
             "1": {
-              "years": "2019 – 2022",
-              "org": "វិទ្យាល័យ Phiawat",
-              "role": "បញ្ចប់ការសិក្សាដោយនិទ្ទេសល្អប្រសើរ"
+              "years": "២០១៩ – ២០២២",
+              "org": "វិទ្យាល័យភៀវ៉ាត",
+              "role": "បានបញ្ចប់ការសិក្សាដោយកិត្តិយស។"
             }
           }
         },
@@ -572,13 +572,13 @@ export const resources = {
       },
       "kimheng": {
         "meta": {
-          "title": "Kimheng — ប្រវត្តិរូប",
-          "description": "ប្រវត្តិរូបរបស់ Kimheng និស្សិតនៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ។"
+          "title": "គីមហេង — ប្រវត្តិរូប",
+          "description": "នេះ​ជា​ប្រវត្តិរូប​របស់ Kimheng ជា​និស្សិត​នៅ​សាកលវិទ្យាល័យ​វិទ្យាសាស្ត្រ និង​បច្ចេកវិទ្យា​ហាណូយ។"
         },
         "hero": {
           "name": "Kimheng",
-          "role": "[តួនាទី] · អ្នកពិនិត្យការបកប្រែភាសាខ្មែរ",
-          "photoAlt": "រូបថតរបស់ Kimheng"
+          "role": "[តួនាទី] · អ្នកត្រួតពិនិត្យការបកប្រែភាសាខ្មែរ",
+          "photoAlt": "រូបគំនូររបស់ គឹមហេង"
         },
         "skills": {
           "title": "ជំនាញ"
@@ -591,11 +591,11 @@ export const resources = {
           "items": {
             "0": {
               "years": "[ឆ្នាំ]",
-              "org": "[ស្ថាប័ន]",
-              "role": "[អ្វីដែលបានធ្វើ មួយបន្ទាត់]"
+              "org": "[អង្គការ]",
+              "role": "[ការងាររួចរាល់ មួយបន្ទាត់]"
             },
             "1": {
-              "years": "2023 – 2027",
+              "years": "២០២៣ – ២០២៧",
               "org": "សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
               "role": "[កម្មវិធីសិក្សា]"
             }
@@ -605,32 +605,32 @@ export const resources = {
           "title": "គម្រោង",
           "project1": {
             "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ការពិពណ៌នាមួយបន្ទាត់]"
+            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
           },
           "project2": {
             "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ការពិពណ៌នាមួយបន្ទាត់]"
+            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
           }
         }
       },
       "dat": {
         "meta": {
-          "title": "Đạt — ប្រវត្តិរូប",
-          "description": "ប្រវត្តិរូបរបស់ Đạt និស្សិតនៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ។"
+          "title": "សម្រេចបាន — ប្រវត្តិរូប",
+          "description": "នេះ​ជា​ប្រវត្តិរូប​របស់ ដាត ជា​និស្សិត​នៅ​សាកលវិទ្យាល័យ​វិទ្យាសាស្ត្រ និង​បច្ចេកវិទ្យា​ហាណូយ។"
         },
         "hero": {
           "name": "Đạt",
-          "role": "[តួនាទី] · អ្នកពិនិត្យការបកប្រែភាសាអ៊ុយក្រែន",
-          "photoAlt": "រូបថតរបស់ Đạt"
+          "role": "[តួនាទី] · អ្នកត្រួតពិនិត្យការបកប្រែភាសាអ៊ុយក្រែន",
+          "photoAlt": "រូបថតព័ត៌មានផ្ទាល់ខ្លួនរបស់ ដេត"
         },
         "skills": {
           "title": "ជំនាញ"
         },
         "education": {
-          "title": "ការសិក្សា",
+          "title": "ការអប់រំ",
           "items": {
             "0": {
-              "years": "2023 – 2027",
+              "years": "២០២៣ – ២០២៧",
               "org": "សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
               "role": "[កម្មវិធីសិក្សា]"
             }
@@ -640,15 +640,15 @@ export const resources = {
           "title": "ភាសា",
           "items": {
             "0": {
-              "lang": "ភាសាអ៊ុយក្រែន",
+              "lang": "អ៊ុយក្រែន",
               "level": "[កម្រិត]"
             },
             "1": {
-              "lang": "ភាសាវៀតណាម",
+              "lang": "វៀតណាម",
               "level": "[កម្រិត]"
             },
             "2": {
-              "lang": "ភាសាអង់គ្លេស",
+              "lang": "អង់គ្លេស",
               "level": "[កម្រិត]"
             }
           }
@@ -657,15 +657,15 @@ export const resources = {
           "title": "គម្រោង",
           "project1": {
             "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ការពិពណ៌នាមួយបន្ទាត់]"
+            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
           },
           "project2": {
             "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ការពិពណ៌នាមួយបន្ទាត់]"
+            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
           },
           "project3": {
             "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ការពិពណ៌នាមួយបន្ទាត់]"
+            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
           }
         },
         "experience": {
@@ -673,8 +673,8 @@ export const resources = {
           "items": {
             "0": {
               "years": "[ឆ្នាំ]",
-              "org": "[ស្ថាប័ន]",
-              "role": "[អ្វីដែលបានធ្វើ មួយបន្ទាត់]"
+              "org": "[អង្គការ]",
+              "role": "[ការងាររួចរាល់ មួយបន្ទាត់]"
             }
           }
         }
@@ -686,12 +686,12 @@ export const resources = {
       "common": {
         "nav": {
           "brand": "Team i18n",
-          "team": "ທີມ",
+          "team": "ກຸ່ມ",
           "bannavong": "Bannavong",
           "kimheng": "Kimheng",
           "dat": "Đạt",
           "language": "ພາສາ",
-          "main": "ເມນູຫຼັກ"
+          "main": "ການນຳທາງຫຼັກ"
         },
         "contact": {
           "github": "GitHub",
@@ -700,79 +700,79 @@ export const resources = {
         "viewOnGithub": "ເບິ່ງໃນ GitHub →",
         "footer": {
           "copyright": "© {{year}} {{brand}} · ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ",
-          "mt": "ແປໂດຍເຄື່ອງ (Google Translate)"
+          "mt": "ການແປພາສາດ້ວຍເຄື່ອງຈັກ (Google Translate)"
         }
       },
       "index": {
         "meta": {
-          "title": "Team i18n — ເວັບໄຊຫຼາຍພາສາ",
-          "description": "ເວັບໄຊແນະນຳທີມແບບສະຖິດ ສະແດງເປັນຫ້າພາສາດ້ວຍຫ້ອງສະໝຸດ i18next."
+          "title": "ທີມ i18n — ເວັບໄຊທ໌ຫຼາຍພາສາ",
+          "description": "ເວັບໄຊທ໌ຄົງທີ່ແນະນຳທີມງານ ແລະ ສະແດງເປັນຫ້າພາສາ ຂໍຂອບໃຈຫ້ອງສະໝຸດ i18next."
         },
         "hero": {
           "eyebrow": "HUST · IT4991 · 2026.1",
-          "title": "ສະມາຊິກສາມຄົນ, ຫ້າພາສາ, ເວັບໄຊດຽວ.",
-          "lead": "ເວັບໄຊຊີວະປະຫວັດແບບສະຖິດ ທີ່ຂຽນເທື່ອດຽວເປັນພາສາຫວຽດນາມ ແລ້ວແປອັດຕະໂນມັດເປັນພາສາອັງກິດ, ລາວ, ຂະແມ ແລະ ຢູເຄຣນ, ຈາກນັ້ນກວດກາໂດຍສະມາຊິກທີມທີ່ເປັນເຈົ້າຂອງພາສາ."
+          "title": "ສາມສະມາຊິກ, ຫ້າພາສາ, ໜຶ່ງເວັບໄຊທ໌.",
+          "lead": "ໜ້າໂປຣໄຟລ໌ຄົງທີ່ຈະຖືກຂຽນເປັນພາສາຫວຽດນາມຄັ້ງດຽວ, ແລ້ວຈະຖືກແປເປັນພາສາອັງກິດ, ລາວ, ຂະເໝນ ແລະ ຢູເຄຣນໂດຍອັດຕະໂນມັດ, ແລະ ຫຼັງຈາກນັ້ນຈະຖືກກວດສອບໂດຍສະມາຊິກທີ່ເວົ້າພາສາພື້ນເມືອງຂອງທີມງານ."
         },
         "team": {
-          "title": "ທີມ",
-          "viewResume": "ເບິ່ງຊີວະປະຫວັດ →",
+          "title": "ກຸ່ມ",
+          "viewResume": "ເບິ່ງໂປຣໄຟລ໌ →",
           "bannavong": {
             "name": "Seng Athit Bannavong",
-            "meta": "ນັກສຶກສາລາວ, K68 ທີ່ HUST",
-            "reviews": "ກວດພາສາລາວ"
+            "meta": "ນັກຮຽນລາວ, K68 ທີ່ HUST",
+            "reviews": "ການທົດສອບພາສາລາວ"
           },
           "kimheng": {
             "name": "Kimheng",
-            "meta": "ນັກສຶກສາກຳປູເຈຍ, K68 ທີ່ HUST",
-            "reviews": "ກວດພາສາຂະແມ"
+            "meta": "ນັກສຶກສາກຳປູເຈຍ, K68 ຢູ່ HUST.",
+            "reviews": "ການທົດສອບພາສາຂະແມ"
           },
           "dat": {
             "name": "Đạt",
-            "meta": "ນັກສຶກສາຢູເຄຣນ, K68 ທີ່ HUST",
-            "reviews": "ກວດພາສາຢູເຄຣນ"
+            "meta": "ນັກສຶກສາຢູເຄຣນ, ລຸ້ນທີ 68 ທີ່ HUST.",
+            "reviews": "ການທົດສອບພາສາຢູເຄຣນ"
           }
         },
         "build": {
-          "title": "ເວັບໄຊນີ້ສ້າງຂຶ້ນແນວໃດ",
+          "title": "ເວັບໄຊທ໌ນີ້ຖືກສ້າງຂຶ້ນມາແນວໃດ?",
           "steps": {
             "0": {
               "title": "ຂຽນເທື່ອດຽວ",
-              "desc": "ຂໍ້ຄວາມທັງໝົດຢູ່ໃນ js/i18n.js ເປັນພາສາຫວຽດນາມ."
+              "desc": "ເອກະສານທັງໝົດແມ່ນຢູ່ໃນ js/i18n.js, ເປັນພາສາຫວຽດນາມ."
             },
             "1": {
-              "title": "ແປ",
+              "title": "ການ​ລະ​ບາດ​ໃຫຍ່",
               "desc": "ສະຄຣິບ Node ສົ່ງຂໍ້ຄວາມໄປຫາ Google Translate ຜ່ານ Apps Script."
             },
             "2": {
-              "title": "ກວດກາ",
-              "desc": "ສະມາຊິກແຕ່ລະຄົນກວດກາພາສາແມ່ຂອງຕົນເອງ."
+              "title": "ກວດສອບ",
+              "desc": "ສະມາຊິກແຕ່ລະຄົນກວດສອບພາສາພື້ນເມືອງຂອງຕົນເອງ."
             },
             "3": {
-              "title": "ເຜີຍແຜ່",
-              "desc": "GitHub Actions ກວດກາຄີ ແລະ ເຜີຍແຜ່ຂຶ້ນ GitHub Pages."
+              "title": "ການນຳໃຊ້",
+              "desc": "GitHub Actions ກວດສອບກະແຈ ແລະ ເຜີຍແຜ່ພວກມັນໃນໜ້າ GitHub."
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "Seng Athit Bannavong — ຊີວະປະຫວັດ",
-          "description": "ຊີວະປະຫວັດຂອງ Seng Athit Bannavong, ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ ທີ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
+          "title": "ແສງອາທິດ ບັນນາວົງ — ໂປຣໄຟລ໌",
+          "description": "ໂປຣໄຟລ໌ຂອງ ແສງອາທິດ ບັນນະວົງ, ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ ທີ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
         },
         "hero": {
           "name": "Seng Athit Bannavong",
-          "role": "ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ, HUST SoICT · ຜູ້ກວດການແປພາສາລາວ",
-          "photoAlt": "ຮູບຂອງ Seng Athit Bannavong"
+          "role": "ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ, HUST SoICT · ໂປຣແກຣມກວດສອບການແປພາສາລາວ",
+          "photoAlt": "ຮູບແຕ້ມຂອງ ແສງອາທິດ ບັນນະວົງ"
         },
         "projects": {
           "title": "ໂຄງການ",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "ເຄື່ອງມືກວດຄຳສະກົດພາສາລາວ, ສ້າງທີ່ Analox Design Studio."
+            "desc": "ເຄື່ອງມືກວດສອບການສະກົດຄຳພາສາລາວ, ພັດທະນາຢູ່ Analox Design Studio."
           },
           "kadaan": {
             "title": "KADAAN",
-            "desc": "ກະດານແບ່ງປັນເອກະສານສຳລັບຄູອາຈານລາວ."
+            "desc": "ກະດານແບ່ງປັນເອກະສານສຳລັບຄູສອນພາສາລາວ."
           }
         },
         "education": {
@@ -780,13 +780,13 @@ export const resources = {
           "items": {
             "0": {
               "years": "2023 – 2027",
-              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ",
-              "role": "ປະລິນຍາຕີ ວິທະຍາສາດຄອມພິວເຕີ, SoICT"
+              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີ ຮ່າໂນ້ຍ",
+              "role": "ປະລິນຍາຕີວິທະຍາສາດສາຂາວິທະຍາສາດຄອມພິວເຕີ, SoICT"
             },
             "1": {
               "years": "2019 – 2022",
-              "org": "ໂຮງຮຽນມັດທະຍົມສົມບູນພຽວັດ",
-              "role": "ຈົບການສຶກສາດ້ວຍຜົນການຮຽນດີເດັ່ນ"
+              "org": "ໂຮງຮຽນມັດທະຍົມຕອນປາຍເພຍວັດ",
+              "role": "ຈົບການສຶກສາດ້ວຍກຽດນິຍົມ."
             }
           }
         },
@@ -796,13 +796,13 @@ export const resources = {
       },
       "kimheng": {
         "meta": {
-          "title": "Kimheng — ຊີວະປະຫວັດ",
-          "description": "ຊີວະປະຫວັດຂອງ Kimheng, ນັກສຶກສາທີ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
+          "title": "ກິມເຮງ — ໂປຣໄຟລ໌",
+          "description": "ນີ້ແມ່ນໂປຣໄຟລ໌ຂອງ Kimheng, ນັກສຶກສາຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
         },
         "hero": {
           "name": "Kimheng",
-          "role": "[ບົດບາດ] · ຜູ້ກວດການແປພາສາຂະແມ",
-          "photoAlt": "ຮູບຂອງ Kimheng"
+          "role": "[ໜ້າທີ່] · ຕົວກວດສອບການແປພາສາຂະເໝນ",
+          "photoAlt": "ຮູບຂອງ ກິມເຮງ"
         },
         "skills": {
           "title": "ທັກສະ"
@@ -816,11 +816,11 @@ export const resources = {
             "0": {
               "years": "[ປີ]",
               "org": "[ອົງກອນ]",
-              "role": "[ສິ່ງທີ່ໄດ້ເຮັດ, ໜຶ່ງແຖວ]"
+              "role": "[ວຽກສຳເລັດແລ້ວ, ໜຶ່ງແຖວ]"
             },
             "1": {
               "years": "2023 – 2027",
-              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ",
+              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີ ຮ່າໂນ້ຍ",
               "role": "[ຫຼັກສູດ]"
             }
           }
@@ -829,23 +829,23 @@ export const resources = {
           "title": "ໂຄງການ",
           "project1": {
             "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ຄຳອະທິບາຍໜຶ່ງແຖວ]"
+            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
           },
           "project2": {
             "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ຄຳອະທິບາຍໜຶ່ງແຖວ]"
+            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
           }
         }
       },
       "dat": {
         "meta": {
-          "title": "Đạt — ຊີວະປະຫວັດ",
-          "description": "ຊີວະປະຫວັດຂອງ Đạt, ນັກສຶກສາທີ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
+          "title": "ບັນລຸແລ້ວ — ໂປຣໄຟລ໌",
+          "description": "ນີ້ແມ່ນໂປຣໄຟລ໌ຂອງ Dat, ນັກສຶກສາຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
         },
         "hero": {
           "name": "Đạt",
-          "role": "[ບົດບາດ] · ຜູ້ກວດການແປພາສາຢູເຄຣນ",
-          "photoAlt": "ຮູບຂອງ Đạt"
+          "role": "[ໜ້າທີ່] · ຜູ້ກວດສອບການແປພາສາຢູເຄຣນ",
+          "photoAlt": "ຮູບຖ່າຍສ່ວນຕົວຂອງ Dat"
         },
         "skills": {
           "title": "ທັກສະ"
@@ -855,7 +855,7 @@ export const resources = {
           "items": {
             "0": {
               "years": "2023 – 2027",
-              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ",
+              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີ ຮ່າໂນ້ຍ",
               "role": "[ຫຼັກສູດ]"
             }
           }
@@ -868,7 +868,7 @@ export const resources = {
               "level": "[ລະດັບ]"
             },
             "1": {
-              "lang": "ພາສາຫວຽດນາມ",
+              "lang": "ຫວຽດນາມ",
               "level": "[ລະດັບ]"
             },
             "2": {
@@ -881,15 +881,15 @@ export const resources = {
           "title": "ໂຄງການ",
           "project1": {
             "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ຄຳອະທິບາຍໜຶ່ງແຖວ]"
+            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
           },
           "project2": {
             "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ຄຳອະທິບາຍໜຶ່ງແຖວ]"
+            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
           },
           "project3": {
             "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ຄຳອະທິບາຍໜຶ່ງແຖວ]"
+            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
           }
         },
         "experience": {
@@ -898,7 +898,7 @@ export const resources = {
             "0": {
               "years": "[ປີ]",
               "org": "[ອົງກອນ]",
-              "role": "[ສິ່ງທີ່ໄດ້ເຮັດ, ໜຶ່ງແຖວ]"
+              "role": "[ວຽກສຳເລັດແລ້ວ, ໜຶ່ງແຖວ]"
             }
           }
         }
@@ -910,12 +910,12 @@ export const resources = {
       "common": {
         "nav": {
           "brand": "Team i18n",
-          "team": "Команда",
+          "team": "Група",
           "bannavong": "Bannavong",
           "kimheng": "Kimheng",
           "dat": "Đạt",
           "language": "Мова",
-          "main": "Головна навігація"
+          "main": "Основна навігація"
         },
         "contact": {
           "github": "GitHub",
@@ -929,74 +929,74 @@ export const resources = {
       },
       "index": {
         "meta": {
-          "title": "Team i18n — багатомовний сайт",
-          "description": "Статичний сайт команди п’ятьма мовами на основі бібліотеки i18next."
+          "title": "Команда i18n — Багатомовний вебсайт",
+          "description": "Статичний вебсайт представляє команду та відображається п'ятьма мовами завдяки бібліотеці i18next."
         },
         "hero": {
           "eyebrow": "HUST · IT4991 · 2026.1",
-          "title": "Троє учасників, п’ять мов, один сайт.",
-          "lead": "Статичний сайт-резюме, написаний один раз в’єтнамською та автоматично перекладений англійською, лаоською, кхмерською й українською, а потім перевірений носіями мов у команді."
+          "title": "Три учасники, п'ять мов, один вебсайт.",
+          "lead": "Статична сторінка профілю пишеться один раз в'єтнамською мовою, автоматично перекладається англійською, лаоською, кхмерською та українською мовами, а потім перевіряється носіями мови членами команди."
         },
         "team": {
-          "title": "Команда",
-          "viewResume": "Переглянути резюме →",
+          "title": "Група",
+          "viewResume": "Переглянути профіль →",
           "bannavong": {
             "name": "Seng Athit Bannavong",
-            "meta": "З Лаосу, навчається в HUST (K68)",
-            "reviews": "Перевіряє лаоську"
+            "meta": "Лаоські студенти, K68 в HUST",
+            "reviews": "Тест з лаоської мови"
           },
           "kimheng": {
             "name": "Kimheng",
-            "meta": "З Камбоджі, навчається в HUST (K68)",
-            "reviews": "Перевіряє кхмерську"
+            "meta": "Камбоджійські студенти, K68 в HUST.",
+            "reviews": "Тест з кхмерської мови"
           },
           "dat": {
             "name": "Đạt",
-            "meta": "З України, навчається в HUST (K68)",
-            "reviews": "Перевіряє українську"
+            "meta": "Українські студенти, випуск 68, ХУСТ.",
+            "reviews": "Тест з української мови"
           }
         },
         "build": {
-          "title": "Як створено цей сайт",
+          "title": "Як було створено цей вебсайт?",
           "steps": {
             "0": {
-              "title": "Пишемо один раз",
-              "desc": "Увесь текст зберігається в js/i18n.js в’єтнамською."
+              "title": "Напишіть один раз",
+              "desc": "Весь документ знаходиться у js/i18n.js, в'єтнамською мовою."
             },
             "1": {
-              "title": "Перекладаємо",
+              "title": "Пандемія",
               "desc": "Скрипт Node надсилає текст до Google Translate через Apps Script."
             },
             "2": {
-              "title": "Перевіряємо",
+              "title": "Перевірити",
               "desc": "Кожен учасник перевіряє свою рідну мову."
             },
             "3": {
-              "title": "Публікуємо",
-              "desc": "GitHub Actions перевіряє ключі та публікує сайт на GitHub Pages."
+              "title": "Розгортання",
+              "desc": "Дії GitHub перевіряють ключі та публікують їх на сторінках GitHub."
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "Seng Athit Bannavong — резюме",
-          "description": "Резюме Seng Athit Bannavong, студента комп’ютерних наук Ханойського університету науки і технологій."
+          "title": "Сенг Атхіт Баннавонг — Профіль",
+          "description": "Профіль студента факультету інформатики Ханойського університету науки і технологій Сенга Атіта Баннавонга."
         },
         "hero": {
           "name": "Seng Athit Bannavong",
-          "role": "Студент комп’ютерних наук, HUST SoICT · рецензент перекладу лаоською",
-          "photoAlt": "Портрет Seng Athit Bannavong"
+          "role": "Студент факультету інформатики, HUST SoICT · Коректор перекладів з лаоської мови",
+          "photoAlt": "Портрет Сенга Атіта Баннавонга"
         },
         "projects": {
-          "title": "Проєкти",
+          "title": "Демонструвати",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "Інструмент перевірки правопису лаоської мови, створений в Analox Design Studio."
+            "desc": "Інструмент перевірки орфографії лаоською мовою, розроблений у Analox Design Studio."
           },
           "kadaan": {
             "title": "KADAAN",
-            "desc": "Дошка обміну матеріалами для вчителів у Лаосі."
+            "desc": "Дошка обміну документами для вчителів лаоської мови."
           }
         },
         "education": {
@@ -1005,31 +1005,31 @@ export const resources = {
             "0": {
               "years": "2023 – 2027",
               "org": "Ханойський університет науки і технологій",
-              "role": "Бакалавр комп’ютерних наук, SoICT"
+              "role": "Бакалавр наук з комп'ютерних наук, SoICT"
             },
             "1": {
               "years": "2019 – 2022",
-              "org": "Середня школа Phiawat",
-              "role": "Випуск із відзнакою"
+              "org": "Середня школа Фіават",
+              "role": "Закінчив з відзнакою."
             }
           }
         },
         "skills": {
-          "title": "Навички"
+          "title": "Майстерність"
         }
       },
       "kimheng": {
         "meta": {
-          "title": "Kimheng — резюме",
-          "description": "Резюме Kimheng, Ханойський університет науки і технологій."
+          "title": "Кімхен — Профіль",
+          "description": "Це профіль Кімхенга, студента Ханойського університету науки і технологій."
         },
         "hero": {
           "name": "Kimheng",
-          "role": "[Роль] · рецензент перекладу кхмерською",
-          "photoAlt": "Портрет Kimheng"
+          "role": "[Роль] · Перевірка кхмерського перекладу",
+          "photoAlt": "Портрет Кімхенга"
         },
         "skills": {
-          "title": "Навички"
+          "title": "Майстерність"
         },
         "contact": {
           "title": "Контакти"
@@ -1038,41 +1038,41 @@ export const resources = {
           "title": "Досвід",
           "items": {
             "0": {
-              "years": "[Роки]",
+              "years": "[Рік]",
               "org": "[Організація]",
-              "role": "[Що робили, один рядок]"
+              "role": "[Робота виконана, один рядок]"
             },
             "1": {
               "years": "2023 – 2027",
               "org": "Ханойський університет науки і технологій",
-              "role": "[Програма]"
+              "role": "[Програма курсу]"
             }
           }
         },
         "projects": {
-          "title": "Проєкти",
+          "title": "Демонструвати",
           "project1": {
-            "title": "[Назва проєкту]",
-            "desc": "[Опис в один рядок]"
+            "title": "[Назва проекту]",
+            "desc": "[Опишіть рядок]"
           },
           "project2": {
-            "title": "[Назва проєкту]",
-            "desc": "[Опис в один рядок]"
+            "title": "[Назва проекту]",
+            "desc": "[Опишіть рядок]"
           }
         }
       },
       "dat": {
         "meta": {
-          "title": "Đạt — резюме",
-          "description": "Резюме Đạt, Ханойський університет науки і технологій."
+          "title": "Досягнуто — Профіль",
+          "description": "Це профіль Дата, студента Ханойського університету науки і технологій."
         },
         "hero": {
           "name": "Đạt",
-          "role": "[Роль] · рецензент перекладу українською",
-          "photoAlt": "Портрет Đạt"
+          "role": "[Роль] · Перевірка українського перекладу",
+          "photoAlt": "Портретне фото Дата"
         },
         "skills": {
-          "title": "Навички"
+          "title": "Майстерність"
         },
         "education": {
           "title": "Освіта",
@@ -1080,19 +1080,19 @@ export const resources = {
             "0": {
               "years": "2023 – 2027",
               "org": "Ханойський університет науки і технологій",
-              "role": "[Програма]"
+              "role": "[Програма курсу]"
             }
           }
         },
         "languages": {
-          "title": "Мови",
+          "title": "Мова",
           "items": {
             "0": {
-              "lang": "Українська",
+              "lang": "українська",
               "level": "[Рівень]"
             },
             "1": {
-              "lang": "В’єтнамська",
+              "lang": "В'єтнамська",
               "level": "[Рівень]"
             },
             "2": {
@@ -1102,27 +1102,27 @@ export const resources = {
           }
         },
         "projects": {
-          "title": "Проєкти",
+          "title": "Демонструвати",
           "project1": {
-            "title": "[Назва проєкту]",
-            "desc": "[Опис в один рядок]"
+            "title": "[Назва проекту]",
+            "desc": "[Опишіть рядок]"
           },
           "project2": {
-            "title": "[Назва проєкту]",
-            "desc": "[Опис в один рядок]"
+            "title": "[Назва проекту]",
+            "desc": "[Опишіть рядок]"
           },
           "project3": {
-            "title": "[Назва проєкту]",
-            "desc": "[Опис в один рядок]"
+            "title": "[Назва проекту]",
+            "desc": "[Опишіть рядок]"
           }
         },
         "experience": {
           "title": "Досвід",
           "items": {
             "0": {
-              "years": "[Роки]",
+              "years": "[Рік]",
               "org": "[Організація]",
-              "role": "[Що робили, один рядок]"
+              "role": "[Робота виконана, один рядок]"
             }
           }
         }

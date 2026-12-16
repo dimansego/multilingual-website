@@ -164,7 +164,9 @@ async function appsScriptBatch(texts, target) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     let json;
     try { json = JSON.parse(text); } catch { throw new Error("response is not JSON — is the Web App deployed with access 'Anyone'?"); }
-    if (!json.ok) throw new Error(json.error || "unknown Apps Script error");
+    if (!json.ok) {
+      throw new Error(json.error || "response has no \"ok\" field: the deployed Code.gs is not scripts/apps-script/Code.gs; paste it and deploy a new version");
+    }
     return json;
   });
   if (!Array.isArray(data.translations) || data.translations.length !== texts.length) {
