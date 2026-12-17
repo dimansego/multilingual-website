@@ -124,6 +124,20 @@
     "kimheng.github.title": "GitHub Activity",
     "kimheng.github.statsAlt": "GitHub stats for Kimheng99",
     "kimheng.github.langsAlt": "Most used languages of Kimheng99",
-    "kimheng.github.streakAlt": "GitHub contribution streak of Kimheng99"
+    "kimheng.github.streakAlt": "GitHub contribution streak of Kimheng99",
+    "common.nav.team": "Team",
+    "index.team.title": "Team",
+    "index.meta.description": "A static site introducing our team, shown in five languages with the i18next library.",
+    "index.team.bannavong.meta": "Lao student, K68 at HUST",
+    "index.team.kimheng.meta": "Cambodian student, K68 at HUST",
+    "index.team.dat.meta": "Ukrainian student, K68 at HUST",
+    "index.team.bannavong.reviews": "Reviews the Lao translation",
+    "index.team.kimheng.reviews": "Reviews the Khmer translation",
+    "index.team.dat.reviews": "Reviews the Ukrainian translation",
+    "index.build.steps.1.title": "Translate",
+    "index.build.steps.2.title": "Review",
+    "index.build.steps.3.title": "Deploy",
+    "index.build.steps.0.desc": "Every line of text on the site is written in Vietnamese in js/i18n.js.",
+    "index.build.steps.3.desc": "GitHub Actions checks the translation keys, then publishes the site to GitHub Pages."
   }
 }

@@ -33,7 +33,7 @@ export const resources = {
       },
       "index": {
         "meta": {
-          "title": "Team i18n — Trang web đa ngôn ngữ",
+          "title": "Team i18n · Trang web đa ngôn ngữ",
           "description": "Trang web tĩnh giới thiệu nhóm, hiển thị bằng năm ngôn ngữ nhờ thư viện i18next."
         },
         "hero": {
@@ -47,17 +47,17 @@ export const resources = {
           "bannavong": {
             "name": "Seng Athit Bannavong",
             "meta": "Sinh viên Lào, K68 tại HUST",
-            "reviews": "Kiểm tra tiếng Lào"
+            "reviews": "Duyệt bản dịch tiếng Lào"
           },
           "kimheng": {
             "name": "Kimheng",
             "meta": "Sinh viên Campuchia, K68 tại HUST",
-            "reviews": "Kiểm tra tiếng Khmer"
+            "reviews": "Duyệt bản dịch tiếng Khmer"
           },
           "dat": {
             "name": "Đạt",
             "meta": "Sinh viên Ukraina, K68 tại HUST",
-            "reviews": "Kiểm tra tiếng Ukraina"
+            "reviews": "Duyệt bản dịch tiếng Ukraina"
           }
         },
         "build": {
@@ -65,26 +65,26 @@ export const resources = {
           "steps": {
             "0": {
               "title": "Viết một lần",
-              "desc": "Toàn bộ văn bản nằm trong js/i18n.js, bằng tiếng Việt."
+              "desc": "Mọi dòng chữ trên trang được viết bằng tiếng Việt trong js/i18n.js."
             },
             "1": {
-              "title": "Dịch",
+              "title": "Dịch tự động",
               "desc": "Một script Node gửi văn bản tới Google Dịch thông qua Apps Script."
             },
             "2": {
-              "title": "Kiểm tra",
+              "title": "Duyệt bản dịch",
               "desc": "Mỗi thành viên kiểm tra ngôn ngữ mẹ đẻ của mình."
             },
             "3": {
               "title": "Triển khai",
-              "desc": "GitHub Actions kiểm tra các khóa và xuất bản lên GitHub Pages."
+              "desc": "GitHub Actions kiểm tra khóa dịch rồi đưa trang lên GitHub Pages."
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "Seng Athit Bannavong — Hồ sơ",
+          "title": "Seng Athit Bannavong · Hồ sơ",
           "description": "Hồ sơ của Seng Athit Bannavong, sinh viên Khoa học Máy tính tại Đại học Bách khoa Hà Nội."
         },
         "hero": {
@@ -230,7 +230,7 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "Đạt — Hồ sơ",
+          "title": "Đạt · Hồ sơ",
           "description": "Hồ sơ của Đạt, sinh viên tại Đại học Bách khoa Hà Nội."
         },
         "hero": {
@@ -301,7 +301,7 @@ export const resources = {
       "common": {
         "nav": {
           "brand": "Team i18n",
-          "team": "Group",
+          "team": "Team",
           "bannavong": "Bannavong",
           "kimheng": "Kimheng",
           "dat": "Đạt",
@@ -320,8 +320,8 @@ export const resources = {
       },
       "index": {
         "meta": {
-          "title": "Team i18n — Multilingual website",
-          "description": "The static website introduces the team and is displayed in five languages ​​thanks to the i18next library."
+          "title": "Team i18n · Multilingual website",
+          "description": "A static site introducing our team, shown in five languages with the i18next library."
         },
         "hero": {
           "eyebrow": "HUST · IT4991 · 2026.1",
@@ -329,22 +329,22 @@ export const resources = {
           "lead": "The static profile page is written once in Vietnamese, automatically translated into English, Lao, Khmer, and Ukrainian, and then reviewed by native-speaking members of the team."
         },
         "team": {
-          "title": "Group",
+          "title": "Team",
           "viewResume": "View profile →",
           "bannavong": {
             "name": "Seng Athit Bannavong",
-            "meta": "Lao students, K68 at HUST",
-            "reviews": "Lao language test"
+            "meta": "Lao student, K68 at HUST",
+            "reviews": "Reviews the Lao translation"
           },
           "kimheng": {
             "name": "Kimheng",
-            "meta": "Cambodian students, K68 at HUST.",
-            "reviews": "Khmer language test"
+            "meta": "Cambodian student, K68 at HUST",
+            "reviews": "Reviews the Khmer translation"
           },
           "dat": {
             "name": "Đạt",
-            "meta": "Ukrainian students, class of 68 at HUST.",
-            "reviews": "Ukrainian language test"
+            "meta": "Ukrainian student, K68 at HUST",
+            "reviews": "Reviews the Ukrainian translation"
           }
         },
         "build": {
@@ -352,26 +352,26 @@ export const resources = {
           "steps": {
             "0": {
               "title": "Write once",
-              "desc": "The entire document is located in js/i18n.js, in Vietnamese."
+              "desc": "Every line of text on the site is written in Vietnamese in js/i18n.js."
             },
             "1": {
-              "title": "Pandemic",
+              "title": "Translate",
               "desc": "A Node script sends text to Google Translate via Apps Script."
             },
             "2": {
-              "title": "Check",
+              "title": "Review",
               "desc": "Each member checks their native language."
             },
             "3": {
-              "title": "Deployment",
-              "desc": "GitHub Actions checks the keys and publishes them to GitHub Pages."
+              "title": "Deploy",
+              "desc": "GitHub Actions checks the translation keys, then publishes the site to GitHub Pages."
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "Seng Athit Bannavong — Profile",
+          "title": "Seng Athit Bannavong · Profile",
           "description": "Profile of Seng Athit Bannavong, Computer Science student at Hanoi University of Science and Technology."
         },
         "hero": {
@@ -517,7 +517,7 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "Achieved — Profile",
+          "title": "Achieved · Profile",
           "description": "This is the profile of Dat, a student at Hanoi University of Science and Technology."
         },
         "hero": {
@@ -607,7 +607,7 @@ export const resources = {
       },
       "index": {
         "meta": {
-          "title": "ក្រុម i18n — គេហទំព័រពហុភាសា",
+          "title": "ក្រុម i18n · គេហទំព័រពហុភាសា",
           "description": "គេហទំព័រឋិតិវន្តណែនាំក្រុម ហើយត្រូវបានបង្ហាញជាប្រាំភាសា អរគុណចំពោះបណ្ណាល័យ i18next។"
         },
         "hero": {
@@ -621,17 +621,17 @@ export const resources = {
           "bannavong": {
             "name": "Seng Athit Bannavong",
             "meta": "និស្សិតឡាវ K68 នៅ HUST",
-            "reviews": "តេស្តភាសាឡាវ"
+            "reviews": "ពិនិត្យមើលការបកប្រែភាសាឡាវ"
           },
           "kimheng": {
             "name": "Kimheng",
             "meta": "និស្សិតកម្ពុជា K68 នៅ HUST ។",
-            "reviews": "តេស្តភាសាខ្មែរ"
+            "reviews": "ពិនិត្យមើលការបកប្រែជាភាសាខ្មែរ"
           },
           "dat": {
             "name": "Đạt",
             "meta": "និស្សិតអ៊ុយក្រែន ថ្នាក់ទី 68 នៅ HUST។",
-            "reviews": "ការធ្វើតេស្តភាសាអ៊ុយក្រែន"
+            "reviews": "ពិនិត្យមើលការបកប្រែជាភាសាអ៊ុយក្រែន"
           }
         },
         "build": {
@@ -639,26 +639,26 @@ export const resources = {
           "steps": {
             "0": {
               "title": "សរសេរម្តង",
-              "desc": "ឯកសារទាំងមូលមានទីតាំងនៅក្នុង js/i18n.js ជាភាសាវៀតណាម។"
+              "desc": "អត្ថបទទាំងអស់នៅលើទំព័រនេះត្រូវបានសរសេរជាភាសាវៀតណាមជា js/i18n.js។"
             },
             "1": {
-              "title": "ការរាតត្បាតសកល",
+              "title": "ការបកប្រែដោយស្វ័យប្រវត្តិ",
               "desc": "ស្គ្រីប Node ផ្ញើអត្ថបទទៅ Google Translate តាមរយៈ Apps Script។"
             },
             "2": {
-              "title": "ពិនិត្យ",
+              "title": "ពិនិត្យមើលការបកប្រែ",
               "desc": "សមាជិកម្នាក់ៗពិនិត្យមើលភាសាកំណើតរបស់ពួកគេ។"
             },
             "3": {
               "title": "ការដាក់ពង្រាយ",
-              "desc": "GitHub Actions ពិនិត្យមើលសោរ ហើយផ្សព្វផ្សាយវាទៅកាន់ទំព័រ GitHub។"
+              "desc": "GitHub Actions ពិនិត្យមើល​សោ​បកប្រែ ហើយបន្ទាប់មក​ផ្សព្វផ្សាយ​ទំព័រ​ទៅកាន់ GitHub Pages។"
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "សេង អាធិត បាណាវង្ស — ប្រវត្តិរូប",
+          "title": "សេង អាធិត បាណាវង្ស · ប្រវត្តិរូប",
           "description": "ប្រវត្តិរូបសង្ខេបរបស់លោក សេង អាទិត្យ បានណាវង្ស និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រនៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ។"
         },
         "hero": {
@@ -804,7 +804,7 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "សម្រេចបាន — ប្រវត្តិរូប",
+          "title": "សម្រេចបាន · ប្រវត្តិរូប",
           "description": "នេះ​ជា​ប្រវត្តិរូប​របស់ ដាត ជា​និស្សិត​នៅ​សាកលវិទ្យាល័យ​វិទ្យាសាស្ត្រ និង​បច្ចេកវិទ្យា​ហាណូយ។"
         },
         "hero": {
@@ -894,7 +894,7 @@ export const resources = {
       },
       "index": {
         "meta": {
-          "title": "ທີມ i18n — ເວັບໄຊທ໌ຫຼາຍພາສາ",
+          "title": "ທີມ i18n · ເວັບໄຊທ໌ຫຼາຍພາສາ",
           "description": "ເວັບໄຊທ໌ຄົງທີ່ແນະນຳທີມງານ ແລະ ສະແດງເປັນຫ້າພາສາ ຂໍຂອບໃຈຫ້ອງສະໝຸດ i18next."
         },
         "hero": {
@@ -908,17 +908,17 @@ export const resources = {
           "bannavong": {
             "name": "Seng Athit Bannavong",
             "meta": "ນັກຮຽນລາວ, K68 ທີ່ HUST",
-            "reviews": "ການທົດສອບພາສາລາວ"
+            "reviews": "ທົບທວນການແປພາສາລາວ"
           },
           "kimheng": {
             "name": "Kimheng",
             "meta": "ນັກສຶກສາກຳປູເຈຍ, K68 ຢູ່ HUST.",
-            "reviews": "ການທົດສອບພາສາຂະແມ"
+            "reviews": "ທົບທວນການແປພາສາຂະເໝນ"
           },
           "dat": {
             "name": "Đạt",
             "meta": "ນັກສຶກສາຢູເຄຣນ, ລຸ້ນທີ 68 ທີ່ HUST.",
-            "reviews": "ການທົດສອບພາສາຢູເຄຣນ"
+            "reviews": "ທົບທວນການແປພາສາຢູເຄຣນ"
           }
         },
         "build": {
@@ -926,26 +926,26 @@ export const resources = {
           "steps": {
             "0": {
               "title": "ຂຽນເທື່ອດຽວ",
-              "desc": "ເອກະສານທັງໝົດແມ່ນຢູ່ໃນ js/i18n.js, ເປັນພາສາຫວຽດນາມ."
+              "desc": "ຂໍ້ຄວາມທັງໝົດໃນໜ້ານີ້ແມ່ນຂຽນເປັນພາສາຫວຽດນາມໃນ js/i18n.js."
             },
             "1": {
-              "title": "ການ​ລະ​ບາດ​ໃຫຍ່",
+              "title": "ການແປພາສາອັດຕະໂນມັດ",
               "desc": "ສະຄຣິບ Node ສົ່ງຂໍ້ຄວາມໄປຫາ Google Translate ຜ່ານ Apps Script."
             },
             "2": {
-              "title": "ກວດສອບ",
+              "title": "ກວດສອບການແປພາສາ",
               "desc": "ສະມາຊິກແຕ່ລະຄົນກວດສອບພາສາພື້ນເມືອງຂອງຕົນເອງ."
             },
             "3": {
               "title": "ການນຳໃຊ້",
-              "desc": "GitHub Actions ກວດສອບກະແຈ ແລະ ເຜີຍແຜ່ພວກມັນໃນໜ້າ GitHub."
+              "desc": "GitHub Actions ກວດສອບລະຫັດການແປ ແລະ ຫຼັງຈາກນັ້ນເຜີຍແຜ່ໜ້າເວັບໄປຫາ GitHub Pages."
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "ແສງອາທິດ ບັນນາວົງ — ໂປຣໄຟລ໌",
+          "title": "ແສງອາທິດ ບັນນະວົງ · ໂປຣໄຟລ໌",
           "description": "ໂປຣໄຟລ໌ຂອງ ແສງອາທິດ ບັນນະວົງ, ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ ທີ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
         },
         "hero": {
@@ -1091,7 +1091,7 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "ບັນລຸແລ້ວ — ໂປຣໄຟລ໌",
+          "title": "ບັນລຸຜົນສຳເລັດ · ໂປຣໄຟລ໌",
           "description": "ນີ້ແມ່ນໂປຣໄຟລ໌ຂອງ Dat, ນັກສຶກສາຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
         },
         "hero": {
@@ -1181,7 +1181,7 @@ export const resources = {
       },
       "index": {
         "meta": {
-          "title": "Команда i18n — Багатомовний вебсайт",
+          "title": "Команда i18n · Багатомовний вебсайт",
           "description": "Статичний вебсайт представляє команду та відображається п'ятьма мовами завдяки бібліотеці i18next."
         },
         "hero": {
@@ -1195,17 +1195,17 @@ export const resources = {
           "bannavong": {
             "name": "Seng Athit Bannavong",
             "meta": "Лаоські студенти, K68 в HUST",
-            "reviews": "Тест з лаоської мови"
+            "reviews": "Перегляньте переклад з лаоської мови"
           },
           "kimheng": {
             "name": "Kimheng",
             "meta": "Камбоджійські студенти, K68 в HUST.",
-            "reviews": "Тест з кхмерської мови"
+            "reviews": "Перегляньте кхмерський переклад"
           },
           "dat": {
             "name": "Đạt",
             "meta": "Українські студенти, випуск 68, ХУСТ.",
-            "reviews": "Тест з української мови"
+            "reviews": "Перегляньте український переклад"
           }
         },
         "build": {
@@ -1213,26 +1213,26 @@ export const resources = {
           "steps": {
             "0": {
               "title": "Напишіть один раз",
-              "desc": "Весь документ знаходиться у js/i18n.js, в'єтнамською мовою."
+              "desc": "Весь текст на цій сторінці написаний в'єтнамською мовою за допомогою js/i18n.js."
             },
             "1": {
-              "title": "Пандемія",
+              "title": "Автоматичний переклад",
               "desc": "Скрипт Node надсилає текст до Google Translate через Apps Script."
             },
             "2": {
-              "title": "Перевірити",
+              "title": "Переглянути переклад",
               "desc": "Кожен учасник перевіряє свою рідну мову."
             },
             "3": {
               "title": "Розгортання",
-              "desc": "Дії GitHub перевіряють ключі та публікують їх на сторінках GitHub."
+              "desc": "Дії GitHub перевіряють ключ перекладу, а потім публікують сторінку на GitHub Pages."
             }
           }
         }
       },
       "bannavong": {
         "meta": {
-          "title": "Сенг Атхіт Баннавонг — Профіль",
+          "title": "Сенг Атхіт Баннавонг · Профіль",
           "description": "Профіль студента факультету інформатики Ханойського університету науки і технологій Сенга Атіта Баннавонга."
         },
         "hero": {
@@ -1378,7 +1378,7 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "Досягнуто — Профіль",
+          "title": "Досягнуто · Профіль",
           "description": "Це профіль Дата, студента Ханойського університету науки і технологій."
         },
         "hero": {

@@ -4,13 +4,13 @@
 /** Site root URL, so links and assets work under the GitHub Pages sub-path /<repo>/ (NFR-1). */
 export const SITE_ROOT = new URL("../../", import.meta.url);
 
-/** Locales in switcher order; labels are each language's own name (FR-3). */
+/** Locales in switcher order; labels are each language's own name (FR-3). badge: short code for the index tiles (UA, not UK, to avoid "United Kingdom"). */
 export const LANGS = [
-  { code: "vi", short: "VI", name: "Tiếng Việt" },
-  { code: "en", short: "EN", name: "English" },
-  { code: "lo", short: "ລາວ", name: "ພາສາລາວ" },
-  { code: "km", short: "ខ្មែរ", name: "ភាសាខ្មែរ" },
-  { code: "uk", short: "УКР", name: "Українська" },
+  { code: "vi", badge: "VN", short: "VI", name: "Tiếng Việt" },
+  { code: "en", badge: "EN", short: "EN", name: "English" },
+  { code: "lo", badge: "LA", short: "ລາວ", name: "ພາສາລາວ" },
+  { code: "km", badge: "KH", short: "ខ្មែរ", name: "ភាសាខ្មែរ" },
+  { code: "uk", badge: "UA", short: "УКР", name: "Українська" },
 ];
 
 /** Development mode: local server, file preview, or ?debug in the URL. */
