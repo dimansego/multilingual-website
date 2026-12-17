@@ -77,6 +77,8 @@ site-header { display: block; position: sticky; top: 0; z-index: 10; background:
 }
 .site-header__brand { font-weight: 700; color: var(--ink); font-size: var(--fs-body); }
 .site-header__brand:hover { text-decoration: none; }
+.site-header__brand { display: inline-flex; align-items: center; gap: 10px; }
+.site-header__logo { width: 48px; height: 48px; flex: none; }
 .site-header__nav { display: flex; gap: var(--space-3); flex-wrap: wrap; }
 .site-header__nav a { color: var(--muted); }
 .site-header__nav a[aria-current="page"] { color: var(--accent); font-weight: 600; }

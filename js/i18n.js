@@ -92,15 +92,35 @@ export const resources = {
           "role": "Sinh viên Khoa học Máy tính, HUST SoICT · Người kiểm tra bản dịch tiếng Lào",
           "photoAlt": "Ảnh chân dung của Seng Athit Bannavong"
         },
+        "about": {
+          "title": "Giới thiệu",
+          "desc": "Tôi là sinh viên Khoa học Máy tính đến từ Lào, đang học tại Đại học Bách khoa Hà Nội. Tôi thích lập trình hệ thống và tự xây dựng mọi thứ từ đầu để hiểu cách chúng hoạt động. Hiện tại tôi tập trung chủ yếu vào LaoTypo, công cụ kiểm tra chính tả tiếng Lào."
+        },
+        "experience": {
+          "title": "Kinh nghiệm",
+          "items": {
+            "0": {
+              "years": "Học kỳ 2026.1",
+              "org": "SoICT",
+              "role": "Thực tập kỹ thuật (IT4991) · Xây dựng trang web đa ngôn ngữ này cùng Kimheng và Đạt"
+            },
+            "1": {
+              "years": "07/2026 – Hiện tại",
+              "org": "Analox Design Studio",
+              "role": "Thực tập sinh nghiên cứu (từ xa) · Phụ trách chính LaoTypo"
+            }
+          }
+        },
         "projects": {
           "title": "Dự án",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "Công cụ kiểm tra chính tả tiếng Lào, xây dựng tại Analox Design Studio."
+            "desc": "Công cụ kiểm tra chính tả tiếng Lào chạy trên trình duyệt: tách từ theo quy tắc chữ viết, phát hiện từ không có trong từ điển và gợi ý cách sửa.",
+            "link": "Xem bản demo →"
           },
           "threadpool": {
             "title": "Thread Pooling",
-            "desc": "Thread pool có độ ưu tiên viết bằng C11, hỗ trợ task aging, tạm dừng/tiếp tục và giám sát bằng ncurses; giảm độ trễ p99 22–28%."
+            "desc": "Thread pool có độ ưu tiên viết bằng C11, hỗ trợ task aging, tạm dừng/tiếp tục và giám sát bằng ncurses."
           },
           "ecommerce": {
             "title": "Web E-Commerce",
@@ -108,7 +128,7 @@ export const resources = {
           },
           "hospital": {
             "title": "Hospital App",
-            "desc": "Ứng dụng bệnh viện đa nền tảng xây dựng bằng Flutter, Riverpod và GoRouter."
+            "desc": "Ứng dụng bệnh viện đa nền tảng có chỉ đường trong nhà, xây dựng bằng Flutter, Riverpod và GoRouter."
           },
           "jtodo": {
             "title": "Jtodo",
@@ -131,14 +151,25 @@ export const resources = {
             "desc": "Trò chơi nhập vai 2D viết bằng Java AWT/Swing, không dùng game engine."
           }
         },
-        "experience": {
-          "title": "Kinh nghiệm",
+        "interests": {
+          "title": "Lĩnh vực quan tâm",
           "items": {
-            "0": {
-              "years": "20/07 - Hiện tại",
-              "org": "Analox Design Studio",
-              "role": "Thực tập sinh nghiên cứu"
-            }
+            "0": "Lập trình hệ thống và tính toán hiệu năng cao (HPC)",
+            "1": "Kỹ thuật hạ tầng (infrastructure engineering)",
+            "2": "Công nghệ cho tiếng Lào",
+            "3": "Phần mềm cho doanh nghiệp SME tại Lào"
+          }
+        },
+        "skills": {
+          "title": "Kỹ năng"
+        },
+        "languages": {
+          "title": "Ngôn ngữ",
+          "items": {
+            "0": "Tiếng Lào (tiếng mẹ đẻ)",
+            "1": "Tiếng Việt",
+            "2": "Tiếng Anh",
+            "3": "Tiếng Thái"
           }
         },
         "education": {
@@ -155,9 +186,6 @@ export const resources = {
               "role": "Tốt nghiệp loại xuất sắc"
             }
           }
-        },
-        "skills": {
-          "title": "Kỹ năng"
         }
       },
       "kimheng": {
@@ -379,15 +407,35 @@ export const resources = {
           "role": "Computer Science student, HUST SoICT · Lao translation proofreader",
           "photoAlt": "Portrait of Seng Athit Bannavong"
         },
+        "about": {
+          "title": "Introduce",
+          "desc": "I am a Computer Science student from Laos, studying at Hanoi University of Science and Technology. I enjoy system programming and building things from scratch to understand how they work. Currently, I am focusing primarily on LaoTypo, a Lao spell-checking tool."
+        },
+        "experience": {
+          "title": "Experience",
+          "items": {
+            "0": {
+              "years": "Semester 2026.1",
+              "org": "SoICT",
+              "role": "Technical Internship (IT4991) · Building this multilingual website with Kimheng and Đạt"
+            },
+            "1": {
+              "years": "07/2026 – Present",
+              "org": "Analox Design Studio",
+              "role": "Remote Research Intern · Main Supervisor: LaoTypo"
+            }
+          }
+        },
         "projects": {
           "title": "Project",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "Lao spell checker tool, developed at Analox Design Studio."
+            "desc": "This Lao spell checker runs in your browser: it breaks down words according to spelling rules, detects words not found in the dictionary, and suggests corrections.",
+            "link": "View demo →"
           },
           "threadpool": {
             "title": "Thread Pooling",
-            "desc": "Thread pool with C11 priority writing, support for task aging, pause/resume, and monitoring via ncurses; reduced latency by 22–28% (p99)."
+            "desc": "Thread pools with priority written in C11 support task aging, pause/resume, and monitoring via ncurses."
           },
           "ecommerce": {
             "title": "Web E-Commerce",
@@ -395,7 +443,7 @@ export const resources = {
           },
           "hospital": {
             "title": "Hospital App",
-            "desc": "A cross-platform hospital application built using Flutter, Riverpod, and GoRouter."
+            "desc": "A cross-platform hospital app with indoor navigation, built using Flutter, Riverpod, and GoRouter."
           },
           "jtodo": {
             "title": "Jtodo",
@@ -418,14 +466,25 @@ export const resources = {
             "desc": "This is a 2D role-playing game written in Java AWT/Swing, without using a game engine."
           }
         },
-        "experience": {
-          "title": "Experience",
+        "interests": {
+          "title": "Area of ​​interest",
           "items": {
-            "0": {
-              "years": "July 20th - Present",
-              "org": "Analox Design Studio",
-              "role": "Research Intern"
-            }
+            "0": "High-performance computing (HPC) systems programming",
+            "1": "Infrastructure engineering",
+            "2": "Technology for the Lao language",
+            "3": "Software for SMEs in Laos"
+          }
+        },
+        "skills": {
+          "title": "Skill"
+        },
+        "languages": {
+          "title": "Language",
+          "items": {
+            "0": "Lao (mother tongue)",
+            "1": "Vietnamese",
+            "2": "English",
+            "3": "Thai language"
           }
         },
         "education": {
@@ -442,9 +501,6 @@ export const resources = {
               "role": "Graduated with honors."
             }
           }
-        },
-        "skills": {
-          "title": "Skill"
         }
       },
       "kimheng": {
@@ -666,15 +722,35 @@ export const resources = {
           "role": "និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រ HUST SoICT · អ្នកកែអត្ថបទបកប្រែភាសាឡាវ",
           "photoAlt": "រូបគំនូររបស់លោក សេង អាទិត្យ បាណាវង្ស"
         },
+        "about": {
+          "title": "ណែនាំ",
+          "desc": "ខ្ញុំជានិស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រមកពីប្រទេសឡាវ កំពុងសិក្សានៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ។ ខ្ញុំចូលចិត្តសរសេរកម្មវិធីប្រព័ន្ធ និងបង្កើតរបស់របរពីដំបូង ដើម្បីយល់ពីរបៀបដែលវាដំណើរការ។ បច្ចុប្បន្ននេះ ខ្ញុំកំពុងផ្តោតជាសំខាន់លើ LaoTypo ដែលជាឧបករណ៍ពិនិត្យអក្ខរាវិរុទ្ធភាសាឡាវ។"
+        },
+        "experience": {
+          "title": "បទពិសោធន៍",
+          "items": {
+            "0": {
+              "years": "ឆមាសទី 2026.1",
+              "org": "SoICT",
+              "role": "កម្មសិក្សាបច្ចេកទេស (IT4991) · ការបង្កើតគេហទំព័រពហុភាសានេះជាមួយ Kimheng និង Đạt"
+            },
+            "1": {
+              "years": "០៧/២០២៦ – បច្ចុប្បន្ន",
+              "org": "Analox Design Studio",
+              "role": "អ្នកហាត់ការស្រាវជ្រាវពីចម្ងាយ · អ្នកត្រួតពិនិត្យសំខាន់៖ LaoTypo"
+            }
+          }
+        },
         "projects": {
           "title": "គម្រោង",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "ឧបករណ៍ពិនិត្យអក្ខរាវិរុទ្ធភាសាឡាវ ដែលត្រូវបានបង្កើតឡើងនៅ Analox Design Studio។"
+            "desc": "កម្មវិធីពិនិត្យអក្ខរាវិរុទ្ធភាសាឡាវនេះដំណើរការនៅក្នុងកម្មវិធីរុករករបស់អ្នក៖ វាបំបែកពាក្យទៅតាមច្បាប់អក្ខរាវិរុទ្ធ រកឃើញពាក្យដែលមិនមាននៅក្នុងវចនានុក្រម និងណែនាំការកែតម្រូវ។",
+            "link": "មើលការបង្ហាញ →"
           },
           "threadpool": {
             "title": "Thread Pooling",
-            "desc": "បណ្តុំខ្សែស្រឡាយជាមួយនឹងការសរសេរអាទិភាព C11 ការគាំទ្រសម្រាប់ភាពចាស់នៃភារកិច្ច ការផ្អាក/បន្ត និងការត្រួតពិនិត្យតាមរយៈ ncurses; កាត់បន្ថយភាពយឺតយ៉ាវពី 22–28% (ទំព័រ 99)។"
+            "desc": "បណ្តុំខ្សែស្រឡាយដែលមានអាទិភាពត្រូវបានសរសេរនៅក្នុង C11 គាំទ្រដល់ការធ្វើឱ្យចាស់នៃភារកិច្ច ផ្អាក/បន្ត និងត្រួតពិនិត្យតាមរយៈ ncurses។"
           },
           "ecommerce": {
             "title": "Web E-Commerce",
@@ -682,7 +758,7 @@ export const resources = {
           },
           "hospital": {
             "title": "Hospital App",
-            "desc": "កម្មវិធីមន្ទីរពេទ្យឆ្លងវេទិកាមួយ ដែលបង្កើតឡើងដោយប្រើ Flutter, Riverpod និង GoRouter។"
+            "desc": "កម្មវិធីមន្ទីរពេទ្យឆ្លងវេទិកាដែលមានការរុករកក្នុងផ្ទះ ដែលបង្កើតឡើងដោយប្រើ Flutter, Riverpod និង GoRouter។"
           },
           "jtodo": {
             "title": "Jtodo",
@@ -705,14 +781,25 @@ export const resources = {
             "desc": "នេះ​ជា​ហ្គេម​ដើរតួ​ 2D ដែល​សរសេរ​ជា Java AWT/Swing ដោយ​មិន​ប្រើ​ម៉ាស៊ីន​ហ្គេម​ទេ។"
           }
         },
-        "experience": {
-          "title": "បទពិសោធន៍",
+        "interests": {
+          "title": "តំបន់ដែលគួរឱ្យចាប់អារម្មណ៍",
           "items": {
-            "0": {
-              "years": "ថ្ងៃទី 20 ខែកក្កដា - បច្ចុប្បន្ន",
-              "org": "ស្ទូឌីយោរចនាអាណាឡុក",
-              "role": "អ្នកហាត់ការផ្នែកស្រាវជ្រាវ"
-            }
+            "0": "ការសរសេរកម្មវិធីប្រព័ន្ធកុំព្យូទ័រដំណើរការខ្ពស់ (HPC)",
+            "1": "វិស្វកម្មហេដ្ឋារចនាសម្ព័ន្ធ",
+            "2": "បច្ចេកវិទ្យាសម្រាប់ភាសាឡាវ",
+            "3": "កម្មវិធីសម្រាប់សហគ្រាសធុនតូច និងមធ្យមនៅប្រទេសឡាវ"
+          }
+        },
+        "skills": {
+          "title": "ជំនាញ"
+        },
+        "languages": {
+          "title": "ភាសា",
+          "items": {
+            "0": "ឡាវ (ភាសាកំណើត)",
+            "1": "វៀតណាម",
+            "2": "អង់គ្លេស",
+            "3": "ភាសាថៃ"
           }
         },
         "education": {
@@ -729,9 +816,6 @@ export const resources = {
               "role": "បានបញ្ចប់ការសិក្សាដោយកិត្តិយស។"
             }
           }
-        },
-        "skills": {
-          "title": "ជំនាញ"
         }
       },
       "kimheng": {
@@ -953,15 +1037,35 @@ export const resources = {
           "role": "ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ, HUST SoICT · ຜູ້ກວດສອບການແປພາສາລາວ",
           "photoAlt": "ຮູບແຕ້ມຂອງ ແສງອາທິດ ບັນນະວົງ"
         },
+        "about": {
+          "title": "ແນະນຳ",
+          "desc": "ຂ້ອຍເປັນນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີຈາກລາວ, ກຳລັງສຶກສາຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ. ຂ້ອຍມັກການຂຽນໂປຣແກຣມລະບົບ ແລະ ການສ້າງສິ່ງຕ່າງໆຕັ້ງແຕ່ເລີ່ມຕົ້ນເພື່ອເຂົ້າໃຈວ່າພວກມັນເຮັດວຽກແນວໃດ. ປະຈຸບັນ, ຂ້ອຍສຸມໃສ່ LaoTypo ເປັນຫຼັກ, ເຊິ່ງເປັນເຄື່ອງມືກວດສອບການສະກົດຄຳພາສາລາວ."
+        },
+        "experience": {
+          "title": "ປະສົບການ",
+          "items": {
+            "0": {
+              "years": "ພາກຮຽນທີ 2026.1",
+              "org": "SoICT",
+              "role": "ການຝຶກງານດ້ານວິຊາການ (IT4991) · ການສ້າງເວັບໄຊທ໌ຫຼາຍພາສານີ້ກັບ Kimheng ແລະ Đạt"
+            },
+            "1": {
+              "years": "07/2026 – ປະຈຸບັນ",
+              "org": "Analox Design Studio",
+              "role": "ພະນັກງານຝຶກງານຄົ້ນຄວ້າທາງໄກ · ຜູ້ຄວບຄຸມຫຼັກ: LaoTypo"
+            }
+          }
+        },
         "projects": {
           "title": "ໂຄງການ",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "ເຄື່ອງມືກວດສອບການສະກົດຄຳພາສາລາວ, ພັດທະນາຢູ່ Analox Design Studio."
+            "desc": "ໂປຣແກຣມກວດສອບການສະກົດຄຳພາສາລາວນີ້ເຮັດວຽກຢູ່ໃນໂປຣແກຣມທ່ອງເວັບຂອງທ່ານ: ມັນຈະແຍກຄຳສັບຕ່າງໆຕາມກົດການສະກົດຄຳ, ກວດຫາຄຳສັບທີ່ບໍ່ພົບໃນວັດຈະນານຸກົມ ແລະ ແນະນຳການແກ້ໄຂ.",
+            "link": "ເບິ່ງການສາທິດ →"
           },
           "threadpool": {
             "title": "Thread Pooling",
-            "desc": "ກຸ່ມຫົວຂໍ້ທີ່ມີການຂຽນຄວາມສຳຄັນ C11, ຮອງຮັບການເກົ່າຂອງໜ້າວຽກ, ການຢຸດຊົ່ວຄາວ/ສືບຕໍ່, ແລະ ການຕິດຕາມກວດກາຜ່ານ ncurses; ຫຼຸດຄວາມໜ່ວງຊ້າລົງ 22–28% (ໜ້າ 99)."
+            "desc": "Thread pool ທີ່ມີລະດັບຄວາມສຳຄັນ ຂຽນດ້ວຍ C11, ຮອງຮັບ task aging, ການຢຸດຊົ່ວຄາວ/ສືບຕໍ່ ແລະ ການຕິດຕາມດ້ວຍ ncurses."
           },
           "ecommerce": {
             "title": "Web E-Commerce",
@@ -969,7 +1073,7 @@ export const resources = {
           },
           "hospital": {
             "title": "Hospital App",
-            "desc": "ແອັບພລິເຄຊັນໂຮງໝໍຂ້າມແພລດຟອມທີ່ສ້າງຂຶ້ນໂດຍໃຊ້ Flutter, Riverpod, ແລະ GoRouter."
+            "desc": "ແອັບຯໂຮງໝໍຂ້າມແພລດຟອມທີ່ມີການນໍາທາງພາຍໃນ, ສ້າງຂຶ້ນໂດຍໃຊ້ Flutter, Riverpod, ແລະ GoRouter."
           },
           "jtodo": {
             "title": "Jtodo",
@@ -992,14 +1096,25 @@ export const resources = {
             "desc": "ນີ້ແມ່ນເກມສະແດງບົດບາດ 2D ທີ່ຂຽນດ້ວຍ Java AWT/Swing, ໂດຍບໍ່ຕ້ອງໃຊ້ເຄື່ອງຈັກເກມ."
           }
         },
-        "experience": {
-          "title": "ປະສົບການ",
+        "interests": {
+          "title": "ພື້ນທີ່ທີ່ໜ້າສົນໃຈ",
           "items": {
-            "0": {
-              "years": "ວັນທີ 20 ກໍລະກົດ - ປະຈຸບັນ",
-              "org": "ສະຕູດິໂອອອກແບບ Analox",
-              "role": "ພະນັກງານຝຶກງານຄົ້ນຄວ້າ"
-            }
+            "0": "ການຂຽນໂປຣແກຣມລະບົບຄອມພິວເຕີປະສິດທິພາບສູງ (HPC)",
+            "1": "ວິສະວະກຳພື້ນຖານໂຄງລ່າງ",
+            "2": "ເຕັກໂນໂລຊີສຳລັບພາສາລາວ",
+            "3": "ຊອບແວສຳລັບ SMEs ໃນລາວ"
+          }
+        },
+        "skills": {
+          "title": "ທັກສະ"
+        },
+        "languages": {
+          "title": "ພາສາ",
+          "items": {
+            "0": "ພາສາລາວ (ພາສາແມ່)",
+            "1": "ຫວຽດນາມ",
+            "2": "ພາສາອັງກິດ",
+            "3": "ພາສາໄທ"
           }
         },
         "education": {
@@ -1016,9 +1131,6 @@ export const resources = {
               "role": "ຈົບການສຶກສາດ້ວຍກຽດນິຍົມ."
             }
           }
-        },
-        "skills": {
-          "title": "ທັກສະ"
         }
       },
       "kimheng": {
@@ -1240,15 +1352,35 @@ export const resources = {
           "role": "Студент факультету інформатики, HUST SoICT · Коректор перекладів з лаоської мови",
           "photoAlt": "Портрет Сенга Атіта Баннавонга"
         },
+        "about": {
+          "title": "Представити",
+          "desc": "Я студент факультету комп'ютерних наук з Лаосу, навчаюся в Ханойському університеті науки і технологій. Мені подобається системне програмування та створення програм з нуля, щоб зрозуміти, як вони працюють. Наразі я зосереджуюся переважно на LaoTypo, лаоському інструменті для перевірки орфографії."
+        },
+        "experience": {
+          "title": "Досвід",
+          "items": {
+            "0": {
+              "years": "Семестр 2026.1",
+              "org": "SoICT",
+              "role": "Технічне стажування (IT4991) · Створення цього багатомовного вебсайту разом із Kimheng та Đạt"
+            },
+            "1": {
+              "years": "07/2026 – дотепер",
+              "org": "Analox Design Studio",
+              "role": "Стажер-дослідник дистанційного навчання · Головний керівник: LaoTypo"
+            }
+          }
+        },
         "projects": {
           "title": "Демонструвати",
           "laotypo": {
             "title": "LaoTypo",
-            "desc": "Інструмент перевірки орфографії лаоською мовою, розроблений у Analox Design Studio."
+            "desc": "Ця програма перевірки орфографії лаоською мовою працює у вашому браузері: вона розбиває слова відповідно до правил орфографії, виявляє слова, яких немає у словнику, та пропонує виправлення.",
+            "link": "Переглянути демо →"
           },
           "threadpool": {
             "title": "Thread Pooling",
-            "desc": "Пул потоків із пріоритетом запису C11, підтримка старіння завдань, пауза/відновлення та моніторинг через ncurses; зменшена затримка на 22–28% (с. 99)."
+            "desc": "Пули потоків з пріоритетом, записаним у C11, підтримують старіння завдань, паузу/відновлення та моніторинг через ncurses."
           },
           "ecommerce": {
             "title": "Web E-Commerce",
@@ -1256,7 +1388,7 @@ export const resources = {
           },
           "hospital": {
             "title": "Hospital App",
-            "desc": "Кросплатформний лікарняний застосунок, створений за допомогою Flutter, Riverpod та GoRouter."
+            "desc": "Кросплатформний лікарняний додаток із внутрішньою навігацією, створений за допомогою Flutter, Riverpod та GoRouter."
           },
           "jtodo": {
             "title": "Jtodo",
@@ -1279,14 +1411,25 @@ export const resources = {
             "desc": "Це двовимірна рольова гра, написана на Java AWT/Swing, без використання ігрового движка."
           }
         },
-        "experience": {
-          "title": "Досвід",
+        "interests": {
+          "title": "Сфера інтересів",
           "items": {
-            "0": {
-              "years": "20 липня – дотепер",
-              "org": "Дизайн-студія Analox",
-              "role": "Стажер-дослідник"
-            }
+            "0": "Програмування систем високопродуктивних обчислень (HPC)",
+            "1": "Інженерія інфраструктури",
+            "2": "Технології для лаоської мови",
+            "3": "Програмне забезпечення для малого та середнього бізнесу в Лаосі"
+          }
+        },
+        "skills": {
+          "title": "Майстерність"
+        },
+        "languages": {
+          "title": "Мова",
+          "items": {
+            "0": "Лаоська (рідна мова)",
+            "1": "В'єтнамська",
+            "2": "Англійська",
+            "3": "Тайська мова"
           }
         },
         "education": {
@@ -1303,9 +1446,6 @@ export const resources = {
               "role": "Закінчив з відзнакою."
             }
           }
-        },
-        "skills": {
-          "title": "Майстерність"
         }
       },
       "kimheng": {
