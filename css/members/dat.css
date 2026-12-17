@@ -6,9 +6,9 @@
 }
 .hero-band contact-links a {
   background: transparent; color: var(--on-accent);
-  border-color: rgb(255 255 255 / 0.7);
+  border-color: oklch(from var(--on-accent) l c h / 0.7);
 }
-.hero-band contact-links a:hover { border-color: var(--on-accent); background: rgb(255 255 255 / 0.1); }
+.hero-band contact-links a:hover { border-color: var(--on-accent); background: oklch(from var(--on-accent) l c h / 0.1); }
 .layout-c .grid-3 > cv-section { height: 100%; }
 @media (max-width: 640px) {
   .hero-band__inner { flex-direction: column; padding-bottom: var(--space-4); }

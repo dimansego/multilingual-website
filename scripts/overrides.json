@@ -1,10 +1,26 @@
 {
   "$comment": "Native-reviewer corrections. Format: { \"<locale>\": { \"<key>\": \"<corrected text>\" } }. Applied after every translate run and never overwritten (TR-7).",
   "lo": {
-      "bannavong.hero.role": "ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ, HUST SoICT · ຜູ້ກວດສອບການແປພາສາລາວ",
-      "bannavong.education.items.0.role": "ປະລິນຍາຕີ ສາຂາວິທະຍາສາດຄອມພິວເຕີ, SoICT"
+    "bannavong.hero.role": "ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ, HUST SoICT · ຜູ້ກວດສອບການແປພາສາລາວ",
+    "bannavong.education.items.0.role": "ປະລິນຍາຕີ ສາຂາວິທະຍາສາດຄອມພິວເຕີ, SoICT"
   },
   "km": {},
-  "uk": {},
-  "en": {}
+  "uk": {
+  },
+  "en": {
+    "common.nav.team": "Team",
+    "index.team.title": "Team",
+    "index.meta.description": "A static site introducing our team, shown in five languages with the i18next library.",
+    "index.team.bannavong.meta": "Lao student, K68 at HUST",
+    "index.team.kimheng.meta": "Cambodian student, K68 at HUST",
+    "index.team.dat.meta": "Ukrainian student, K68 at HUST",
+    "index.team.bannavong.reviews": "Reviews the Lao translation",
+    "index.team.kimheng.reviews": "Reviews the Khmer translation",
+    "index.team.dat.reviews": "Reviews the Ukrainian translation",
+    "index.build.steps.1.title": "Translate",
+    "index.build.steps.2.title": "Review",
+    "index.build.steps.3.title": "Deploy",
+    "index.build.steps.0.desc": "Every line of text on the site is written in Vietnamese in js/i18n.js.",
+    "index.build.steps.3.desc": "GitHub Actions checks the translation keys, then publishes the site to GitHub Pages."
+  }
 }

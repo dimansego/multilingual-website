@@ -10,6 +10,7 @@ import "./components/skill-tags.js";
 import "./components/project-card.js";
 import "./components/contact-links.js";
 import "./components/site-footer.js";
+import "./components/lang-showcase.js";
 
 const i18next = window.i18next;
 const SUPPORTED = LANGS.map((l) => l.code);

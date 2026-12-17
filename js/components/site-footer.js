@@ -7,7 +7,7 @@ class SiteFooter extends I18nElement {
     this.replaceChildren(
       h("footer", { class: "container site-footer__inner" },
         h("span", { "data-i18n": "common.footer.copyright", "data-i18n-options": vars }),
-        h("span", { "data-i18n": "common.footer.mt" }),
+        h("span", { class: "site-footer__mt", "data-i18n": "common.footer.mt" }),
       ),
     );
   }
