@@ -38,6 +38,7 @@ const KEEP_AS_IS = [
   /^common\.contact\.(github|linkedin)$/,           // brand names
   /^index\.hero\.eyebrow$/,                         // course code
   /^bannavong\.projects\.\w+\.title$/,              // project names
+  /^kimheng\.projects\.\w+\.title$/,                // project names
 ];
 
 // vi text each key had when it was last translated, per locale (decides what is "changed").

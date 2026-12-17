@@ -11,7 +11,7 @@ All render into light DOM, so global CSS and `:lang()` fonts apply. `<member>` i
 | `<cv-section>` | `member`, `key` | `<member>.<key>.title` |
 | `<cv-timeline>` | `member`, `key`, `count` | `<member>.<key>.items.<n>.years`, `.org`, `.role` |
 | `<skill-tags>` | `items`, `icons` | none |
-| `<project-card>` | `member`, `key`, `href` | `<member>.<key>.title`, `.desc`, `common.viewOnGithub` |
+| `<project-card>` | `member`, `key`, `href`, `tags` | `<member>.<key>.title`, `.desc`, `common.viewOnGithub` |
 | `<contact-links>` | `github`, `linkedin` | `common.contact.*` |
 | `<site-footer>` | none | `common.footer.*` |
 
@@ -25,6 +25,7 @@ All render into light DOM, so global CSS and `:lang()` fonts apply. `<member>` i
 | `items` | `skill-tags` | none | Comma-separated Simple Icons slugs or plain labels; not translated |
 | `icons` | `skill-tags` | off | `"true"` shows an icon from `assets/icons/<slug>.svg` |
 | `href` | `project-card` | none | Link target; no link is shown without it |
+| `tags` | `project-card` | none | Comma-separated tech names, shown as chips; not translated |
 | `github`, `linkedin` | `contact-links` | none | Profile URLs; a button per attribute given |
 
 `<cv-section>` keeps whatever you put inside it.

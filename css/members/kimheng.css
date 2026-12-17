@@ -13,3 +13,111 @@ body { background: var(--surface); }
 @media (max-width: 640px) {
   .layout-b { grid-template-columns: 1fr; }
 }
+
+/* Grouped skills in the sidebar */
+.skill-group { display: grid; gap: var(--space-1); }
+.skill-group__title { font-size: var(--fs-small); font-weight: 600; color: var(--muted); }
+
+/* GitHub Activity: stat images wrap and shrink to fit, centred */
+.gh-stats {
+  display: flex; flex-wrap: wrap; gap: var(--space-2);
+  justify-content: center; align-items: flex-start;
+}
+.gh-stats img { max-width: 100%; height: auto; }
+
+/* Skill icons in brand colours (this page only; other pages keep the grey --muted icons).
+   Hex values are the official Simple Icons brand colours; Java uses its orange. */
+.layout-b .tag__icon[style*="/cplusplus.svg"]  { background: #00599C; }
+.layout-b .tag__icon[style*="/javascript.svg"] { background: #F7DF1E; }
+.layout-b .tag__icon[style*="/typescript.svg"] { background: #3178C6; }
+.layout-b .tag__icon[style*="/openjdk.svg"]    { background: #ED8B00; }
+.layout-b .tag__icon[style*="/react.svg"]      { background: #61DAFB; }
+.layout-b .tag__icon[style*="/nodedotjs.svg"]  { background: #5FA04E; }
+.layout-b .tag__icon[style*="/express.svg"]    { background: var(--ink); }
+.layout-b .tag__icon[style*="/springboot.svg"] { background: #6DB33F; }
+.layout-b .tag__icon[style*="/mysql.svg"]      { background: #4479A1; }
+.layout-b .tag__icon[style*="/postgresql.svg"] { background: #4169E1; }
+.layout-b .tag__icon[style*="/mongodb.svg"]    { background: #47A248; }
+.layout-b .tag__icon[style*="/git.svg"]        { background: #F05032; }
+.layout-b .tag__icon[style*="/github.svg"]     { background: var(--ink); }
+.layout-b .tag__icon[style*="/postman.svg"]    { background: #FF6C37; }
+.layout-b .tag__icon { width: 16px; height: 16px; }
+
+/* ---------- Colour theme (this page only) ----------
+   One palette built around the site --accent blue. Dark shades are for text,
+   soft shades for backgrounds, so contrast stays readable. */
+body {
+  --k-blue: var(--accent);   --k-blue-soft: var(--accent-soft);
+  --k-violet: #7c3aed;       --k-violet-soft: #f3effe;
+  --k-teal: #0f8a7e;         --k-teal-soft: #e8f6f4;
+  --k-amber: #b45309;        --k-amber-soft: #fdf3e6;
+  --k-pink: #c0266d;         --k-pink-soft: #fcecf3;
+  --k-gradient: linear-gradient(135deg, var(--k-blue), var(--k-violet) 55%, var(--k-pink));
+  background:
+    radial-gradient(circle at 0% 0%, var(--k-blue-soft), transparent 40%),
+    radial-gradient(circle at 100% 30%, var(--k-violet-soft), transparent 35%),
+    var(--surface);
+}
+
+/* Sidebar: gradient band behind the photo, gradient ring around it */
+.layout-b aside.card { position: relative; overflow: hidden; }
+.layout-b aside.card::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 96px;
+  background: var(--k-gradient);
+}
+.layout-b aside profile-hero { position: relative; }
+.layout-b aside .avatar {
+  border: 4px solid var(--bg);
+  box-shadow: 0 0 0 3px var(--k-violet);
+}
+
+/* Section titles: coloured band with white text (colour set per section below) */
+.layout-b .cv-section__title {
+  background: linear-gradient(135deg, var(--k-color, var(--k-blue)), var(--k-color-2, var(--k-violet)));
+  color: var(--on-accent);
+  padding: 10px var(--space-2);
+  border-radius: var(--radius);
+}
+.layout-b .cv-section__title::after { display: none; }
+cv-section[key="skills"]  { --k-color: var(--k-blue); --k-color-2: var(--k-violet); }
+cv-section[key="contact"] { --k-color: var(--k-violet); --k-color-2: var(--k-pink); }
+
+/* Each main card gets its own colour on the left edge */
+.layout-b__main > cv-section.card { border-left: 4px solid var(--k-color, var(--k-blue)); }
+cv-section[key="about"]      { --k-color: var(--k-blue);   --k-color-2: #4f46e5; }
+cv-section[key="experience"] { --k-color: var(--k-teal);   --k-color-2: #0e7490; }
+cv-section[key="projects"]   { --k-color: var(--k-violet); --k-color-2: #6d28d9; }
+cv-section[key="github"]     { --k-color: var(--k-pink);   --k-color-2: var(--k-violet); }
+
+/* Skill groups: each group has a coloured title and tinted chips */
+.skill-group:nth-child(1) { --k-tint: var(--k-blue);   --k-tint-soft: var(--k-blue-soft); }
+.skill-group:nth-child(2) { --k-tint: var(--k-teal);   --k-tint-soft: var(--k-teal-soft); }
+.skill-group:nth-child(3) { --k-tint: var(--k-violet); --k-tint-soft: var(--k-violet-soft); }
+.skill-group:nth-child(4) { --k-tint: var(--k-amber);  --k-tint-soft: var(--k-amber-soft); }
+.skill-group:nth-child(5) { --k-tint: var(--k-pink);   --k-tint-soft: var(--k-pink-soft); }
+.skill-group__title { color: var(--k-tint); }
+.skill-group .tag { background: var(--k-tint-soft); }
+
+/* Timeline: teal dots to match the Experience card */
+.layout-b .timeline__item:first-child::before { background: var(--k-teal); }
+.layout-b .timeline__item::before { background: var(--k-teal-soft); box-shadow: 0 0 0 2px var(--k-teal); }
+
+/* Project cards: coloured top bar, matching tag tint, lift on hover */
+.layout-b project-card .card {
+  border-top: 4px solid var(--k-card);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.layout-b project-card .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgb(17 19 24 / 0.08); }
+.layout-b project-card .tag { background: var(--k-card-soft); }
+.layout-b project-card:nth-child(4n+1) { --k-card: var(--k-blue);   --k-card-soft: var(--k-blue-soft); }
+.layout-b project-card:nth-child(4n+2) { --k-card: var(--k-teal);   --k-card-soft: var(--k-teal-soft); }
+.layout-b project-card:nth-child(4n+3) { --k-card: var(--k-violet); --k-card-soft: var(--k-violet-soft); }
+.layout-b project-card:nth-child(4n+4) { --k-card: var(--k-amber);  --k-card-soft: var(--k-amber-soft); }
+
+/* GitHub link button picks up the gradient on hover */
+.layout-b .contact-links a:hover { border-color: var(--k-violet); color: var(--k-violet); }
+
+@media (prefers-reduced-motion: reduce) {
+  .layout-b project-card .card { transition: none; }
+  .layout-b project-card .card:hover { transform: none; }
+}

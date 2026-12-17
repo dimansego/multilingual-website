@@ -10,6 +10,7 @@ const LABELS = {
   mysql: "MySQL", mongodb: "MongoDB", figma: "Figma", linux: "Linux", go: "Go", rust: "Rust",
   kotlin: "Kotlin", flutter: "Flutter", vuedotjs: "Vue.js", nextdotjs: "Next.js",
   redis: "Redis", openjdk: "Java",
+  express: "Express", springboot: "Spring Boot", github: "GitHub", postman: "Postman",
 };
 const ICON_DIR = new URL("assets/icons/", SITE_ROOT);
 
