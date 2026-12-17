@@ -36,7 +36,9 @@
     "bannavong.experience.items.0.org": "SoICT",
     "bannavong.experience.items.0.role": "ການຝຶກງານດ້ານວິຊາການ (IT4991) · ການສ້າງເວັບໄຊທ໌ຫຼາຍພາສານີ້ກັບ Kimheng ແລະ Đạt",
     "bannavong.projects.laotypo.link": "ເບິ່ງການສາທິດ →",
-    "bannavong.projects.threadpool.desc": "Thread pool ທີ່ມີລະດັບຄວາມສຳຄັນ ຂຽນດ້ວຍ C11, ຮອງຮັບ task aging, ການຢຸດຊົ່ວຄາວ/ສືບຕໍ່ ແລະ ການຕິດຕາມດ້ວຍ ncurses."
+    "bannavong.projects.threadpool.desc": "Thread pool ທີ່ມີລະດັບຄວາມສຳຄັນ ຂຽນດ້ວຍ C11, ຮອງຮັບ task aging, ການຢຸດຊົ່ວຄາວ/ສືບຕໍ່ ແລະ ການຕິດຕາມດ້ວຍ ncurses.",
+    "bannavong.experience.items.1.role": "ນັກສຶກສາຝຶກງານດ້ານຄົ້ນຄວ້າ (ທາງໄກ) · ຜູ້ຮັບຜິດຊອບຫຼັກ LaoTypo",
+    "bannavong.languages.items.1": "ພາສາຫວຽດນາມ"
   },
   "km": {
     "kimheng.meta.title": "Nut Kimheng — ប្រវត្តិរូប",
@@ -155,6 +157,8 @@
     "bannavong.experience.items.1.org": "Analox Design Studio",
     "bannavong.experience.items.0.org": "SoICT",
     "bannavong.experience.items.0.role": "Technical Internship (IT4991) · Building this multilingual website with Kimheng and Đạt",
-    "bannavong.projects.laotypo.link": "View demo →"
+    "bannavong.projects.laotypo.link": "View demo →",
+    "bannavong.experience.items.1.role": "Remote Research Intern · Lead on LaoTypo",
+    "bannavong.languages.items.3": "Thai"
   }
 }

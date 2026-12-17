@@ -42,7 +42,7 @@ jobs:
       - name: Assemble site (static files only, no scripts or dotfiles)
         run: |
           mkdir -p _site
-          cp -r index.html members css js assets _site/
+          cp -r index.html favicon.ico favicon.svg logo-mark.svg members css js assets _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

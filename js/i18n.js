@@ -422,7 +422,7 @@ export const resources = {
             "1": {
               "years": "07/2026 – Present",
               "org": "Analox Design Studio",
-              "role": "Remote Research Intern · Main Supervisor: LaoTypo"
+              "role": "Remote Research Intern · Lead on LaoTypo"
             }
           }
         },
@@ -484,7 +484,7 @@ export const resources = {
             "0": "Lao (mother tongue)",
             "1": "Vietnamese",
             "2": "English",
-            "3": "Thai language"
+            "3": "Thai"
           }
         },
         "education": {
@@ -1052,7 +1052,7 @@ export const resources = {
             "1": {
               "years": "07/2026 – ປະຈຸບັນ",
               "org": "Analox Design Studio",
-              "role": "ພະນັກງານຝຶກງານຄົ້ນຄວ້າທາງໄກ · ຜູ້ຄວບຄຸມຫຼັກ: LaoTypo"
+              "role": "ນັກສຶກສາຝຶກງານດ້ານຄົ້ນຄວ້າ (ທາງໄກ) · ຜູ້ຮັບຜິດຊອບຫຼັກ LaoTypo"
             }
           }
         },
@@ -1112,7 +1112,7 @@ export const resources = {
           "title": "ພາສາ",
           "items": {
             "0": "ພາສາລາວ (ພາສາແມ່)",
-            "1": "ຫວຽດນາມ",
+            "1": "ພາສາຫວຽດນາມ",
             "2": "ພາສາອັງກິດ",
             "3": "ພາສາໄທ"
           }
