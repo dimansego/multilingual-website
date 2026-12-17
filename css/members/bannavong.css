@@ -1,3 +1,7 @@
 /* Layout A — single column (Bannavong). Member-specific styles only (UI-4). */
 .layout-a { max-width: 860px; }
 .layout-a profile-hero { padding-bottom: var(--space-2); }
+
+/* Projects: one full-width card per row, all the same. */
+.layout-a .grid-2 { grid-template-columns: 1fr; }
+.layout-a .project-card__title { font-size: var(--fs-name); }
