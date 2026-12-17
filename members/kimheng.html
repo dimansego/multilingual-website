@@ -16,30 +16,63 @@
   <script type="module" src="../js/main.js"></script>
 </head>
 <body>
-  <!-- Layout B — sidebar. Replace the [placeholders] in js/i18n.js (vi) and the attributes below. -->
+  <!-- Layout B — sidebar. Tags + attributes only; all text comes from js/i18n.js. -->
   <site-header></site-header>
 
   <main class="container">
     <div class="layout-b">
       <aside class="card">
-        <profile-hero member="kimheng" variant="card" photo="../assets/img/members/kimheng.webp"></profile-hero>
+        <profile-hero member="kimheng" variant="card" photo="../assets/img/members/NutKimheng.jpg"></profile-hero>
         <cv-section member="kimheng" key="skills">
-          <skill-tags items="[Skill],[Skill],[Skill]"></skill-tags>
+          <div class="skill-group">
+            <h3 class="skill-group__title" data-i18n="kimheng.skills.groups.languages"></h3>
+            <skill-tags items="cplusplus,javascript,typescript,openjdk" icons="true"></skill-tags>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title" data-i18n="kimheng.skills.groups.frontend"></h3>
+            <skill-tags items="react" icons="true"></skill-tags>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title" data-i18n="kimheng.skills.groups.backend"></h3>
+            <skill-tags items="nodedotjs,express,springboot" icons="true"></skill-tags>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title" data-i18n="kimheng.skills.groups.databases"></h3>
+            <skill-tags items="mysql,postgresql,mongodb" icons="true"></skill-tags>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title" data-i18n="kimheng.skills.groups.tools"></h3>
+            <skill-tags items="git,github,VS Code,postman" icons="true"></skill-tags>
+          </div>
         </cv-section>
         <cv-section member="kimheng" key="contact">
-          <contact-links github="https://github.com/"></contact-links>
+          <contact-links github="https://github.com/Kimheng99"></contact-links>
         </cv-section>
       </aside>
 
       <div class="layout-b__main">
+        <cv-section class="card" member="kimheng" key="about">
+          <p data-i18n="kimheng.about.text"></p>
+        </cv-section>
+
         <cv-section class="card" member="kimheng" key="experience">
           <cv-timeline member="kimheng" key="experience" count="2"></cv-timeline>
         </cv-section>
 
         <cv-section class="card" member="kimheng" key="projects">
           <div class="grid grid-2">
-            <project-card member="kimheng" key="projects.project1" href="https://github.com/"></project-card>
-            <project-card member="kimheng" key="projects.project2" href="https://github.com/"></project-card>
+            <project-card member="kimheng" key="projects.project1" href="https://github.com/Kimheng99/khmer-food-delivery" tags="JavaScript,React,Node.js,Express"></project-card>
+            <project-card member="kimheng" key="projects.project2" href="https://github.com/Kimheng99/Nisay_website" tags="TypeScript,React,Tailwind CSS"></project-card>
+            <project-card member="kimheng" key="projects.project3" href="https://github.com/Kimheng99/Book_Store" tags="React,TypeScript,Node.js,Express,Prisma,PostgreSQL"></project-card>
+            <project-card member="kimheng" key="projects.project4" href="https://github.com/Kimheng99/Fashion_Creative_Websit" tags="React,Tailwind CSS,Node.js,Express,MongoDB"></project-card>
+          </div>
+        </cv-section>
+
+        <cv-section class="card" member="kimheng" key="github">
+          <div class="gh-stats">
+            <img src="https://github-readme-stats.vercel.app/api?username=Kimheng99&amp;show_icons=true&amp;theme=tokyonight" width="495" height="195" loading="lazy" decoding="async" data-i18n-attr="alt:kimheng.github.statsAlt">
+            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kimheng99&amp;layout=compact&amp;theme=tokyonight" width="300" height="165" loading="lazy" decoding="async" data-i18n-attr="alt:kimheng.github.langsAlt">
+            <img src="https://streak-stats.demolab.com?user=Kimheng99&amp;theme=tokyonight" width="495" height="195" loading="lazy" decoding="async" data-i18n-attr="alt:kimheng.github.streakAlt">
           </div>
         </cv-section>
       </div>

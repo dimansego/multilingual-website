@@ -162,16 +162,27 @@ export const resources = {
       },
       "kimheng": {
         "meta": {
-          "title": "Kimheng — Hồ sơ",
-          "description": "Hồ sơ của Kimheng, sinh viên tại Đại học Bách khoa Hà Nội."
+          "title": "Nut Kimheng — Hồ sơ",
+          "description": "Hồ sơ của Nut Kimheng, lập trình viên Full-Stack và sinh viên Khoa học Máy tính tại Đại học Bách khoa Hà Nội."
         },
         "hero": {
-          "name": "Kimheng",
-          "role": "[Vai trò] · Người kiểm tra bản dịch tiếng Khmer",
-          "photoAlt": "Ảnh chân dung của Kimheng"
+          "name": "Nut Kimheng",
+          "role": "Lập trình viên Full-Stack · Người kiểm tra bản dịch tiếng Khmer",
+          "photoAlt": "Ảnh chân dung của Nut Kimheng"
+        },
+        "about": {
+          "title": "Giới thiệu",
+          "text": "Sinh viên năm thứ tư ngành Khoa học Máy tính tại Đại học Bách khoa Hà Nội (HUST), đến từ Campuchia. Tôi xây dựng ứng dụng web hoàn chỉnh, từ cơ sở dữ liệu đến giao diện người dùng. Sẵn sàng cho cơ hội thực tập và vị trí junior."
         },
         "skills": {
-          "title": "Kỹ năng"
+          "title": "Kỹ năng",
+          "groups": {
+            "languages": "Ngôn ngữ lập trình",
+            "frontend": "Frontend",
+            "backend": "Backend",
+            "databases": "Cơ sở dữ liệu",
+            "tools": "Công cụ"
+          }
         },
         "contact": {
           "title": "Liên hệ"
@@ -180,27 +191,41 @@ export const resources = {
           "title": "Kinh nghiệm",
           "items": {
             "0": {
-              "years": "[Năm]",
-              "org": "[Tổ chức]",
-              "role": "[Công việc đã làm, một dòng]"
+              "years": "2023 – nay",
+              "org": "Đại học Bách khoa Hà Nội (HUST)",
+              "role": "Cử nhân Khoa học Máy tính · Sinh viên năm thứ tư"
             },
             "1": {
-              "years": "2023 – 2027",
-              "org": "Đại học Bách khoa Hà Nội",
-              "role": "[Chương trình học]"
+              "years": "Hiện tại",
+              "org": "Dự án Full-Stack",
+              "role": "Xây dựng ứng dụng web thương mại điện tử và đặt món ăn với React, Node.js, Express và Spring Boot"
             }
           }
         },
         "projects": {
           "title": "Dự án",
           "project1": {
-            "title": "[Tên dự án]",
-            "desc": "[Mô tả một dòng]"
+            "title": "Khmer Food Delivery",
+            "desc": "Website đặt món ăn truyền thống Khmer: thực đơn, giỏ hàng và đơn hàng."
           },
           "project2": {
-            "title": "[Tên dự án]",
-            "desc": "[Mô tả một dòng]"
+            "title": "Nisay Website",
+            "desc": "Nền tảng thương mại điện tử với danh sách sản phẩm, biến thể sản phẩm và giao diện responsive."
+          },
+          "project3": {
+            "title": "Book Store",
+            "desc": "Hệ thống quản lý nhà sách full-stack."
+          },
+          "project4": {
+            "title": "Fashion Creative Design",
+            "desc": "Cửa hàng thời trang nữ trực tuyến: tìm kiếm và lọc sản phẩm, giỏ hàng, thanh toán khi nhận hàng, kèm ứng dụng Admin riêng để quản lý sản phẩm và đơn hàng."
           }
+        },
+        "github": {
+          "title": "Hoạt động GitHub",
+          "statsAlt": "Thống kê GitHub của Kimheng99",
+          "langsAlt": "Các ngôn ngữ được Kimheng99 dùng nhiều nhất",
+          "streakAlt": "Chuỗi ngày đóng góp trên GitHub của Kimheng99"
         }
       },
       "dat": {
@@ -424,16 +449,27 @@ export const resources = {
       },
       "kimheng": {
         "meta": {
-          "title": "Kimheng — Profile",
-          "description": "This is the profile of Kimheng, a student at Hanoi University of Science and Technology."
+          "title": "Nut Kimheng — Profile",
+          "description": "Profile of Nut Kimheng, Full-Stack Developer and Computer Science student at Hanoi University of Science and Technology."
         },
         "hero": {
-          "name": "Kimheng",
-          "role": "[Role] · Khmer Translation Checker",
-          "photoAlt": "Kimheng's portrait"
+          "name": "Nut Kimheng",
+          "role": "Full-Stack Developer · Khmer translation reviewer",
+          "photoAlt": "Portrait of Nut Kimheng"
+        },
+        "about": {
+          "title": "About",
+          "text": "4th-year Computer Science student at Hanoi University of Science and Technology (HUST), from Cambodia. I build complete web apps, from the database to the user interface. Open to internships and junior roles."
         },
         "skills": {
-          "title": "Skill"
+          "title": "Skills",
+          "groups": {
+            "languages": "Languages",
+            "frontend": "Frontend",
+            "backend": "Backend",
+            "databases": "Databases",
+            "tools": "Tools"
+          }
         },
         "contact": {
           "title": "Contact"
@@ -442,27 +478,41 @@ export const resources = {
           "title": "Experience",
           "items": {
             "0": {
-              "years": "[Year]",
-              "org": "[Organization]",
-              "role": "[Work done, one line]"
+              "years": "2023 – present",
+              "org": "Hanoi University of Science and Technology (HUST)",
+              "role": "B.Sc. in Computer Science · 4th-year student"
             },
             "1": {
-              "years": "2023 – 2027",
-              "org": "Hanoi University of Science and Technology",
-              "role": "[Course Program]"
+              "years": "Present",
+              "org": "Full-Stack projects",
+              "role": "Building e-commerce and food-ordering web apps with React, Node.js, Express and Spring Boot"
             }
           }
         },
         "projects": {
-          "title": "Project",
+          "title": "Projects",
           "project1": {
-            "title": "[Project Name]",
-            "desc": "[Describe a line]"
+            "title": "Khmer Food Delivery",
+            "desc": "Food ordering website for traditional Khmer dishes: menu, cart and orders."
           },
           "project2": {
-            "title": "[Project Name]",
-            "desc": "[Describe a line]"
+            "title": "Nisay Website",
+            "desc": "E-commerce platform with product listings, product variants and a responsive UI."
+          },
+          "project3": {
+            "title": "Book Store",
+            "desc": "Full-stack bookstore management system."
+          },
+          "project4": {
+            "title": "Fashion Creative Design",
+            "desc": "Women's fashion online store: product search and filters, cart and cash-on-delivery checkout, plus a separate Admin app to manage products and orders."
           }
+        },
+        "github": {
+          "title": "GitHub Activity",
+          "statsAlt": "GitHub stats for Kimheng99",
+          "langsAlt": "Most used languages of Kimheng99",
+          "streakAlt": "GitHub contribution streak of Kimheng99"
         }
       },
       "dat": {
@@ -686,16 +736,27 @@ export const resources = {
       },
       "kimheng": {
         "meta": {
-          "title": "គីមហេង — ប្រវត្តិរូប",
-          "description": "នេះ​ជា​ប្រវត្តិរូប​របស់ Kimheng ជា​និស្សិត​នៅ​សាកលវិទ្យាល័យ​វិទ្យាសាស្ត្រ និង​បច្ចេកវិទ្យា​ហាណូយ។"
+          "title": "Nut Kimheng — ប្រវត្តិរូប",
+          "description": "ប្រវត្តិរូបរបស់ Nut Kimheng អ្នកអភិវឌ្ឍន៍ Full-Stack និងជានិស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រ នៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ។"
         },
         "hero": {
-          "name": "Kimheng",
-          "role": "[តួនាទី] · អ្នកត្រួតពិនិត្យការបកប្រែភាសាខ្មែរ",
-          "photoAlt": "រូបគំនូររបស់ គឹមហេង"
+          "name": "Nut Kimheng",
+          "role": "អ្នកអភិវឌ្ឍន៍ Full-Stack · អ្នកត្រួតពិនិត្យការបកប្រែភាសាខ្មែរ",
+          "photoAlt": "រូបថតរបស់ Nut Kimheng"
+        },
+        "about": {
+          "title": "អំពីខ្ញុំ",
+          "text": "និស្សិតឆ្នាំទី៤ ផ្នែកវិទ្យាសាស្ត្រកុំព្យូទ័រ នៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ (HUST) មកពីប្រទេសកម្ពុជា។ ខ្ញុំបង្កើតកម្មវិធីគេហទំព័រពេញលេញ ចាប់ពីមូលដ្ឋានទិន្នន័យ រហូតដល់ចំណុចប្រទាក់អ្នកប្រើ។ ខ្ញុំត្រៀមខ្លួនសម្រាប់កម្មសិក្សា និងតួនាទីកម្រិត Junior។"
         },
         "skills": {
-          "title": "ជំនាញ"
+          "title": "ជំនាញ",
+          "groups": {
+            "languages": "ភាសាសរសេរកម្មវិធី",
+            "frontend": "Frontend",
+            "backend": "Backend",
+            "databases": "មូលដ្ឋានទិន្នន័យ",
+            "tools": "ឧបករណ៍"
+          }
         },
         "contact": {
           "title": "ទំនាក់ទំនង"
@@ -704,27 +765,41 @@ export const resources = {
           "title": "បទពិសោធន៍",
           "items": {
             "0": {
-              "years": "[ឆ្នាំ]",
-              "org": "[អង្គការ]",
-              "role": "[ការងាររួចរាល់ មួយបន្ទាត់]"
+              "years": "2023 – បច្ចុប្បន្ន",
+              "org": "សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ (HUST)",
+              "role": "បរិញ្ញាបត្រវិទ្យាសាស្ត្រកុំព្យូទ័រ · និស្សិតឆ្នាំទី៤"
             },
             "1": {
-              "years": "២០២៣ – ២០២៧",
-              "org": "សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
-              "role": "[កម្មវិធីសិក្សា]"
+              "years": "បច្ចុប្បន្ន",
+              "org": "គម្រោង Full-Stack",
+              "role": "បង្កើតកម្មវិធីគេហទំព័រពាណិជ្ជកម្មអេឡិចត្រូនិក និងកុម្ម៉ង់ម្ហូប ដោយប្រើ React, Node.js, Express និង Spring Boot"
             }
           }
         },
         "projects": {
           "title": "គម្រោង",
           "project1": {
-            "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
+            "title": "Khmer Food Delivery",
+            "desc": "គេហទំព័រកុម្ម៉ង់ម្ហូបខ្មែរបុរាណ៖ បញ្ជីមុខម្ហូប កន្ត្រកទំនិញ និងការកុម្ម៉ង់។"
           },
           "project2": {
-            "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
+            "title": "Nisay Website",
+            "desc": "វេទិកាពាណិជ្ជកម្មអេឡិចត្រូនិក ដែលមានបញ្ជីផលិតផល ជម្រើសផលិតផល និងចំណុចប្រទាក់ដែលបត់បែនតាមគ្រប់ឧបករណ៍។"
+          },
+          "project3": {
+            "title": "Book Store",
+            "desc": "ប្រព័ន្ធគ្រប់គ្រងហាងលក់សៀវភៅបែប Full-Stack។"
+          },
+          "project4": {
+            "title": "Fashion Creative Design",
+            "desc": "ហាងលក់សម្លៀកបំពាក់នារីតាមអនឡាញ៖ ស្វែងរក និងតម្រងផលិតផល កន្ត្រកទំនិញ និងការទូទាត់ប្រាក់ពេលទទួលទំនិញ ព្រមទាំងកម្មវិធី Admin ដាច់ដោយឡែកសម្រាប់គ្រប់គ្រងផលិតផល និងការកុម្ម៉ង់។"
           }
+        },
+        "github": {
+          "title": "សកម្មភាព GitHub",
+          "statsAlt": "ស្ថិតិ GitHub របស់ Kimheng99",
+          "langsAlt": "ភាសាដែល Kimheng99 ប្រើច្រើនបំផុត",
+          "streakAlt": "ចំនួនថ្ងៃរួមចំណែកជាប់ៗគ្នានៅលើ GitHub របស់ Kimheng99"
         }
       },
       "dat": {
@@ -948,16 +1023,27 @@ export const resources = {
       },
       "kimheng": {
         "meta": {
-          "title": "ກິມເຮງ — ໂປຣໄຟລ໌",
-          "description": "ນີ້ແມ່ນໂປຣໄຟລ໌ຂອງ Kimheng, ນັກສຶກສາຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
+          "title": "Nut Kimheng — ໂປຣໄຟລ໌",
+          "description": "ໂປຣໄຟລ໌ຂອງ Nut Kimheng, ນັກພັດທະນາ Full-Stack ແລະ ນັກສຶກສາວິທະຍາສາດຄອມພິວເຕີ ຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
         },
         "hero": {
-          "name": "Kimheng",
-          "role": "[ໜ້າທີ່] · ຕົວກວດສອບການແປພາສາຂະເໝນ",
-          "photoAlt": "ຮູບຂອງ ກິມເຮງ"
+          "name": "Nut Kimheng",
+          "role": "ນັກພັດທະນາ Full-Stack · ຜູ້ກວດສອບການແປພາສາຂະເໝນ",
+          "photoAlt": "ຮູບຂອງ Nut Kimheng"
+        },
+        "about": {
+          "title": "ກ່ຽວກັບຂ້ອຍ",
+          "text": "ນັກສຶກສາປີທີ 4 ສາຂາວິທະຍາສາດຄອມພິວເຕີ ຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ (HUST), ມາຈາກປະເທດກຳປູເຈຍ. ຂ້ອຍສ້າງແອັບເວັບທີ່ສົມບູນ ຕັ້ງແຕ່ຖານຂໍ້ມູນຈົນເຖິງສ່ວນຕິດຕໍ່ຜູ້ໃຊ້. ພ້ອມສຳລັບການຝຶກງານ ແລະ ຕຳແໜ່ງ Junior."
         },
         "skills": {
-          "title": "ທັກສະ"
+          "title": "ທັກສະ",
+          "groups": {
+            "languages": "ພາສາການຂຽນໂປຣແກຣມ",
+            "frontend": "Frontend",
+            "backend": "Backend",
+            "databases": "ຖານຂໍ້ມູນ",
+            "tools": "ເຄື່ອງມື"
+          }
         },
         "contact": {
           "title": "ຕິດຕໍ່"
@@ -966,27 +1052,41 @@ export const resources = {
           "title": "ປະສົບການ",
           "items": {
             "0": {
-              "years": "[ປີ]",
-              "org": "[ອົງກອນ]",
-              "role": "[ວຽກສຳເລັດແລ້ວ, ໜຶ່ງແຖວ]"
+              "years": "2023 – ປັດຈຸບັນ",
+              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ (HUST)",
+              "role": "ປະລິນຍາຕີ ສາຂາວິທະຍາສາດຄອມພິວເຕີ · ນັກສຶກສາປີທີ 4"
             },
             "1": {
-              "years": "2023 – 2027",
-              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີ ຮ່າໂນ້ຍ",
-              "role": "[ຫຼັກສູດ]"
+              "years": "ປັດຈຸບັນ",
+              "org": "ໂຄງການ Full-Stack",
+              "role": "ສ້າງແອັບເວັບອີຄອມເມີຊ ແລະ ສັ່ງອາຫານ ດ້ວຍ React, Node.js, Express ແລະ Spring Boot"
             }
           }
         },
         "projects": {
           "title": "ໂຄງການ",
           "project1": {
-            "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
+            "title": "Khmer Food Delivery",
+            "desc": "ເວັບໄຊສັ່ງອາຫານພື້ນເມືອງຂະເໝນ: ເມນູ, ກະຕ່າສິນຄ້າ ແລະ ການສັ່ງຊື້."
           },
           "project2": {
-            "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
+            "title": "Nisay Website",
+            "desc": "ແພລດຟອມອີຄອມເມີຊ ທີ່ມີລາຍການສິນຄ້າ, ຕົວເລືອກສິນຄ້າ ແລະ ໜ້າຈໍທີ່ຮອງຮັບທຸກອຸປະກອນ."
+          },
+          "project3": {
+            "title": "Book Store",
+            "desc": "ລະບົບຈັດການຮ້ານຂາຍປຶ້ມແບບ Full-Stack."
+          },
+          "project4": {
+            "title": "Fashion Creative Design",
+            "desc": "ຮ້ານຄ້າແຟຊັ່ນຜູ້ຍິງອອນລາຍ: ຄົ້ນຫາ ແລະ ກັ່ນຕອງສິນຄ້າ, ກະຕ່າສິນຄ້າ ແລະ ຈ່າຍເງິນປາຍທາງ, ພ້ອມແອັບ Admin ແຍກຕ່າງຫາກ ເພື່ອຈັດການສິນຄ້າ ແລະ ຄຳສັ່ງຊື້."
           }
+        },
+        "github": {
+          "title": "ກິດຈະກຳ GitHub",
+          "statsAlt": "ສະຖິຕິ GitHub ຂອງ Kimheng99",
+          "langsAlt": "ພາສາທີ່ Kimheng99 ໃຊ້ຫຼາຍທີ່ສຸດ",
+          "streakAlt": "ຈຳນວນມື້ທີ່ມີສ່ວນຮ່ວມຕໍ່ເນື່ອງໃນ GitHub ຂອງ Kimheng99"
         }
       },
       "dat": {
@@ -1210,16 +1310,27 @@ export const resources = {
       },
       "kimheng": {
         "meta": {
-          "title": "Кімхен — Профіль",
-          "description": "Це профіль Кімхенга, студента Ханойського університету науки і технологій."
+          "title": "Nut Kimheng — Профіль",
+          "description": "Профіль Nut Kimheng, Full-Stack розробника та студента комп'ютерних наук Ханойського університету науки і технологій."
         },
         "hero": {
-          "name": "Kimheng",
-          "role": "[Роль] · Перевірка кхмерського перекладу",
-          "photoAlt": "Портрет Кімхенга"
+          "name": "Nut Kimheng",
+          "role": "Full-Stack розробник · Перевірка кхмерського перекладу",
+          "photoAlt": "Портрет Nut Kimheng"
+        },
+        "about": {
+          "title": "Про мене",
+          "text": "Студент 4-го курсу спеціальності «Комп'ютерні науки» Ханойського університету науки і технологій (HUST), родом із Камбоджі. Створюю повноцінні вебзастосунки — від бази даних до інтерфейсу користувача. Відкритий до стажувань і junior-позицій."
         },
         "skills": {
-          "title": "Майстерність"
+          "title": "Навички",
+          "groups": {
+            "languages": "Мови програмування",
+            "frontend": "Фронтенд",
+            "backend": "Бекенд",
+            "databases": "Бази даних",
+            "tools": "Інструменти"
+          }
         },
         "contact": {
           "title": "Контакти"
@@ -1228,27 +1339,41 @@ export const resources = {
           "title": "Досвід",
           "items": {
             "0": {
-              "years": "[Рік]",
-              "org": "[Організація]",
-              "role": "[Робота виконана, один рядок]"
+              "years": "2023 – дотепер",
+              "org": "Ханойський університет науки і технологій (HUST)",
+              "role": "Бакалаврат з комп'ютерних наук · студент 4-го курсу"
             },
             "1": {
-              "years": "2023 – 2027",
-              "org": "Ханойський університет науки і технологій",
-              "role": "[Програма курсу]"
+              "years": "Зараз",
+              "org": "Full-Stack проєкти",
+              "role": "Створення вебзастосунків для електронної комерції та замовлення їжі на React, Node.js, Express і Spring Boot"
             }
           }
         },
         "projects": {
-          "title": "Демонструвати",
+          "title": "Проєкти",
           "project1": {
-            "title": "[Назва проекту]",
-            "desc": "[Опишіть рядок]"
+            "title": "Khmer Food Delivery",
+            "desc": "Сайт для замовлення традиційних кхмерських страв: меню, кошик і замовлення."
           },
           "project2": {
-            "title": "[Назва проекту]",
-            "desc": "[Опишіть рядок]"
+            "title": "Nisay Website",
+            "desc": "Платформа електронної комерції зі списками товарів, варіантами товарів і адаптивним інтерфейсом."
+          },
+          "project3": {
+            "title": "Book Store",
+            "desc": "Full-stack система керування книжковим магазином."
+          },
+          "project4": {
+            "title": "Fashion Creative Design",
+            "desc": "Інтернет-магазин жіночого одягу: пошук і фільтри товарів, кошик, оплата при отриманні, а також окремий застосунок Admin для керування товарами й замовленнями."
           }
+        },
+        "github": {
+          "title": "Активність на GitHub",
+          "statsAlt": "Статистика GitHub користувача Kimheng99",
+          "langsAlt": "Найуживаніші мови Kimheng99",
+          "streakAlt": "Серія внесків на GitHub користувача Kimheng99"
         }
       },
       "dat": {
