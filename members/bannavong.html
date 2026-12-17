@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="bannavong.meta.title"></title>
   <meta name="description" data-i18n-attr="content:bannavong.meta.description">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Sans+Lao+Looped:wght@400;500;600;700&display=swap">
@@ -22,33 +24,60 @@
   <main class="container layout-a stack">
     <profile-hero member="bannavong" photo="../assets/img/members/bannavong.webp"></profile-hero>
 
+    <cv-section member="bannavong" key="about">
+      <p class="bv-prose" data-i18n="bannavong.about.desc"></p>
+    </cv-section>
+
     <cv-section member="bannavong" key="experience">
-      <cv-timeline member="bannavong" key="experience" count="1"></cv-timeline>
+      <cv-timeline member="bannavong" key="experience" count="2"></cv-timeline>
+    </cv-section>
+
+    <cv-section member="bannavong" key="projects">
+      <div class="grid grid-2">
+        <!-- LaoTypo links to a live demo, not GitHub: plain markup with the project-card classes. -->
+        <article class="card bv-project">
+          <h3 class="project-card__title" data-i18n="bannavong.projects.laotypo.title"></h3>
+          <p class="project-card__desc" data-i18n="bannavong.projects.laotypo.desc"></p>
+          <a class="project-card__link" href="https://lao-rule-base.jerry-oh.men" target="_blank" rel="noopener" data-i18n="bannavong.projects.laotypo.link"></a>
+        </article>
+        <project-card member="bannavong" key="projects.threadpool" href="https://github.com/SengathitBannavong/thread_pooling" tags="C,ncurses"></project-card>
+        <project-card member="bannavong" key="projects.ecommerce" href="https://github.com/SengathitBannavong/Web-E-commerce" tags="React,Vite,Tailwind CSS,Express,Docker"></project-card>
+        <project-card member="bannavong" key="projects.hospital" href="https://github.com/SengathitBannavong/hospital-app" tags="Flutter,Riverpod,GoRouter"></project-card>
+        <project-card member="bannavong" key="projects.jtodo" href="https://github.com/SengathitBannavong/Jtodo" tags="C#,WPF,.NET"></project-card>
+        <project-card member="bannavong" key="projects.restaurant" href="https://github.com/SengathitBannavong/Website_Order_in_Restaurant" tags="React,Node.js,Express,MongoDB"></project-card>
+        <project-card member="bannavong" key="projects.vnocr" href="https://github.com/SengathitBannavong/Recognized-Vietnam-Sentence" tags="PyTorch,CRAFT,CRNN,Flask"></project-card>
+        <project-card member="bannavong" key="projects.tfidf" href="https://github.com/SengathitBannavong/NLP_TFIDF_NaiveBayes_From_C" tags="C"></project-card>
+        <project-card member="bannavong" key="projects.betterworld" href="https://github.com/SengathitBannavong/A-Better-World" tags="Java,AWT,Swing"></project-card>
+      </div>
+    </cv-section>
+
+    <cv-section member="bannavong" key="interests">
+      <ul class="bv-list">
+        <li data-i18n="bannavong.interests.items.0"></li>
+        <li data-i18n="bannavong.interests.items.1"></li>
+        <li data-i18n="bannavong.interests.items.2"></li>
+        <li data-i18n="bannavong.interests.items.3"></li>
+      </ul>
+    </cv-section>
+
+    <cv-section member="bannavong" key="skills">
+      <skill-tags items="cplusplus,python,javascript,typescript,react,nodedotjs,postgresql,mysql,redis,openjdk,rust,html5,css,tailwindcss,docker,git,linux,figma" icons="true"></skill-tags>
+    </cv-section>
+
+    <cv-section member="bannavong" key="languages">
+      <ul class="tags">
+        <li class="tag" data-i18n="bannavong.languages.items.0"></li>
+        <li class="tag" data-i18n="bannavong.languages.items.1"></li>
+        <li class="tag" data-i18n="bannavong.languages.items.2"></li>
+        <li class="tag" data-i18n="bannavong.languages.items.3"></li>
+      </ul>
     </cv-section>
 
     <cv-section member="bannavong" key="education">
       <cv-timeline member="bannavong" key="education" count="2"></cv-timeline>
     </cv-section>
 
-    <cv-section member="bannavong" key="projects">
-      <div class="grid grid-2">
-        <project-card member="bannavong" key="projects.laotypo" href="https://lao-rule-base.jerry-oh.men"></project-card>
-        <project-card member="bannavong" key="projects.threadpool" href="https://github.com/SengathitBannavong/thread_pooling"></project-card>
-        <project-card member="bannavong" key="projects.ecommerce" href="https://github.com/SengathitBannavong/Web-E-commerce"></project-card>
-        <project-card member="bannavong" key="projects.hospital" href="https://github.com/SengathitBannavong/hospital-app"></project-card>
-        <project-card member="bannavong" key="projects.jtodo" href="https://github.com/SengathitBannavong/Jtodo"></project-card>
-        <project-card member="bannavong" key="projects.restaurant" href="https://github.com/SengathitBannavong/Website_Order_in_Restaurant"></project-card>
-        <project-card member="bannavong" key="projects.vnocr" href="https://github.com/SengathitBannavong/Recognized-Vietnam-Sentence"></project-card>
-        <project-card member="bannavong" key="projects.tfidf" href="https://github.com/SengathitBannavong/NLP_TFIDF_NaiveBayes_From_C"></project-card>
-        <project-card member="bannavong" key="projects.betterworld" href="https://github.com/SengathitBannavong/A-Better-World"></project-card>
-      </div>
-    </cv-section>
-
-    <cv-section member="bannavong" key="skills">
-      <skill-tags items="cplusplus,python,javascript,react,nodedotjs,postgresql,mysql,redis,openjdk,rust,html5,css,tailwindcss,docker,git,linux,figma" icons="true"></skill-tags>
-    </cv-section>
-
-    <contact-links github="https://github.com/SengathitBannavong"></contact-links>
+    <contact-links github="https://github.com/SengathitBannavong" linkedin="https://www.linkedin.com/in/seng-athit-bannavong-a784753b9/"></contact-links>
   </main>
 
   <site-footer></site-footer>

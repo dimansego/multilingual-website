@@ -31,7 +31,11 @@ class SiteHeader extends I18nElement {
 
     this.replaceChildren(
       h("div", { class: "container site-header__inner" },
-        h("a", { class: "site-header__brand", href: new URL("index.html", SITE_ROOT).href, "data-i18n": "common.nav.brand" }),
+        h("a", { class: "site-header__brand", href: new URL("index.html", SITE_ROOT).href },
+          // Logo mark is decorative: the text next to it names the link.
+          h("img", { class: "site-header__logo", src: new URL("logo-mark.svg", SITE_ROOT).href, alt: "", width: 48, height: 48 }),
+          // h("span", { "data-i18n": "common.nav.brand" }),
+        ),
         nav,
         switcher,
       ),

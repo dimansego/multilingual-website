@@ -31,7 +31,12 @@
     "kimheng.github.title": "ກິດຈະກຳ GitHub",
     "kimheng.github.statsAlt": "ສະຖິຕິ GitHub ຂອງ Kimheng99",
     "kimheng.github.langsAlt": "ພາສາທີ່ Kimheng99 ໃຊ້ຫຼາຍທີ່ສຸດ",
-    "kimheng.github.streakAlt": "ຈຳນວນມື້ທີ່ມີສ່ວນຮ່ວມຕໍ່ເນື່ອງໃນ GitHub ຂອງ Kimheng99"
+    "kimheng.github.streakAlt": "ຈຳນວນມື້ທີ່ມີສ່ວນຮ່ວມຕໍ່ເນື່ອງໃນ GitHub ຂອງ Kimheng99",
+    "bannavong.experience.items.1.org": "Analox Design Studio",
+    "bannavong.experience.items.0.org": "SoICT",
+    "bannavong.experience.items.0.role": "ການຝຶກງານດ້ານວິຊາການ (IT4991) · ການສ້າງເວັບໄຊທ໌ຫຼາຍພາສານີ້ກັບ Kimheng ແລະ Đạt",
+    "bannavong.projects.laotypo.link": "ເບິ່ງການສາທິດ →",
+    "bannavong.projects.threadpool.desc": "Thread pool ທີ່ມີລະດັບຄວາມສຳຄັນ ຂຽນດ້ວຍ C11, ຮອງຮັບ task aging, ການຢຸດຊົ່ວຄາວ/ສືບຕໍ່ ແລະ ການຕິດຕາມດ້ວຍ ncurses."
   },
   "km": {
     "kimheng.meta.title": "Nut Kimheng — ប្រវត្តិរូប",
@@ -62,7 +67,11 @@
     "kimheng.github.title": "សកម្មភាព GitHub",
     "kimheng.github.statsAlt": "ស្ថិតិ GitHub របស់ Kimheng99",
     "kimheng.github.langsAlt": "ភាសាដែល Kimheng99 ប្រើច្រើនបំផុត",
-    "kimheng.github.streakAlt": "ចំនួនថ្ងៃរួមចំណែកជាប់ៗគ្នានៅលើ GitHub របស់ Kimheng99"
+    "kimheng.github.streakAlt": "ចំនួនថ្ងៃរួមចំណែកជាប់ៗគ្នានៅលើ GitHub របស់ Kimheng99",
+    "bannavong.experience.items.1.org": "Analox Design Studio",
+    "bannavong.experience.items.0.org": "SoICT",
+    "bannavong.experience.items.0.role": "កម្មសិក្សាបច្ចេកទេស (IT4991) · ការបង្កើតគេហទំព័រពហុភាសានេះជាមួយ Kimheng និង Đạt",
+    "bannavong.projects.laotypo.link": "មើលការបង្ហាញ →"
   },
   "uk": {
     "kimheng.meta.title": "Nut Kimheng — Профіль",
@@ -93,7 +102,11 @@
     "kimheng.github.title": "Активність на GitHub",
     "kimheng.github.statsAlt": "Статистика GitHub користувача Kimheng99",
     "kimheng.github.langsAlt": "Найуживаніші мови Kimheng99",
-    "kimheng.github.streakAlt": "Серія внесків на GitHub користувача Kimheng99"
+    "kimheng.github.streakAlt": "Серія внесків на GitHub користувача Kimheng99",
+    "bannavong.experience.items.1.org": "Analox Design Studio",
+    "bannavong.experience.items.0.org": "SoICT",
+    "bannavong.experience.items.0.role": "Технічне стажування (IT4991) · Створення цього багатомовного вебсайту разом із Kimheng та Đạt",
+    "bannavong.projects.laotypo.link": "Переглянути демо →"
   },
   "en": {
     "kimheng.meta.title": "Nut Kimheng — Profile",
@@ -138,6 +151,10 @@
     "index.build.steps.2.title": "Review",
     "index.build.steps.3.title": "Deploy",
     "index.build.steps.0.desc": "Every line of text on the site is written in Vietnamese in js/i18n.js.",
-    "index.build.steps.3.desc": "GitHub Actions checks the translation keys, then publishes the site to GitHub Pages."
+    "index.build.steps.3.desc": "GitHub Actions checks the translation keys, then publishes the site to GitHub Pages.",
+    "bannavong.experience.items.1.org": "Analox Design Studio",
+    "bannavong.experience.items.0.org": "SoICT",
+    "bannavong.experience.items.0.role": "Technical Internship (IT4991) · Building this multilingual website with Kimheng and Đạt",
+    "bannavong.projects.laotypo.link": "View demo →"
   }
 }
