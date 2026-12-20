@@ -9,7 +9,7 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Sans+Lao+Looped:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Sans+Lao+Looped:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/members/dat.css">
@@ -18,44 +18,71 @@
   <script type="module" src="../js/main.js"></script>
 </head>
 <body>
-  <!-- Layout C — hero band. Replace the [placeholders] in js/i18n.js (vi) and the attributes below. -->
+  <!-- Đạt: simple two-column resume. Text lives in js/i18n.js (vi.dat). -->
   <site-header></site-header>
 
-  <div class="hero-band">
-    <div class="container hero-band__inner">
-      <profile-hero member="dat" variant="band" photo="../assets/img/members/dat.webp"></profile-hero>
-      <contact-links github="https://github.com/" linkedin="https://www.linkedin.com/"></contact-links>
-    </div>
-  </div>
-
-  <main class="container layout-c stack">
-    <div class="grid grid-3">
-      <cv-section class="card" member="dat" key="skills">
-        <skill-tags items="[Skill],[Skill],[Skill]"></skill-tags>
-      </cv-section>
-      <cv-section class="card" member="dat" key="education">
-        <cv-timeline member="dat" key="education" count="1"></cv-timeline>
-      </cv-section>
-      <cv-section class="card" member="dat" key="languages">
-        <ul class="kv">
-          <li><span data-i18n="dat.languages.items.0.lang"></span><span data-i18n="dat.languages.items.0.level"></span></li>
-          <li><span data-i18n="dat.languages.items.1.lang"></span><span data-i18n="dat.languages.items.1.level"></span></li>
-          <li><span data-i18n="dat.languages.items.2.lang"></span><span data-i18n="dat.languages.items.2.level"></span></li>
-        </ul>
-      </cv-section>
-    </div>
-
-    <cv-section member="dat" key="projects">
-      <div class="grid grid-3">
-        <project-card member="dat" key="projects.project1" href="https://github.com/"></project-card>
-        <project-card member="dat" key="projects.project2" href="https://github.com/"></project-card>
-        <project-card member="dat" key="projects.project3" href="https://github.com/"></project-card>
+  <main class="container dat-page">
+    <header class="dat-intro">
+      <div class="dat-intro__main">
+        <profile-hero member="dat" photo="../assets/img/members/dat.webp"></profile-hero>
+        <p class="dat-intro__summary" data-i18n="dat.hero.summary"></p>
+        <contact-links github="https://github.com/dimansego"></contact-links>
       </div>
-    </cv-section>
+    </header>
 
-    <cv-section member="dat" key="experience">
-      <cv-timeline member="dat" key="experience" count="1"></cv-timeline>
-    </cv-section>
+    <div class="dat-body">
+      <div class="dat-body__main">
+        <cv-section member="dat" key="projects">
+          <div class="dat-projects">
+            <project-card member="dat" key="projects.vlsp" href="https://github.com/dimansego/vlsp2026-sqa" tags="Python,PyTorch,WavLM,XLS-R"></project-card>
+            <project-card member="dat" key="projects.mofnet" href="https://github.com/dimansego/Cancer-classification-Mofnet" tags="Python,PyTorch Geometric,scikit-learn"></project-card>
+            <project-card member="dat" key="projects.pm" href="https://github.com/dimansego/Project-management-Test" tags="Kotlin,Android,Room,Supabase"></project-card>
+            <project-card member="dat" key="projects.blackjack" href="https://github.com/haops27/Blackjack" tags="Java,JavaFX,OOP"></project-card>
+          </div>
+        </cv-section>
+
+        <cv-section member="dat" key="experience">
+          <cv-timeline member="dat" key="experience" count="2"></cv-timeline>
+        </cv-section>
+      </div>
+
+      <aside class="dat-body__side">
+        <cv-section member="dat" key="skills">
+          <div class="dat-skill-group">
+            <h3 class="dat-skill-group__title" data-i18n="dat.skills.groups.languages"></h3>
+            <skill-tags items="cplusplus,openjdk,python,kotlin,SQL"></skill-tags>
+          </div>
+          <div class="dat-skill-group">
+            <h3 class="dat-skill-group__title" data-i18n="dat.skills.groups.ml"></h3>
+            <skill-tags items="PyTorch,PyTorch Geometric,scikit-learn,XGBoost,Pandas,NumPy"></skill-tags>
+          </div>
+          <div class="dat-skill-group">
+            <h3 class="dat-skill-group__title" data-i18n="dat.skills.groups.tools"></h3>
+            <skill-tags items="git,github,figma,Kaggle,VS Code,JetBrains"></skill-tags>
+          </div>
+        </cv-section>
+
+        <cv-section member="dat" key="languages">
+          <ul class="kv dat-langs">
+            <li><span data-i18n="dat.languages.items.0.lang"></span><span data-i18n="dat.languages.items.0.level"></span></li>
+            <li><span data-i18n="dat.languages.items.1.lang"></span><span data-i18n="dat.languages.items.1.level"></span></li>
+            <li><span data-i18n="dat.languages.items.2.lang"></span><span data-i18n="dat.languages.items.2.level"></span></li>
+            <li><span data-i18n="dat.languages.items.3.lang"></span><span data-i18n="dat.languages.items.3.level"></span></li>
+          </ul>
+        </cv-section>
+
+        <cv-section member="dat" key="education">
+          <cv-timeline member="dat" key="education" count="2"></cv-timeline>
+        </cv-section>
+
+        <cv-section member="dat" key="awards">
+          <ul class="dat-awards">
+            <li data-i18n="dat.awards.items.0"></li>
+            <li data-i18n="dat.awards.items.1"></li>
+          </ul>
+        </cv-section>
+      </aside>
+    </div>
   </main>
 
   <site-footer></site-footer>
