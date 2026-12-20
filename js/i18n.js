@@ -55,7 +55,7 @@ export const resources = {
             "reviews": "Duyệt bản dịch tiếng Khmer"
           },
           "dat": {
-            "name": "Đạt",
+            "name": "Nguyễn Tiến Đạt",
             "meta": "Sinh viên Ukraina, K68 tại HUST",
             "reviews": "Duyệt bản dịch tiếng Ukraina"
           }
@@ -258,25 +258,55 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "Đạt · Hồ sơ",
-          "description": "Hồ sơ của Đạt, sinh viên tại Đại học Bách khoa Hà Nội."
+          "title": "Nguyễn Tiến Đạt · Hồ sơ",
+          "description": "Hồ sơ của Nguyễn Tiến Đạt, sinh viên Global ICT tại Đại học Bách khoa Hà Nội, quan tâm đến học máy, xử lý tiếng nói và phát triển phần mềm."
         },
         "hero": {
-          "name": "Đạt",
-          "role": "[Vai trò] · Người kiểm tra bản dịch tiếng Ukraina",
-          "photoAlt": "Ảnh chân dung của Đạt"
+          "name": "Nguyễn Tiến Đạt",
+          "role": "Sinh viên Global ICT, Đại học Bách khoa Hà Nội",
+          "photoAlt": "Ảnh đại diện của Nguyễn Tiến Đạt",
+          "summary": "Sinh viên ngành Global ICT tại Đại học Bách khoa Hà Nội (HUST). Tôi xây dựng hệ thống học máy cho tiếng nói và dữ liệu y sinh, từ thu thập và làm sạch dữ liệu đến huấn luyện và đánh giá mô hình. Tôi đang tìm cơ hội thực tập về AI và phát triển phần mềm."
         },
-        "skills": {
-          "title": "Kỹ năng"
+        "projects": {
+          "title": "Dự án",
+          "vlsp": {
+            "title": "VLSP 2026 · Đánh giá chất lượng tiếng nói tiếng Việt",
+            "desc": "Dự đoán điểm MOS (1–5) và định vị nhiễu, méo tiếng, khoảng lặng bất thường mà không cần bản ghi sạch. Tôi tạo bộ dữ liệu tổng hợp 2.000 đoạn tiếng Việt có nhãn chính xác, giúp giảm mạnh cảnh báo sai (khoảng lặng 287 → 73, méo tiếng 108 → 44)."
+          },
+          "mofnet": {
+            "title": "MOFNet · Phân loại phân nhóm ung thư từ dữ liệu đa omics",
+            "desc": "Mô hình học sâu trên đồ thị phân loại phân nhóm ung thư từ dữ liệu TCGA (mRNA, miRNA, methyl hóa DNA) của năm loại ung thư. Mỗi loại omics có bộ mã hóa GAT riêng, kết hợp bằng lớp hợp nhất dựa trên attention, so sánh với SVM, KNN, Random Forest và XGBoost."
+          },
+          "pm": {
+            "title": "Ứng dụng quản lý dự án cho sinh viên",
+            "desc": "Ứng dụng Android giúp sinh viên sắp xếp dự án học tập và công việc. Tôi tham gia thiết kế cơ sở dữ liệu, logic ứng dụng và các tính năng theo dõi tiến độ."
+          },
+          "blackjack": {
+            "title": "Trò chơi Blackjack",
+            "desc": "Trò chơi bài viết bằng Java theo hướng đối tượng: chia bài, lượt người chơi và nhà cái, tính điểm, xáo lại bộ bài, kèm giao diện đồ họa."
+          }
         },
-        "education": {
-          "title": "Học vấn",
+        "experience": {
+          "title": "Kinh nghiệm",
           "items": {
             "0": {
-              "years": "2023 – 2027",
-              "org": "Đại học Bách khoa Hà Nội",
-              "role": "[Chương trình học]"
+              "years": "2026",
+              "org": "VLSP 2026 · Đội anhtraiAI (HuSTek Lab & SoICT)",
+              "role": "Thành viên đội thi sáu người: xây dựng dữ liệu tiếng nói tiếng Việt tổng hợp và bộ nhớ đệm đặc trưng cho WavLM, XLS-R để tăng tốc huấn luyện"
+            },
+            "1": {
+              "years": "Học kỳ 2026.1",
+              "org": "SoICT, HUST",
+              "role": "Thực tập kỹ thuật (IT4991) · Khởi tạo trang web đa ngôn ngữ này cùng Bannavong và Kimheng; duyệt bản dịch tiếng Ukraina"
             }
+          }
+        },
+        "skills": {
+          "title": "Kỹ năng",
+          "groups": {
+            "languages": "Ngôn ngữ lập trình",
+            "ml": "AI / Học máy",
+            "tools": "Công cụ"
           }
         },
         "languages": {
@@ -284,41 +314,42 @@ export const resources = {
           "items": {
             "0": {
               "lang": "Tiếng Ukraina",
-              "level": "[Trình độ]"
+              "level": "C2"
             },
             "1": {
-              "lang": "Tiếng Việt",
-              "level": "[Trình độ]"
+              "lang": "Tiếng Nga",
+              "level": "C2"
             },
             "2": {
               "lang": "Tiếng Anh",
-              "level": "[Trình độ]"
+              "level": "C1"
+            },
+            "3": {
+              "lang": "Tiếng Việt",
+              "level": "B2"
             }
           }
         },
-        "projects": {
-          "title": "Dự án",
-          "project1": {
-            "title": "[Tên dự án]",
-            "desc": "[Mô tả một dòng]"
-          },
-          "project2": {
-            "title": "[Tên dự án]",
-            "desc": "[Mô tả một dòng]"
-          },
-          "project3": {
-            "title": "[Tên dự án]",
-            "desc": "[Mô tả một dòng]"
-          }
-        },
-        "experience": {
-          "title": "Kinh nghiệm",
+        "education": {
+          "title": "Học vấn",
           "items": {
             "0": {
-              "years": "[Năm]",
-              "org": "[Tổ chức]",
-              "role": "[Công việc đã làm, một dòng]"
+              "years": "2023 – 2027",
+              "org": "Đại học Bách khoa Hà Nội",
+              "role": "Cử nhân Global ICT"
+            },
+            "1": {
+              "years": "2019 – 2022",
+              "org": "Lyceum số 111, Odesa (Ukraina)",
+              "role": "Tốt nghiệp loại xuất sắc"
             }
+          }
+        },
+        "awards": {
+          "title": "Chứng chỉ & giải thưởng",
+          "items": {
+            "0": "IELTS Academic, điểm tổng 8.0",
+            "1": "Học bổng du học đại học tại Ukraina (2022)"
           }
         }
       }
@@ -370,7 +401,7 @@ export const resources = {
             "reviews": "Reviews the Khmer translation"
           },
           "dat": {
-            "name": "Đạt",
+            "name": "Nguyễn Tiến Đạt",
             "meta": "Ukrainian student, K68 at HUST",
             "reviews": "Reviews the Ukrainian translation"
           }
@@ -573,16 +604,77 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "Achieved · Profile",
-          "description": "This is the profile of Dat, a student at Hanoi University of Science and Technology."
+          "title": "Nguyen Tien Dat · Profile",
+          "description": "Profile of Nguyen Tien Dat, a Global ICT student at Hanoi University of Science and Technology interested in machine learning, speech processing and software development."
         },
         "hero": {
-          "name": "Đạt",
-          "role": "[Role] · Ukrainian Translation Checker",
-          "photoAlt": "Portrait photo of Dat"
+          "name": "Nguyễn Tiến Đạt",
+          "role": "Global ICT student, Hanoi University of Science and Technology",
+          "photoAlt": "Profile picture of Nguyen Tien Dat",
+          "summary": "I am a Global ICT student at Hanoi University of Science and Technology (HUST). I build machine learning systems for speech and biomedical data, from data collection and cleaning to model training and evaluation. I am looking for an internship opportunity in AI and software development."
+        },
+        "projects": {
+          "title": "Projects",
+          "vlsp": {
+            "title": "VLSP 2026 · Vietnamese Speech Quality Assessment",
+            "desc": "Predicts a quality score (MOS, 1–5) and locates noise, distortion and unnatural pauses without a clean reference recording. I built a synthetic set of 2,000 accurately labelled Vietnamese clips, which sharply cut false alarms (pauses 287 → 73, distortion 108 → 44)."
+          },
+          "mofnet": {
+            "title": "MOFNet · Multi-Omics Cancer Subtype Classification",
+            "desc": "Graph deep learning model that classifies cancer subtypes from TCGA data (mRNA, miRNA, DNA methylation) across five cancer types. Each omics type has its own GAT encoder, combined by an attention-based fusion layer, and benchmarked against SVM, KNN, Random Forest and XGBoost."
+          },
+          "pm": {
+            "title": "Student Project Management App",
+            "desc": "This Android application helps students organize their academic projects and work. I was involved in designing the database, application logic, and progress tracking features."
+          },
+          "blackjack": {
+            "title": "Blackjack Game",
+            "desc": "Object-oriented card game in Java: dealing, player and dealer turns, scoring, deck reshuffling, and a graphical interface."
+          }
+        },
+        "experience": {
+          "title": "Experience",
+          "items": {
+            "0": {
+              "years": "2026",
+              "org": "VLSP 2026 · Team anhtraiAI (HuSTek Lab & SoICT)",
+              "role": "Member of a six-person team: built synthetic Vietnamese speech data and a feature cache for WavLM and XLS-R to speed up training"
+            },
+            "1": {
+              "years": "Semester 2026.1",
+              "org": "SoICT, HUST",
+              "role": "Engineering internship (IT4991) · Started this multilingual website with Bannavong and Kimheng; reviews the Ukrainian translation"
+            }
+          }
         },
         "skills": {
-          "title": "Skill"
+          "title": "Skills",
+          "groups": {
+            "languages": "Programming languages",
+            "ml": "AI / Machine Learning",
+            "tools": "Tools"
+          }
+        },
+        "languages": {
+          "title": "Languages",
+          "items": {
+            "0": {
+              "lang": "Ukrainian",
+              "level": "C2"
+            },
+            "1": {
+              "lang": "Russian",
+              "level": "C2"
+            },
+            "2": {
+              "lang": "English",
+              "level": "C1"
+            },
+            "3": {
+              "lang": "Vietnamese",
+              "level": "B2"
+            }
+          }
         },
         "education": {
           "title": "Education",
@@ -590,50 +682,20 @@ export const resources = {
             "0": {
               "years": "2023 – 2027",
               "org": "Hanoi University of Science and Technology",
-              "role": "[Course Program]"
-            }
-          }
-        },
-        "languages": {
-          "title": "Language",
-          "items": {
-            "0": {
-              "lang": "Ukrainian",
-              "level": "[Level]"
+              "role": "Bachelor of Global ICT"
             },
             "1": {
-              "lang": "Vietnamese",
-              "level": "[Level]"
-            },
-            "2": {
-              "lang": "English",
-              "level": "[Level]"
+              "years": "2019 – 2022",
+              "org": "Lyceum No. 111, Odesa (Ukraine)",
+              "role": "Graduated with distinction"
             }
           }
         },
-        "projects": {
-          "title": "Project",
-          "project1": {
-            "title": "[Project Name]",
-            "desc": "[Describe a line]"
-          },
-          "project2": {
-            "title": "[Project Name]",
-            "desc": "[Describe a line]"
-          },
-          "project3": {
-            "title": "[Project Name]",
-            "desc": "[Describe a line]"
-          }
-        },
-        "experience": {
-          "title": "Experience",
+        "awards": {
+          "title": "Certificates & Awards",
           "items": {
-            "0": {
-              "years": "[Year]",
-              "org": "[Organization]",
-              "role": "[Work done, one line]"
-            }
+            "0": "IELTS Academic, overall score 8.0",
+            "1": "Scholarship for university studies in Ukraine (2022)"
           }
         }
       }
@@ -685,7 +747,7 @@ export const resources = {
             "reviews": "ពិនិត្យមើលការបកប្រែជាភាសាខ្មែរ"
           },
           "dat": {
-            "name": "Đạt",
+            "name": "Nguyễn Tiến Đạt",
             "meta": "និស្សិតអ៊ុយក្រែន ថ្នាក់ទី 68 នៅ HUST។",
             "reviews": "ពិនិត្យមើលការបកប្រែជាភាសាអ៊ុយក្រែន"
           }
@@ -888,25 +950,55 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "សម្រេចបាន · ប្រវត្តិរូប",
-          "description": "នេះ​ជា​ប្រវត្តិរូប​របស់ ដាត ជា​និស្សិត​នៅ​សាកលវិទ្យាល័យ​វិទ្យាសាស្ត្រ និង​បច្ចេកវិទ្យា​ហាណូយ។"
+          "title": "ង្វៀន ទៀន ដាត · ប្រវត្តិរូប",
+          "description": "ប្រវត្តិរូបរបស់ Nguyen Tien Dat ដែលជានិស្សិត Global ICT នៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ បង្ហាញពីចំណាប់អារម្មណ៍លើការរៀនម៉ាស៊ីន ការដំណើរការសំឡេង និងការអភិវឌ្ឍកម្មវិធី។"
         },
         "hero": {
-          "name": "Đạt",
-          "role": "[តួនាទី] · អ្នកត្រួតពិនិត្យការបកប្រែភាសាអ៊ុយក្រែន",
-          "photoAlt": "រូបថតព័ត៌មានផ្ទាល់ខ្លួនរបស់ ដេត"
+          "name": "Nguyễn Tiến Đạt",
+          "role": "និស្សិត ICT សកល នៃសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
+          "photoAlt": "រូបថតព័ត៌មានផ្ទាល់ខ្លួនរបស់ Nguyen Tien Dat",
+          "summary": "ខ្ញុំជានិស្សិតបច្ចេកវិទ្យាព័ត៌មាន និងទំនាក់ទំនងសកលនៅសាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ (HUST)។ ខ្ញុំបង្កើតប្រព័ន្ធរៀនម៉ាស៊ីនសម្រាប់ទិន្នន័យការនិយាយ និងជីវវេជ្ជសាស្ត្រ ចាប់ពីការប្រមូល និងការសម្អាតទិន្នន័យ រហូតដល់ការបណ្តុះបណ្តាល និងវាយតម្លៃគំរូ។ ខ្ញុំកំពុងស្វែងរកឱកាសកម្មសិក្សាក្នុងវិស័យបញ្ញាសិប្បនិម្មិត និងការអភិវឌ្ឍន៍កម្មវិធី។"
         },
-        "skills": {
-          "title": "ជំនាញ"
+        "projects": {
+          "title": "គម្រោង",
+          "vlsp": {
+            "title": "VLSP 2026 · ការវាយតម្លៃគុណភាពនៃការនិយាយភាសាវៀតណាម",
+            "desc": "ព្យាករណ៍ចំណុច MOS (1–5) ហើយកំណត់ទីតាំងសំឡេងរំខាន ការបង្ខូចទ្រង់ទ្រាយ និងភាពស្ងៀមស្ងាត់មិនធម្មតាដោយគ្មានការថតស្អាត។ ខ្ញុំបានបង្កើតសំណុំទិន្នន័យសមាសធាតុនៃផ្នែកអូឌីយ៉ូវៀតណាមចំនួន 2,000 ដែលមានស្លាកត្រឹមត្រូវ ដែលបានកាត់បន្ថយការជូនដំណឹងមិនពិតយ៉ាងច្រើន (ភាពស្ងៀមស្ងាត់ 287 → 73, ការបង្ខូចទ្រង់ទ្រាយ 108 → 44)។"
+          },
+          "mofnet": {
+            "title": "MOFNet · ចំណាត់ថ្នាក់ក្រុមរងមហារីកពីទិន្នន័យពហុអូមិក",
+            "desc": "គំរូសិក្សាស៊ីជម្រៅនៅលើក្រាហ្វចាត់ថ្នាក់ក្រុមរងមហារីកពីទិន្នន័យ TCGA (mRNA, miRNA, DNA methylation) នៃប្រភេទមហារីកទាំងប្រាំ។ ប្រភេទ omic នីមួយៗមានលេខកូដ GAT ផ្ទាល់ខ្លួន ដែលរួមបញ្ចូលគ្នាដោយប្រើស្រទាប់ផ្សំដែលមានមូលដ្ឋានលើការយកចិត្តទុកដាក់ បើប្រៀបធៀបជាមួយ SVM, KNN, Random Forest និង XGBoost។"
+          },
+          "pm": {
+            "title": "កម្មវិធីគ្រប់គ្រងគម្រោងសម្រាប់និស្សិត",
+            "desc": "កម្មវិធី Android នេះជួយសិស្សានុសិស្សរៀបចំគម្រោងសិក្សា និងការងាររបស់ពួកគេ។ ខ្ញុំបានចូលរួមក្នុងការរចនាមូលដ្ឋានទិន្នន័យ តក្កវិជ្ជាកម្មវិធី និងមុខងារតាមដានវឌ្ឍនភាព។"
+          },
+          "blackjack": {
+            "title": "ល្បែងប្លេកជេក",
+            "desc": "នេះគឺជាហ្គេមបៀ Java ដែលផ្តោតលើវត្ថុ៖ ការចែកបៀ ការប្តូរវេនរបស់អ្នកលេង និងអ្នកចែកបៀ ការរកពិន្ទុ ការសាប់សន្លឹកបៀ និងចំណុចប្រទាក់ក្រាហ្វិក។"
+          }
         },
-        "education": {
-          "title": "ការអប់រំ",
+        "experience": {
+          "title": "បទពិសោធន៍",
           "items": {
             "0": {
-              "years": "២០២៣ – ២០២៧",
-              "org": "សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
-              "role": "[កម្មវិធីសិក្សា]"
+              "years": "២០២៦",
+              "org": "VLSP 2026 · Team anhtraiAI (HuSTek Lab & SoICT)",
+              "role": "ក្រុមដែលមានសមាជិកប្រាំមួយនាក់បានបង្កើតសំណុំទិន្នន័យនិយាយភាសាវៀតណាម និងឃ្លាំងសម្ងាត់លក្ខណៈពិសេសសម្រាប់ WavLM និង XLS-R ដើម្បីពន្លឿនការបណ្តុះបណ្តាល។"
+            },
+            "1": {
+              "years": "ឆមាសទី 2026.1",
+              "org": "សូអាយស៊ីធី, HUST",
+              "role": "កម្មសិក្សាបច្ចេកទេស (IT4991) · បានបង្កើតគេហទំព័រពហុភាសានេះជាមួយ Bannavong និង Kimheng; បានពិនិត្យមើលការបកប្រែជាភាសាអ៊ុយក្រែន។"
             }
+          }
+        },
+        "skills": {
+          "title": "ជំនាញ",
+          "groups": {
+            "languages": "ភាសាសរសេរកម្មវិធី",
+            "ml": "បញ្ញាសិប្បនិម្មិត / ការរៀនម៉ាស៊ីន",
+            "tools": "ឧបករណ៍"
           }
         },
         "languages": {
@@ -914,41 +1006,42 @@ export const resources = {
           "items": {
             "0": {
               "lang": "អ៊ុយក្រែន",
-              "level": "[កម្រិត]"
+              "level": "C2"
             },
             "1": {
-              "lang": "វៀតណាម",
-              "level": "[កម្រិត]"
+              "lang": "រុស្ស៊ី",
+              "level": "C2"
             },
             "2": {
               "lang": "អង់គ្លេស",
-              "level": "[កម្រិត]"
+              "level": "C1"
+            },
+            "3": {
+              "lang": "វៀតណាម",
+              "level": "B2"
             }
           }
         },
-        "projects": {
-          "title": "គម្រោង",
-          "project1": {
-            "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
-          },
-          "project2": {
-            "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
-          },
-          "project3": {
-            "title": "[ឈ្មោះគម្រោង]",
-            "desc": "[ពណ៌នាអំពីបន្ទាត់មួយ]"
-          }
-        },
-        "experience": {
-          "title": "បទពិសោធន៍",
+        "education": {
+          "title": "ការអប់រំ",
           "items": {
             "0": {
-              "years": "[ឆ្នាំ]",
-              "org": "[អង្គការ]",
-              "role": "[ការងាររួចរាល់ មួយបន្ទាត់]"
+              "years": "២០២៣ – ២០២៧",
+              "org": "សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យាហាណូយ",
+              "role": "បរិញ្ញាបត្រផ្នែកបច្ចេកវិទ្យាព័ត៌មានសកល"
+            },
+            "1": {
+              "years": "២០១៩ – ២០២២",
+              "org": "Lyceum No. 111, Odesa (អ៊ុយក្រែន)",
+              "role": "បានបញ្ចប់ការសិក្សាដោយកិត្តិយស។"
             }
+          }
+        },
+        "awards": {
+          "title": "វិញ្ញាបនបត្រ និងពានរង្វាន់",
+          "items": {
+            "0": "IELTS Academic, ពិន្ទុរួម 8.0",
+            "1": "អាហារូបករណ៍សាកលវិទ្យាល័យនៅអ៊ុយក្រែន (២០២២)"
           }
         }
       }
@@ -1000,7 +1093,7 @@ export const resources = {
             "reviews": "ທົບທວນການແປພາສາຂະເໝນ"
           },
           "dat": {
-            "name": "Đạt",
+            "name": "Nguyễn Tiến Đạt",
             "meta": "ນັກສຶກສາຢູເຄຣນ, ລຸ້ນທີ 68 ທີ່ HUST.",
             "reviews": "ທົບທວນການແປພາສາຢູເຄຣນ"
           }
@@ -1203,25 +1296,55 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "ບັນລຸຜົນສຳເລັດ · ໂປຣໄຟລ໌",
-          "description": "ນີ້ແມ່ນໂປຣໄຟລ໌ຂອງ Dat, ນັກສຶກສາຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ."
+          "title": "ຫງວຽນ ຕຽນ ດາດ · ໂປຣໄຟລ໌",
+          "description": "ໂປຣໄຟລ໌ຂອງ Nguyen Tien Dat, ນັກສຶກສາ ICT ທົ່ວໂລກຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ, ສະແດງໃຫ້ເຫັນຄວາມສົນໃຈໃນການຮຽນຮູ້ຂອງເຄື່ອງຈັກ, ການປະມວນຜົນສຽງເວົ້າ, ແລະ ການພັດທະນາຊອບແວ."
         },
         "hero": {
-          "name": "Đạt",
-          "role": "[ໜ້າທີ່] · ຜູ້ກວດສອບການແປພາສາຢູເຄຣນ",
-          "photoAlt": "ຮູບຖ່າຍສ່ວນຕົວຂອງ Dat"
+          "name": "Nguyễn Tiến Đạt",
+          "role": "ນັກສຶກສາ ICT ທົ່ວໂລກ, ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ",
+          "photoAlt": "ຮູບ​ພາບ​ປະ​ຫວັດ​ສາດ​ຂອງ ຫງວຽນ​ຕຽນ​ດາດ",
+          "summary": "ຂ້ອຍເປັນນັກສຶກສາ ICT ທົ່ວໂລກຢູ່ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີຮ່າໂນ້ຍ (HUST). ຂ້ອຍສ້າງລະບົບການຮຽນຮູ້ຂອງເຄື່ອງຈັກສຳລັບຂໍ້ມູນການປາກເວົ້າ ແລະ ຂໍ້ມູນຊີວະການແພດ, ຕັ້ງແຕ່ການເກັບກຳ ແລະ ການທຳຄວາມສະອາດຂໍ້ມູນ ຈົນເຖິງການຝຶກອົບຮົມ ແລະ ການປະເມີນຜົນແບບຈຳລອງ. ຂ້ອຍກຳລັງຊອກຫາໂອກາດການຝຶກງານໃນດ້ານ AI ແລະ ການພັດທະນາຊອບແວ."
         },
-        "skills": {
-          "title": "ທັກສະ"
+        "projects": {
+          "title": "ໂຄງການ",
+          "vlsp": {
+            "title": "VLSP 2026 · ການປະເມີນຄຸນນະພາບຂອງການປາກເວົ້າພາສາຫວຽດນາມ",
+            "desc": "ຄາດຄະເນຈຸດ MOS (1–5) ແລະ ຊອກຫາສຽງລົບກວນ, ການບິດເບືອນ, ແລະ ຄວາມງຽບທີ່ຜິດປົກກະຕິໂດຍບໍ່ມີບັນທຶກທີ່ສະອາດ. ຂ້ອຍໄດ້ສ້າງຊຸດຂໍ້ມູນປະສົມຂອງສ່ວນສຽງພາສາຫວຽດນາມ 2,000 ທີ່ມີປ້າຍຊື່ຢ່າງຖືກຕ້ອງ, ເຊິ່ງຊ່ວຍຫຼຸດຜ່ອນການແຈ້ງເຕືອນທີ່ບໍ່ຖືກຕ້ອງໄດ້ຢ່າງຫຼວງຫຼາຍ (ຄວາມງຽບ 287 → 73, ການບິດເບືອນ 108 → 44)."
+          },
+          "mofnet": {
+            "title": "MOFNet · ການຈັດປະເພດກຸ່ມຍ່ອຍມະເຮັງຈາກຂໍ້ມູນ multi-omics",
+            "desc": "ຮູບແບບການຮຽນຮູ້ເລິກໃນກຣາຟຈັດປະເພດກຸ່ມຍ່ອຍຂອງມະເຮັງຈາກຂໍ້ມູນ TCGA (mRNA, miRNA, DNA methylation) ຂອງມະເຮັງຫ້າຊະນິດ. omic ແຕ່ລະຊະນິດມີລະຫັດ GAT ຂອງຕົນເອງ, ລວມເຂົ້າກັນໂດຍໃຊ້ຊັ້ນຟິວຊັນທີ່ອີງໃສ່ຄວາມສົນໃຈ, ເມື່ອທຽບກັບ SVM, KNN, Random Forest, ແລະ XGBoost."
+          },
+          "pm": {
+            "title": "ໃບສະໝັກຄຸ້ມຄອງໂຄງການສຳລັບນັກສຶກສາ",
+            "desc": "ແອັບພລິເຄຊັນ Android ນີ້ຊ່ວຍໃຫ້ນັກຮຽນຈັດລະບຽບໂຄງການທາງວິຊາການ ແລະ ວຽກງານຂອງເຂົາເຈົ້າ. ຂ້ອຍໄດ້ມີສ່ວນຮ່ວມໃນການອອກແບບຖານຂໍ້ມູນ, ເຫດຜົນຂອງແອັບພລິເຄຊັນ, ແລະ ຄຸນສົມບັດການຕິດຕາມຄວາມຄືບໜ້າ."
+          },
+          "blackjack": {
+            "title": "ເກມແບລັກແຈັກ",
+            "desc": "ນີ້ແມ່ນເກມໄພ້ Java ທີ່ເນັ້ນວັດຖຸ: ການແຈກໄພ້, ການຜັດໃບຂອງຜູ້ຫຼິ້ນ ແລະ ຕົວແທນຈຳໜ່າຍ, ການໃຫ້ຄະແນນ, ການສັບໄພ້, ແລະ ການໂຕ້ຕອບແບບກຣາບຟິກ."
+          }
         },
-        "education": {
-          "title": "ການສຶກສາ",
+        "experience": {
+          "title": "ປະສົບການ",
           "items": {
             "0": {
-              "years": "2023 – 2027",
-              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີ ຮ່າໂນ້ຍ",
-              "role": "[ຫຼັກສູດ]"
+              "years": "2026",
+              "org": "VLSP 2026 · Team anhtraiAI (HuSTek Lab & SoICT)",
+              "role": "ທີມງານຫົກຄົນໄດ້ສ້າງຊຸດຂໍ້ມູນສຽງເວົ້າພາສາຫວຽດນາມ ແລະ ແຄດຄຸນສົມບັດສຳລັບ WavLM ແລະ XLS-R ເພື່ອເລັ່ງການຝຶກອົບຮົມ."
+            },
+            "1": {
+              "years": "ພາກຮຽນທີ 2026.1",
+              "org": "SoICT, HUST",
+              "role": "ການຝຶກງານດ້ານວິຊາການ (IT4991) · ໄດ້ສ້າງເວັບໄຊທ໌ຫຼາຍພາສານີ້ກັບ Bannavong ແລະ Kimheng; ທົບທວນການແປພາສາພາສາຢູເຄຣນ."
             }
+          }
+        },
+        "skills": {
+          "title": "ທັກສະ",
+          "groups": {
+            "languages": "ພາສາການຂຽນໂປຣແກຣມ",
+            "ml": "AI / ການຮຽນຮູ້ຂອງເຄື່ອງຈັກ",
+            "tools": "ເຄື່ອງມື"
           }
         },
         "languages": {
@@ -1229,41 +1352,42 @@ export const resources = {
           "items": {
             "0": {
               "lang": "ພາສາຢູເຄຣນ",
-              "level": "[ລະດັບ]"
+              "level": "C2"
             },
             "1": {
-              "lang": "ຫວຽດນາມ",
-              "level": "[ລະດັບ]"
+              "lang": "ພາສາລັດເຊຍ",
+              "level": "C2"
             },
             "2": {
               "lang": "ພາສາອັງກິດ",
-              "level": "[ລະດັບ]"
+              "level": "C1"
+            },
+            "3": {
+              "lang": "ຫວຽດນາມ",
+              "level": "B2"
             }
           }
         },
-        "projects": {
-          "title": "ໂຄງການ",
-          "project1": {
-            "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
-          },
-          "project2": {
-            "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
-          },
-          "project3": {
-            "title": "[ຊື່ໂຄງການ]",
-            "desc": "[ອະທິບາຍໜຶ່ງແຖວ]"
-          }
-        },
-        "experience": {
-          "title": "ປະສົບການ",
+        "education": {
+          "title": "ການສຶກສາ",
           "items": {
             "0": {
-              "years": "[ປີ]",
-              "org": "[ອົງກອນ]",
-              "role": "[ວຽກສຳເລັດແລ້ວ, ໜຶ່ງແຖວ]"
+              "years": "2023 – 2027",
+              "org": "ມະຫາວິທະຍາໄລວິທະຍາສາດ ແລະ ເຕັກໂນໂລຊີ ຮ່າໂນ້ຍ",
+              "role": "ປະລິນຍາຕີສາຂາ ICT ທົ່ວໂລກ"
+            },
+            "1": {
+              "years": "2019 – 2022",
+              "org": "Lyceum No 111, Odesa (ຢູເຄຣນ)",
+              "role": "ຈົບການສຶກສາດ້ວຍກຽດນິຍົມ."
             }
+          }
+        },
+        "awards": {
+          "title": "ໃບຢັ້ງຢືນ ແລະ ລາງວັນ",
+          "items": {
+            "0": "IELTS ວິຊາການ, ຄະແນນລວມ 8.0",
+            "1": "ທຶນການສຶກສາມະຫາວິທະຍາໄລໃນປະເທດຢູເຄຣນ (2022)"
           }
         }
       }
@@ -1315,7 +1439,7 @@ export const resources = {
             "reviews": "Перегляньте кхмерський переклад"
           },
           "dat": {
-            "name": "Đạt",
+            "name": "Nguyễn Tiến Đạt",
             "meta": "Українські студенти, випуск 68, ХУСТ.",
             "reviews": "Перегляньте український переклад"
           }
@@ -1518,16 +1642,77 @@ export const resources = {
       },
       "dat": {
         "meta": {
-          "title": "Досягнуто · Профіль",
-          "description": "Це профіль Дата, студента Ханойського університету науки і технологій."
+          "title": "Нгуєн Тьєн Дат · Профіль",
+          "description": "Профіль Нгуєн Тьєн Дата, студента програми Global ICT Ханойського університету науки і технологій, який цікавиться машинним навчанням, обробкою мовлення та розробкою програмного забезпечення."
         },
         "hero": {
-          "name": "Đạt",
-          "role": "[Роль] · Перевірка українського перекладу",
-          "photoAlt": "Портретне фото Дата"
+          "name": "Nguyễn Tiến Đạt",
+          "role": "Студент програми Global ICT, Ханойський університет науки і технологій",
+          "photoAlt": "Зображення профілю Нгуєн Тьєн Дата",
+          "summary": "Студент програми Global ICT у Ханойському університеті науки і технологій (HUST). Я створюю системи машинного навчання для мовлення та біомедичних даних — від збору й очищення даних до навчання та оцінювання моделей. Шукаю стажування у сфері штучного інтелекту та розробки програмного забезпечення."
+        },
+        "projects": {
+          "title": "Проєкти",
+          "vlsp": {
+            "title": "VLSP 2026 · Оцінювання якості в'єтнамського мовлення",
+            "desc": "Прогнозування оцінки якості (MOS, 1–5) та локалізація шуму, спотворень і неприродних пауз без чистого еталонного запису. Я створив синтетичний набір із 2000 точно розмічених в'єтнамських фрагментів, що різко зменшило кількість хибних спрацювань (паузи 287 → 73, спотворення 108 → 44)."
+          },
+          "mofnet": {
+            "title": "MOFNet · Класифікація підтипів раку за мультиоміксними даними",
+            "desc": "Модель глибокого навчання на графах, що класифікує підтипи раку за даними TCGA (мРНК, мікроРНК, метилювання ДНК) для п'яти типів раку. Для кожного типу оміксних даних — окремий GAT-енкодер, які поєднує шар злиття на основі механізму уваги; порівняння з SVM, KNN, Random Forest та XGBoost."
+          },
+          "pm": {
+            "title": "Застосунок для керування студентськими проєктами",
+            "desc": "Android-застосунок, який допомагає студентам організовувати навчальні проєкти та завдання. Я брав участь у проєктуванні бази даних, логіки застосунку та функцій відстеження прогресу."
+          },
+          "blackjack": {
+            "title": "Гра в блекджек",
+            "desc": "Карткова гра на Java з об'єктно-орієнтованою архітектурою: роздача карт, ходи гравця й дилера, підрахунок очок, перетасування колоди та графічний інтерфейс."
+          }
+        },
+        "experience": {
+          "title": "Досвід",
+          "items": {
+            "0": {
+              "years": "2026",
+              "org": "VLSP 2026 · Команда anhtraiAI (HuSTek Lab & SoICT)",
+              "role": "Учасник команди з шести осіб: створив синтетичні дані в'єтнамського мовлення та кеш ознак для WavLM і XLS-R, щоб пришвидшити навчання"
+            },
+            "1": {
+              "years": "Семестр 2026.1",
+              "org": "SoICT, HUST",
+              "role": "Технічна практика (IT4991) · Започаткував цей багатомовний сайт разом із Баннавонгом і Кімхенгом; перевіряє український переклад"
+            }
+          }
         },
         "skills": {
-          "title": "Майстерність"
+          "title": "Навички",
+          "groups": {
+            "languages": "Мови програмування",
+            "ml": "Штучний інтелект / Машинне навчання",
+            "tools": "Інструменти"
+          }
+        },
+        "languages": {
+          "title": "Мови",
+          "items": {
+            "0": {
+              "lang": "Українська",
+              "level": "C2"
+            },
+            "1": {
+              "lang": "Російська",
+              "level": "C2"
+            },
+            "2": {
+              "lang": "Англійська",
+              "level": "C1"
+            },
+            "3": {
+              "lang": "В'єтнамська",
+              "level": "B2"
+            }
+          }
         },
         "education": {
           "title": "Освіта",
@@ -1535,50 +1720,20 @@ export const resources = {
             "0": {
               "years": "2023 – 2027",
               "org": "Ханойський університет науки і технологій",
-              "role": "[Програма курсу]"
-            }
-          }
-        },
-        "languages": {
-          "title": "Мова",
-          "items": {
-            "0": {
-              "lang": "українська",
-              "level": "[Рівень]"
+              "role": "Бакалавр глобальних ІКТ"
             },
             "1": {
-              "lang": "В'єтнамська",
-              "level": "[Рівень]"
-            },
-            "2": {
-              "lang": "Англійська",
-              "level": "[Рівень]"
+              "years": "2019 – 2022",
+              "org": "Ліцей № 111, Одеса (Україна)",
+              "role": "Закінчив із відзнакою"
             }
           }
         },
-        "projects": {
-          "title": "Демонструвати",
-          "project1": {
-            "title": "[Назва проекту]",
-            "desc": "[Опишіть рядок]"
-          },
-          "project2": {
-            "title": "[Назва проекту]",
-            "desc": "[Опишіть рядок]"
-          },
-          "project3": {
-            "title": "[Назва проекту]",
-            "desc": "[Опишіть рядок]"
-          }
-        },
-        "experience": {
-          "title": "Досвід",
+        "awards": {
+          "title": "Сертифікати та нагороди",
           "items": {
-            "0": {
-              "years": "[Рік]",
-              "org": "[Організація]",
-              "role": "[Робота виконана, один рядок]"
-            }
+            "0": "IELTS Academic, загальний бал 8.0",
+            "1": "Стипендія на навчання в університеті в Україні (2022)"
           }
         }
       }

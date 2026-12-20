@@ -73,7 +73,8 @@
     "bannavong.experience.items.1.org": "Analox Design Studio",
     "bannavong.experience.items.0.org": "SoICT",
     "bannavong.experience.items.0.role": "កម្មសិក្សាបច្ចេកទេស (IT4991) · ការបង្កើតគេហទំព័រពហុភាសានេះជាមួយ Kimheng និង Đạt",
-    "bannavong.projects.laotypo.link": "មើលការបង្ហាញ →"
+    "bannavong.projects.laotypo.link": "មើលការបង្ហាញ →",
+    "dat.languages.items.3.level": "B2"
   },
   "uk": {
     "kimheng.meta.title": "Nut Kimheng — Профіль",
@@ -108,7 +109,30 @@
     "bannavong.experience.items.1.org": "Analox Design Studio",
     "bannavong.experience.items.0.org": "SoICT",
     "bannavong.experience.items.0.role": "Технічне стажування (IT4991) · Створення цього багатомовного вебсайту разом із Kimheng та Đạt",
-    "bannavong.projects.laotypo.link": "Переглянути демо →"
+    "bannavong.projects.laotypo.link": "Переглянути демо →",
+    "dat.meta.description": "Профіль Нгуєн Тьєн Дата, студента програми Global ICT Ханойського університету науки і технологій, який цікавиться машинним навчанням, обробкою мовлення та розробкою програмного забезпечення.",
+    "dat.hero.role": "Студент програми Global ICT, Ханойський університет науки і технологій",
+    "dat.hero.photoAlt": "Зображення профілю Нгуєн Тьєн Дата",
+    "dat.hero.summary": "Студент програми Global ICT у Ханойському університеті науки і технологій (HUST). Я створюю системи машинного навчання для мовлення та біомедичних даних — від збору й очищення даних до навчання та оцінювання моделей. Шукаю стажування у сфері штучного інтелекту та розробки програмного забезпечення.",
+    "dat.projects.title": "Проєкти",
+    "dat.projects.vlsp.desc": "Прогнозування оцінки якості (MOS, 1–5) та локалізація шуму, спотворень і неприродних пауз без чистого еталонного запису. Я створив синтетичний набір із 2000 точно розмічених в'єтнамських фрагментів, що різко зменшило кількість хибних спрацювань (паузи 287 → 73, спотворення 108 → 44).",
+    "dat.projects.mofnet.desc": "Модель глибокого навчання на графах, що класифікує підтипи раку за даними TCGA (мРНК, мікроРНК, метилювання ДНК) для п'яти типів раку. Для кожного типу оміксних даних — окремий GAT-енкодер, які поєднує шар злиття на основі механізму уваги; порівняння з SVM, KNN, Random Forest та XGBoost.",
+    "dat.projects.mofnet.title": "MOFNet · Класифікація підтипів раку за мультиоміксними даними",
+    "dat.projects.pm.title": "Застосунок для керування студентськими проєктами",
+    "dat.projects.pm.desc": "Android-застосунок, який допомагає студентам організовувати навчальні проєкти та завдання. Я брав участь у проєктуванні бази даних, логіки застосунку та функцій відстеження прогресу.",
+    "dat.projects.blackjack.desc": "Карткова гра на Java з об'єктно-орієнтованою архітектурою: роздача карт, ходи гравця й дилера, підрахунок очок, перетасування колоди та графічний інтерфейс.",
+    "dat.experience.items.0.years": "2026",
+    "dat.experience.items.0.role": "Учасник команди з шести осіб: створив синтетичні дані в'єтнамського мовлення та кеш ознак для WavLM і XLS-R, щоб пришвидшити навчання",
+    "dat.experience.items.1.role": "Технічна практика (IT4991) · Започаткував цей багатомовний сайт разом із Баннавонгом і Кімхенгом; перевіряє український переклад",
+    "dat.skills.title": "Навички",
+    "dat.languages.title": "Мови",
+    "dat.languages.items.0.lang": "Українська",
+    "dat.languages.items.0.level": "C2",
+    "dat.languages.items.1.level": "C2",
+    "dat.languages.items.2.level": "C1",
+    "dat.languages.items.3.level": "B2",
+    "dat.education.items.1.role": "Закінчив із відзнакою",
+    "dat.awards.items.1": "Стипендія на навчання в університеті в Україні (2022)"
   },
   "en": {
     "kimheng.meta.title": "Nut Kimheng — Profile",
@@ -159,6 +183,22 @@
     "bannavong.experience.items.0.role": "Technical Internship (IT4991) · Building this multilingual website with Kimheng and Đạt",
     "bannavong.projects.laotypo.link": "View demo →",
     "bannavong.experience.items.1.role": "Remote Research Intern · Lead on LaoTypo",
-    "bannavong.languages.items.3": "Thai"
+    "bannavong.languages.items.3": "Thai",
+    "dat.meta.description": "Profile of Nguyen Tien Dat, a Global ICT student at Hanoi University of Science and Technology interested in machine learning, speech processing and software development.",
+    "dat.hero.role": "Global ICT student, Hanoi University of Science and Technology",
+    "dat.projects.title": "Projects",
+    "dat.projects.vlsp.title": "VLSP 2026 · Vietnamese Speech Quality Assessment",
+    "dat.projects.vlsp.desc": "Predicts a quality score (MOS, 1–5) and locates noise, distortion and unnatural pauses without a clean reference recording. I built a synthetic set of 2,000 accurately labelled Vietnamese clips, which sharply cut false alarms (pauses 287 → 73, distortion 108 → 44).",
+    "dat.projects.mofnet.title": "MOFNet · Multi-Omics Cancer Subtype Classification",
+    "dat.projects.mofnet.desc": "Graph deep learning model that classifies cancer subtypes from TCGA data (mRNA, miRNA, DNA methylation) across five cancer types. Each omics type has its own GAT encoder, combined by an attention-based fusion layer, and benchmarked against SVM, KNN, Random Forest and XGBoost.",
+    "dat.projects.pm.title": "Student Project Management App",
+    "dat.projects.blackjack.title": "Blackjack Game",
+    "dat.projects.blackjack.desc": "Object-oriented card game in Java: dealing, player and dealer turns, scoring, deck reshuffling, and a graphical interface.",
+    "dat.experience.items.0.role": "Member of a six-person team: built synthetic Vietnamese speech data and a feature cache for WavLM and XLS-R to speed up training",
+    "dat.experience.items.1.role": "Engineering internship (IT4991) · Started this multilingual website with Bannavong and Kimheng; reviews the Ukrainian translation",
+    "dat.skills.title": "Skills",
+    "dat.languages.title": "Languages",
+    "dat.education.items.1.role": "Graduated with distinction",
+    "dat.awards.items.1": "Scholarship for university studies in Ukraine (2022)"
   }
 }
